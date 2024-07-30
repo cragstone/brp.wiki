@@ -16,6 +16,7 @@ BRP lets you create the following items in game:
 * Sorcery Spell
 * Superpower
 * Superpower Modifier
+* Wound (can only be created on the character sheet)
 * Weapon
 
 

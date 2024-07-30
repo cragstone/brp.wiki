@@ -2,7 +2,7 @@ Open the Game Settings > Configure Settings > Basic Role Playing
 
 ![image](https://github.com/user-attachments/assets/e2592d44-5ce5-4330-b5ab-48ed03f8fef9)
 
-### Powers
+## Powers
 
 Tick the relevant powers that you want to allow in the game. If the box is left unticked you will not be able to add the relevant Power to a character sheet.  The current options are:
 Magic

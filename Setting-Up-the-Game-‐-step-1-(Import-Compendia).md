@@ -4,4 +4,4 @@ If you do not import the compendia then you will get errors when you try to drag
 
 You will need to go through each compendium.
 
-![image](https://github.com/user-attachments/assets/ca690ee5-f2de-4c38-9e6e-565b191b0a8c)
+![image](https://github.com/user-attachments/assets/9ac05005-8d2f-45c5-92d2-883dd54c4d8f)

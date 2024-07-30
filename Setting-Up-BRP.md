@@ -1,0 +1,1 @@
+Please follow the following steps when first setting up BRP.

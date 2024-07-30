@@ -13,7 +13,7 @@ Superpowers
 
 ### Optional Rules
 
-**Hits Per Location **- tick the box if you want HPL in your game
+**Hits Per Location**- tick the box if you want HPL in your game
 
 **Include Education** - tick this box to allow characters, NPCs etc to have this optional stat. It will now appear on the character sheet.
 

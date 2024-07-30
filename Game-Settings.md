@@ -1,0 +1,54 @@
+Open the Game Settings > Configure Settings > Basic Role Playing
+
+Powers
+
+Tick the relevant powers that you want to allow in the game. If the box is left unticked you will not be able to add the relevant Power to a character sheet.
+
+Optional Rules
+
+Hits Per Location - tick the box if you want HPL in your game
+
+Include Education - tick this box to allow characters, NPCs etc to have this optional stat. It will now appear on the character sheet.
+
+Include Sanity - tick this box to allow characters, NPCs etc to have this optional stat. Sanity Points will now appear on the character sheet.
+
+Include Fatigue - tick this box to allow characters, NPCs etc to have this optional stat. Fatigue Points will now appear on the character sheet.
+
+Use Magic Points - tick this box to rename Power Points to Magic Points.
+
+Skill Bonus - choose from no bonus scores, simple bonus scores or advanced bonus scores
+
+Use Random Armour Values - this uses random armour values (e.g. 1D6) rather than fixed values (e.g. 2)
+
+Include Allegiances - this adds the Allegiance tab to the character sheet and lets Allegiance items be added to the character
+
+Dice Roll Optional Settings
+
+Enter Difficulty Values - rather than selecting the difficulty level from a drop down menu you enter the difficulty value as a figure (e.g. 2 is the equivalent of easy, 0.5 = difficult). Please note that in this case Characteristics are not multiplied by 5 as a default, so if you want an average roll for STR then you need to enter 5.
+
+Allow Impossible Rolls - this adds "Impossible" as a difficulty level when making the appropriate dice rolls. The chance of success is always only 1%
+
+Allow make Resistance Rolls. When active if the chance of success is always in the range 1%-99% so there is always a 1% chance of success or failure.
+
+Detailed Resistance Rolls - when making resistance rolls rather than a simple Success/Failure result you can have Critical, Special and Fumble results as well.
+
+Game Modifiers
+
+Hit Point Modifier. Want to make your characters tougher? Then enter a value greater than 1. Base hit points are multiplied by this value. If the score is less than one character HP will be lower than normal. This only applies to characters, not NPCs.
+
+XP Settings
+
+Auto tick XP check - if you turn this on and successfully use a skill, spell etc where the Difficulty is not easy then the improvement box will automatically be checked. This doesn't prevent it being checked or unchecked manually.
+
+XP Improvement Dice - enter the dice to be rolled when a successful improvement check is made and you choose to have a rolled increase. The default is 1D6.
+
+XP Fixed Increase - enter the value for when a successful improvement check is made and you choose the fixed increase. The default is 3.
+
+Customise
+
+Starter Skills - ticking this box will mean any skills flagged as "Starter Skills" will automatically be added to new characters. Because the characters won't have any statistics at this point then the base scores for those variable skills will be zero and will need to be manually amended. This will be addressed when automatic character generation is developed.
+
+The second sections lets you rename the titles for the three background entries available on the character sheet. This will apply to all characters.
+
+The next option lets you customise the log at the top centre of the character sheet (it shows "BASIC ROLE PLAYING" as the default). The image should be no more than 58px high by 700 wide (it doesn't need to be that big). Save the image in your world setup to prevent the file being delated if the game is updated.
+

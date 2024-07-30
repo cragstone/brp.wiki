@@ -1,1 +1,1 @@
-Game Set Up
+[Setting Up BRP](https://github.com/Genii-Locorum/brp/wiki/Setting-Up-BRP)

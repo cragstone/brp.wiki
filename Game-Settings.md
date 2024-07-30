@@ -4,25 +4,32 @@ Open the Game Settings > Configure Settings > Basic Role Playing
 
 ### Powers
 
-Tick the relevant powers that you want to allow in the game. If the box is left unticked you will not be able to add the relevant Power to a character sheet.
+Tick the relevant powers that you want to allow in the game. If the box is left unticked you will not be able to add the relevant Power to a character sheet.  The current options are:
+Magic
+Mutations
+Psychic Abilities
+Sorcery
+Superpowers
 
-Optional Rules
+### Optional Rules
 
-Hits Per Location - tick the box if you want HPL in your game
+**Hits Per Location **- tick the box if you want HPL in your game
 
-Include Education - tick this box to allow characters, NPCs etc to have this optional stat. It will now appear on the character sheet.
+**Include Education** - tick this box to allow characters, NPCs etc to have this optional stat. It will now appear on the character sheet.
 
-Include Sanity - tick this box to allow characters, NPCs etc to have this optional stat. Sanity Points will now appear on the character sheet.
+**Include Sanity** - tick this box to allow characters, NPCs etc to have this optional stat. Sanity Points will now appear on the character sheet.
 
-Include Fatigue - tick this box to allow characters, NPCs etc to have this optional stat. Fatigue Points will now appear on the character sheet.
+**Include Fatigue** - tick this box to allow characters, NPCs etc to have this optional stat. Fatigue Points will now appear on the character sheet.
 
-Use Magic Points - tick this box to rename Power Points to Magic Points.
+**Use Magic Points** - tick this box to rename Power Points to Magic Points.
 
-Skill Bonus - choose from no bonus scores, simple bonus scores or advanced bonus scores
+**Skill Bonus** - choose from no bonus scores, simple bonus scores or advanced bonus scores
 
-Use Random Armour Values - this uses random armour values (e.g. 1D6) rather than fixed values (e.g. 2)
+**Use Random Armour Values** - this uses random armour values (e.g. 1D6) rather than fixed values (e.g. 2)
 
-Include Allegiances - this adds the Allegiance tab to the character sheet and lets Allegiance items be added to the character
+**Include Allegiances** - this adds the Allegiance tab to the character sheet and lets Allegiance items be added to the character
+
+**Include Passions** - this adds the Passions tab to the character sheet and lets Passion items be added to the character
 
 Dice Roll Optional Settings
 

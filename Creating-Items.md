@@ -9,7 +9,7 @@ BRP lets you create the following items in game:
 * Mutation
 * Passion
 * Personality
-* Personality Traits
+* [Personality Traits](https://github.com/Genii-Locorum/brp/wiki/Personality-Traits)
 * Power
 * Profession
 * Psychic Ability

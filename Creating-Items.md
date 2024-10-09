@@ -9,6 +9,7 @@ BRP lets you create the following items in game:
 * Mutation
 * Passion
 * Personality
+* Personality Traits
 * Power
 * Profession
 * Psychic Ability

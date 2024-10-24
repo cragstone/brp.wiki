@@ -2,7 +2,7 @@ There is a game setting that controls which version of Reputations are used.
 
 **None** - no reputations are used
 
-**Single** - there is a single reputation score shown on the CHAR tab.  You can make a reputation roll from the score.  This can't be added as a macro
+**Single** - there is a single reputation score shown on the CHAR tab.  You can make a reputation roll from the score.  This can't be added as a macro as it is not an item.
 
 **Multiple** - you get a new tab, REP, and can add Reputation Items to the character sheet.  
 

@@ -25,9 +25,9 @@ Superpowers
 
 **Skill Bonus** - choose from no bonus scores, simple bonus scores or advanced bonus scores
 
-**Include Supernatural Category" - adds an additional skill category of Supernatural and allows this to be set on skills and displayed in the character sheet.
+**Include Supernatural Category** - adds an additional skill category of Supernatural and allows this to be set on skills and displayed in the character sheet.
 
-**Include Social Category" - adds an additional skill category of Social and allows this to be set on skills and displayed in the character sheet.
+**Include Social Category** - adds an additional skill category of Social and allows this to be set on skills and displayed in the character sheet.
 
 **Use Random Armour Values** - this uses random armour values (e.g. 1D6) rather than fixed values (e.g. 2)
 

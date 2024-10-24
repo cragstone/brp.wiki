@@ -13,7 +13,7 @@ BRP lets you create the following items in game:
 * Power
 * Profession
 * Psychic Ability
-* Reputation
+* [Reputation](https://github.com/Genii-Locorum/brp/wiki/Reputation)
 * Skill
 * Sorcery Spell
 * Superpower

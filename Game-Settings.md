@@ -65,7 +65,7 @@ Enter Difficulty Values - rather than selecting the difficulty level from a drop
 
 **Starter Skills** - ticking this box will mean any skills flagged as "Starter Skills" will automatically be added to new characters. Because the characters won't have any statistics at this point then the base scores for those variable skills will be zero and will need to be manually amended. This will be addressed when automatic character generation is developed.
 
-**Toggle SHIFT click **- when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
+**Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
 
 **Background#1** - let's you customise the name of the first text box on the Story tab on the character sheet
 

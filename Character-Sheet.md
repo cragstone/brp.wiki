@@ -3,7 +3,7 @@ The Character Sheet is split in to a number of sections:
 * A - [Game logo](https://github.com/Genii-Locorum/brp/wiki/Game-Logo)
 * B - Personal Details
 * C - Characteristics
-* D - Portrait and Statuses
+* D - Portrait and [Statuses](https://github.com/Genii-Locorum/brp/wiki/Character-Statuses)
 * E - Secondary Characteristics
 * F - Tab Bar
 * G - Tab Window

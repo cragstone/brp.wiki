@@ -1,0 +1,1 @@
+You can change the logo (not the BRP logo) through the Character Sheet Game Setting [here](https://github.com/Genii-Locorum/brp/wiki/Game-Settings#customise)

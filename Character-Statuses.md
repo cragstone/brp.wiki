@@ -8,18 +8,18 @@ Some of the statuses may be toggled on and off (marked with an asterisk) the res
 
 The common status icons are:
 
-Minor Wound* (single crutch) - only visible if not using HPL
+* Minor Wound* (single crutch) - only visible if not using HPL
 
-Major Wound* (doubles crutches) - only visible if not using HPL
+* Major Wound* (doubles crutches) - only visible if not using HPL
 
-Unconscious (zzz icon)
+* Unconscious (zzz icon)
 
-Dead (skill icon)
+* Dead (skill icon)
 
-Injured (bandaged head icon) - only visible if using HPL
+* Injured (bandaged head icon) - only visible if using HPL
 
-Incapacitated (head icon with x eyes) - only visible if using HPL
+* Incapacitated (head icon with x eyes) - only visible if using HPL
 
-Severed (broken bone icon) - only visible if using HPL
+* Severed (broken bone icon) - only visible if using HPL
 
-Bleeding (droplet icon) - only visible if using HPL
+* Bleeding (droplet icon) - only visible if using HPL

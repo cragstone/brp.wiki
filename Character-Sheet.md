@@ -1,0 +1,11 @@
+The Character Sheet is split in to a number of sections:
+
+A - Game logo
+B - Personal Details
+C - Characteristics
+D - Portrait and Statuses
+E - Secondary Characteristics
+F - Tab Bar
+G - Tab Window
+
+<img width="732" alt="image" src="https://github.com/user-attachments/assets/9cf591f1-e867-48ca-8699-aa10843c6c6c">

@@ -4,7 +4,7 @@ There is a new "tools" icon on the scene tools which is for "GM tools".  When yo
 
 Currently there are two options
 
-**Development Phase**
+**Development Phase** <i class="fas fa-droplet"></i>
 This can be toggled on and off but is always reset to off when the game is reloaded.  
 Whilst the development phase is on characters can make XP Improvement checks.
 

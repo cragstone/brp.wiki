@@ -8,6 +8,6 @@ Currently there are two options
 This can be toggled on and off but is always reset to off when the game is reloaded.  
 Whilst the development phase is on characters can make XP Improvement checks.
 
-**Beastiary Mode**
+**Bestiary Mode**
 This can be toggled on and off but is always reset to off when the game is reloaded.  
-Whilst active the NPC sheet will show things such as Hits Per Location, Total Armour (for Non-HPL) and Sanity Loss even where the game setting doesn't use them.  This is aimed at users wanting to create a distributable Beastiary where they may want to enter data that their own game doesn't use.
+Whilst active the NPC sheet will show things such as Hits Per Location, Total Armour (for Non-HPL) and Sanity Loss even where the game setting doesn't use them.  This is aimed at users wanting to create a distributable Bestiary where they may want to enter data that their own game doesn't use.

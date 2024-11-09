@@ -15,3 +15,5 @@ I'd recommend running them in the following order:
 *Update Psychic Ability Skill Category - updates the skill category for all actor and game world Magic Spells and Psychic Abilities to i.skillcat.mental
 
 These macros will not update any compendia.  As mentioned [here](https://github.com/Genii-Locorum/brp/wiki/BRP-Compendium-Module) most compendia have been moved from the system to a new module and these documents are already updated.
+
+You will probably find that professions and personalities will no longer work properly.  I couldn't work out a way to safely migrate them and so you may have to recreate them (I suggest using the new module compendia and then editing those).

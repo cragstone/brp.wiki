@@ -72,8 +72,3 @@ Enter Difficulty Values - rather than selecting the difficulty level from a drop
 **Background#3** - let's you customise the name of the third text box on the Story tab on the character sheet
 
 **Character Sheet Logo** - this option lets you customise the log at the top centre of the character sheet (it shows "BASIC ROLE PLAYING" as the default). The image should be no more than 58px high by 700 wide (it doesn't need to be that big). Save the image in your world setup to prevent the file being deleted if the game is updated.
-
-**Prior to version 12.1.30 (and the introduction of Skill Category Items) there were two additional settings**
-**Include Supernatural Category** - adds an additional skill category of Supernatural and allows this to be set on skills and displayed in the character sheet.
-
-**Include Social Category** - adds an additional skill category of Social and allows this to be set on skills and displayed in the character sheet.

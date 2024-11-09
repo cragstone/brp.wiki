@@ -4,3 +4,4 @@ Please follow the following steps when first setting up BRP.
 * [Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings)
 * [GM Tools](https://github.com/Genii-Locorum/brp/wiki/GM-Tools)
 * [BRP Compendium Module](https://github.com/Genii-Locorum/brp/wiki/BRP-Compendium-Module)
+* [Building a game from a blank world](https://github.com/Genii-Locorum/brp/wiki/Building-a-game-from-a-blank-world)

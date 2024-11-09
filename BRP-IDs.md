@@ -5,7 +5,7 @@ The BRPIDs used in this game are taken from the Call of Cthulhu and Runequest im
 ### Migrating to BRPIDs
 BRPIDs were introduced in version 12.1.30 and as such a lot has changed in the structure of items.  It is therefore important that you **back up your world** data before migrating.  There are several macros included in the system to help with the migration -  you can read more about them and migration [here](https://github.com/Genii-Locorum/brp/wiki/Migrating-to-BRP-IDs).
 
-### Finding the BRP
+### Finding the BRPID
 A small fingerprint icon with "BRPID" appears at the top of the relevant document sheet.  If the icon is white then a BRPID has been created, if it's red then you need to create one.
 
 <img width="415" alt="image" src="https://github.com/user-attachments/assets/14da3ea2-a206-4ae5-8664-c86bfc31341d">

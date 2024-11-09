@@ -2,7 +2,7 @@
 
 The BRPIDs used in this game are taken from the Call of Cthulhu and Runequest implementations in Foundry VTT so credit and thanks goes to those system developers.  BRPIDs are a way to identify items etc across game items and compendia where different languages may also be used without relying on an item name.  All items, actors, journals and role tables have BRPIDs. 
 
-### **Migrating to BRPIDs**
+### Migrating to BRPIDs
 BRPIDs were introduced in version 12.1.30 and as such a lot has changed in the structure of items.  It is therefore important that you **back up your world** data before migrating.  There are several macros included in the system to help with the migration
 
 ### Finding the BRP
@@ -23,7 +23,7 @@ The System ID consists of three parts separated by full stops (.) - letters to s
 
 The info section below will warn you if there are multiple documents in the world or the compendia with the same BRPID and language (and will list them).
 
-**Basic Functionality**
+### Basic Functionality
 So if we have two skills (one set up in world, and one in the compendia) with the id 'i.skill.dodge', 'en' and 0   but one is called "Dodge" and the other "Evade" the id tells us they are effectively the same skill, even if the language on one is changed the 'id' still tells us its the same skill, but if you are running your game in French it won't pull the English version back.
 
 Here are some of the uses of BRPIDs in the system

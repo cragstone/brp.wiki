@@ -7,6 +7,6 @@ BRP: Universal Game Engine Notice This product is licensed under the ORC License
 
 If you use our ORC Content, please also credit us as follows:
 
-![brp-logo-color-small](https://github.com/user-attachments/assets/fdeb97dd-3791-4b72-83dd-1f919bf09ee9)
+![powered-by-brp](https://github.com/user-attachments/assets/ad19ac67-db9f-40f9-bd26-5cd3d0001d5f)
 
 Basic Role Playing for Foundry VTT

@@ -6,7 +6,7 @@ There are a couple of different characteristic rolls and two different ways to s
 * If you **CTRL + click** you trigger a **resistance **roll and you will get a dialogue box asking for an additional characteristic (optional), the opposing value and any flat modifier. Whilst a resistance roll is normally triggered from the active participant either party can do it, but the result is from your perspective.
 * If you **ALT + click** the characteristic score then you trigger a **POW v POW** roll irrespective of which characteristic you clicked
 
-**Right click on the characteristic name (e.g. STR)**
+### Right click on the characteristic name (e.g. STR)
 This will bring up the context menu and gives you options for the three roll types (POW v POW is only available from the POW stat).
 
 **Resistance and POW v POW rolls**

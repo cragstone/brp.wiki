@@ -14,7 +14,7 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Reputation Roll](https://github.com/Genii-Locorum/brp/wiki/Reputation-Roll)
 
 ### Card Types
-* Normal Rolls
+* [Normal Rolls](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll)
 * Resistance Rolls (Characteristics)
 * POW v POW Roll (Characteristics)
 * Combined Roll

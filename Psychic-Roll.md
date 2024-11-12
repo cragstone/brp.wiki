@@ -1,0 +1,3 @@
+Psychic Rolls work exactly like a [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll)
+
+Although you will get the success/failure Chat Message but remember that you may need to then make a Resistance Roll per the rules.  This is not automated.

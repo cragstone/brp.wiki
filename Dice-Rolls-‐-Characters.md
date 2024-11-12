@@ -8,8 +8,8 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Armour Roll](https://github.com/Genii-Locorum/brp/wiki/Armour-Roll)
 * [Magic Roll](https://github.com/Genii-Locorum/brp/wiki/Magic-Roll)
 * [Psychic Roll](https://github.com/Genii-Locorum/brp/wiki/Psychic-Roll)
-* Allegiance Roll
-* Passion Roll
+* [Allegiance Roll](https://github.com/Genii-Locorum/brp/wiki/Allegiance-Roll)
+* [Passion Roll](https://github.com/Genii-Locorum/brp/wiki/Passion-Roll)
 * Personality Trait Roll
 * Reputation Roll
 

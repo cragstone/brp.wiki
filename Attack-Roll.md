@@ -1,9 +1,4 @@
-There are two parts to a Weapon Roll - both are accessed from the Combat tab in the character sheet.
-
-* Attack Roll - this page focusses on this role.
-* [Damage Roll](https://github.com/Genii-Locorum/brp/wiki/Damage-Roll).  .
-
-There are two ways to make the Attack Roll
+There are two ways to make an Attack Roll
 
 ### Clicking on the weapon score (%) 
 * If you **click** on this you will make the attack roll with a dialogue box popping up and asking for a Difficulty and any Flat Modifier. If you press **SHIFT + click** the dialogue box will not appear and you make the roll with an Average difficulty and no modifier. 

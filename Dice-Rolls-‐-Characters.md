@@ -10,8 +10,8 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Psychic Roll](https://github.com/Genii-Locorum/brp/wiki/Psychic-Roll)
 * [Allegiance Roll](https://github.com/Genii-Locorum/brp/wiki/Allegiance-Roll)
 * [Passion Roll](https://github.com/Genii-Locorum/brp/wiki/Passion-Roll)
-* Personality Trait Roll
-* Reputation Roll
+* [Personality Trait Roll](https://github.com/Genii-Locorum/brp/wiki/Personality-Traits)
+* [Reputation Roll](https://github.com/Genii-Locorum/brp/wiki/Reputation-Roll)
 
 **Card Types**
 * Normal Rolls

@@ -1,6 +1,10 @@
 A normal roll is where you are testing a single skill, characteristics, magic spell etc.  
 
-You make the relevant [Roll Type](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters) and the results are displayed as a chat message.
+When you make the relevant [Roll Type](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters) you may get a dialog box unless you've chosen to bypass it (generally **SHIFT + click**)
+
+<img width="306" alt="image" src="https://github.com/user-attachments/assets/3ee57fcc-efed-44d0-b03d-ce349882fbb8">
+
+The results are then displayed as a chat message.
 
 <img width="227" alt="image" src="https://github.com/user-attachments/assets/a605529b-6c19-43b1-a12e-6660f6c98e63">
 

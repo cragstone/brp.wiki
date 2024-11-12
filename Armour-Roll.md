@@ -1,4 +1,4 @@
-If you game uses Random Armour values (there is a game setting to select this) you can make Armour Rolls depending on whether you use Hits Per Location
+If you game uses Random Armour values (there is a game setting to select this) you can make Armour Rolls depending on whether you use Hits Per Location.  Rolls are made from the Combat Tab (not from the Items Tab)
 
 ### If you don't use Hits Per Location
 * If you click on the AP formula underneath the "Wounds" heading you will trigger the Armour Roll for Armour Points

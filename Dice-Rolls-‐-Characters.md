@@ -7,7 +7,7 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Damage Roll](https://github.com/Genii-Locorum/brp/wiki/Damage-Roll)
 * [Armour Roll](https://github.com/Genii-Locorum/brp/wiki/Armour-Roll)
 * [Magic Roll](https://github.com/Genii-Locorum/brp/wiki/Magic-Roll)
-* Psychic Roll
+* [Psychic Roll](https://github.com/Genii-Locorum/brp/wiki/Psychic-Roll)
 * Allegiance Roll
 * Passion Roll
 * Personality Trait Roll

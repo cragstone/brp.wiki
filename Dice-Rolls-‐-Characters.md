@@ -2,7 +2,7 @@ There are several things that can be rolled (Roll Types) and several ways they c
 
 **Roll Types**
 * [Characteristic Roll](https://github.com/Genii-Locorum/brp/wiki/Characteristic-Roll)
-* Skill Roll
+* [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll)
 * Damage Roll
 * Combat Roll
 * Armour Roll (Random)

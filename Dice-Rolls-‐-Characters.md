@@ -1,6 +1,6 @@
 There are several things that can be rolled (Roll Types) and several ways they can be rolled (Card Types). Not all combinations are available.
 
-**Roll Types**
+### Roll Types
 * [Characteristic Roll](https://github.com/Genii-Locorum/brp/wiki/Characteristic-Roll)
 * [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll)
 * [Attack Roll](https://github.com/Genii-Locorum/brp/wiki/Attack-Roll)
@@ -13,7 +13,7 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Personality Trait Roll](https://github.com/Genii-Locorum/brp/wiki/Personality-Traits)
 * [Reputation Roll](https://github.com/Genii-Locorum/brp/wiki/Reputation-Roll)
 
-**Card Types**
+### Card Types
 * Normal Rolls
 * Resistance Rolls (Characteristics)
 * POW v POW Roll (Characteristics)

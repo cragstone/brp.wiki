@@ -9,7 +9,7 @@ There are two ways to make the Attack Roll
 * If you **click** on this you will make the attack roll with a dialogue box popping up and asking for a Difficulty and any Flat Modifier. If you press **SHIFT + click** the dialogue box will not appear and you make the roll with an Average difficulty and no modifier. 
 
 ### Right click on the weapon name (e.g. Pistol, Blaster)
-* This will bring up the context menu and you have the option to select **Combat Roll** which then triggers the dialogue box mentioned above.
+* This will bring up the context menu and you have the option to select **Attack Roll** which then triggers the dialogue box mentioned above.
 
 To dodge an attack you can now create a "Dodge" weapon linked to the Dodge skill (this is included in the weapons compendium). Add this to the character sheet and select it for the attack roll.  It will behave as above.
 

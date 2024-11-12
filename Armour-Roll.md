@@ -1,4 +1,4 @@
-If you game uses Random Armour values (there is a game setting to select this) you will see a formula for your armour on the Combat Tab (either under Hit Locations if using that setting) or as a general line
+If you game uses Random Armour values (there is a game setting to select this) you can make Armour Rolls depending on whether you use Hits Per Location
 
 ### If you don't use Hits Per Location
 * If you click on the AP formula underneath the "Wounds" heading you will trigger the Armour Roll for Armour Points
@@ -9,4 +9,7 @@ If you game uses Random Armour values (there is a game setting to select this) y
 * If you press **SHIFT + click** on the AP formula for the relevant Hit Location you will trigger the Armour Roll for Ballistic Armour Points
 
 If you hover over the AP formula the tooltip will show you the Ballistic Armour Formula
+
+
+Note: If you don't use Random Armour values then you can not make Armour Rolls
 

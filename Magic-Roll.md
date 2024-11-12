@@ -1,0 +1,1 @@
+Magic Rolls work exactly like a [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll)

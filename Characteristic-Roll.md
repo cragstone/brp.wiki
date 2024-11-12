@@ -2,7 +2,7 @@ There are a couple of different characteristic rolls and two different ways to s
 
 ### Click on the characteristic score (e.g. 13)
 * If you **click** on the characteristic score then you will trigger a **characteristic **roll, with a dialogue box asking for difficulty (defaults to average) and any flat modifier.
-* If you **SHIFT + click** the characteristic scorey ou will get a normal roll but the difficulty is set to average and no modifiers are applied.
+* If you **SHIFT + click** the characteristic score you will get a normal roll but the difficulty is set to average and no modifiers are applied.
 * If you **CTRL + click** you trigger a **resistance **roll and you will get a dialogue box asking for an additional characteristic (optional), the opposing value and any flat modifier. Whilst a resistance roll is normally triggered from the active participant either party can do it, but the result is from your perspective.
 * If you **ALT + click** the characteristic score then you trigger a **POW v POW** roll irrespective of which characteristic you clicked
 

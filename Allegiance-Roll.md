@@ -1,3 +1,5 @@
+Allegiance Rolls are made from the "Social" tab if Allegiances have been activated in the game settings.
+
 Allegiance Rolls act like [Skill Rolls](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll) except that you can only make a Normal Roll.
 
 There are two ways to make an Allegiance Roll

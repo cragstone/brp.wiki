@@ -1,0 +1,1 @@
+Passion Rolls work exactly like [Skill Rolls](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll).

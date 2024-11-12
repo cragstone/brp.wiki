@@ -4,7 +4,7 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Characteristic Roll](https://github.com/Genii-Locorum/brp/wiki/Characteristic-Roll)
 * [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll)
 * [Damage Roll](https://github.com/Genii-Locorum/brp/wiki/Damage-Roll)
-* Weapon Roll
+* Attack Roll
 * Armour Roll (Random)
 * Allegiance Roll
 * Passion Roll

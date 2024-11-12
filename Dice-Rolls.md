@@ -1,0 +1,22 @@
+There are several things that can be rolled (Roll Types) and several ways they can be rolled (Card Types). Not all combinations are available.
+
+**Roll Types**
+*Characteristic Roll
+*Skill Roll
+*Damage Roll
+*Combat Roll
+*Armour Roll (Random)
+*Allegiance Roll
+*Passion Roll
+*Personality Trait Roll
+*Reputation Roll
+
+**Card Types**
+*Normal Rolls
+*Resistance Rolls (Characteristics)
+*POW v POW Roll (Characteristics)
+*Combined Roll
+*Co-operative Roll
+*Opposed Roll
+*Combat Roll
+

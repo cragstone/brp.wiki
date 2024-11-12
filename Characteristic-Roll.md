@@ -15,4 +15,6 @@ Please note there are some game settings options for the GM that control
 * Whether roll results are simple Success/Failure or have critical, special and fumble results.
 
 **Difficulty Levels**
-There is a game settings options for the GM to allow Impossible difficulty levels which means a 1% only chance of success.
+There are two game settings options for the GM
+* Manually set the difficulty value multiplier rather than selecting a level
+* Allow Impossible difficulty levels which means a 1% only chance of success.

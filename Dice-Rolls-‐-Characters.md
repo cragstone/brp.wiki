@@ -15,7 +15,7 @@ There are several things that can be rolled (Roll Types) and several ways they c
 
 ### Card Types
 * [Normal Rolls](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll)
-* Resistance Rolls (Characteristics)
+* [Resistance Rolls](https://github.com/Genii-Locorum/brp/wiki/Resistance-Roll) (Characteristics)
 * POW v POW Roll (Characteristics)
 * Combined Roll
 * Co-operative Roll

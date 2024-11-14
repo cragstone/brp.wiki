@@ -21,3 +21,11 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Co-operative Roll](https://github.com/Genii-Locorum/brp/wiki/Co%E2%80%90operative-Roll)
 * [Opposed Roll](https://github.com/Genii-Locorum/brp/wiki/Opposed-Rolls)
 * [Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Combat-Roll)
+
+### Rolls Result Levels
+There are a number of roll result levels
+* Critical Success - Three green certificates
+* Special Success - Two green certificates
+* Success - One green certificate
+* Fail - One red skull
+* Fumble/Malfunction - Two red skulls

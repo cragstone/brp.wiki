@@ -1,4 +1,23 @@
 There are numerous types of Item available in the game.
 
 * [Allegiance](https://github.com/Genii-Locorum/brp/wiki/Allegiance)
+* Armour
+* Character Failing
+* Gear
+* Hit Location
+* Magic
+* Mutation
 * [Passion](https://github.com/Genii-Locorum/brp/wiki/Passion)
+* Personality
+* Personality Trait
+* Power
+* Profession
+* Psychic Ability
+* Reputation
+* Skill
+* Skill Category
+* Sorcery
+* Superpower
+* Superpower Modifier
+* Weapon
+* Wound

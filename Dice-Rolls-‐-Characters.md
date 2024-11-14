@@ -24,8 +24,8 @@ There are several things that can be rolled (Roll Types) and several ways they c
 
 ### Rolls Result Levels
 There are a number of roll result levels
-* Critical Success - Three green certificates - this is a [Successful Check](https://github.com/Genii-Locorum/brp/wiki/Successful-Roles) for XP
-* Special Success - Two green certificates - this is a [Successful Check](https://github.com/Genii-Locorum/brp/wiki/Successful-Roles) for XP
-* Success - One green certificate - this is a [Successful Check](https://github.com/Genii-Locorum/brp/wiki/Successful-Roles) for XP
+* Critical Success - Three green certificates - this is a [Successful Check](https://github.com/Genii-Locorum/brp/wiki/Successful-Checks) for XP
+* Special Success - Two green certificates - this is a [Successful Check](https://github.com/Genii-Locorum/brp/wiki/Successful-Checks) for XP
+* Success - One green certificate - this is a [Successful Check](https://github.com/Genii-Locorum/brp/wiki/Successful-Checks) for XP
 * Fail - One red skull
 * Fumble/Malfunction - Two red skulls

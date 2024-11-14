@@ -12,6 +12,7 @@ There are two buttons at the bottom of the card.
 * **Close Card** will effectively cancel the whole card (it isn't deleted but it it closes the card so any new Combined rolls by the actor are added to a new card).
 * **Resolve** - as long as there are at least two skill checks on the card then clicking on this will make a single dice roll and the dice roll is compared to the two skills to work out the results for each skill.  In this example we rolled 59 - so Drive Car is a success, but Spot is a fail.
 
+Note that only the owner of the actor or a GM can expand the roll section for a skill check.
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/5f0d917e-d998-42ac-bccd-f4b20c27945d">
 
 You can click on the two skills separately to expan the results to see the Raw Score, Difficulty, Flat Modifier and Dice Roll - just like a [Normal Roll](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll)

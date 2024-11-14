@@ -13,7 +13,7 @@ In this case Ted's supporting roll failed (reducing John's target score) but he 
 
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/92712c27-0b22-457a-853e-4ff7bbe5233d">
 
-Clicking on the individual skill checks shows the details of each roll.
+Clicking on the individual skill checks shows the details of each roll (you can see that John got a -10 modifier as Ted failed his roll).
 
 <img width="221" alt="image" src="https://github.com/user-attachments/assets/28f1fa6c-ad40-475d-babb-34eefb152765">
 

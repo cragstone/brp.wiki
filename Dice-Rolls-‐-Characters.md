@@ -20,4 +20,4 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Combined Roll](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls)
 * [Co-operative Roll](https://github.com/Genii-Locorum/brp/wiki/Co%E2%80%90operative-Roll)
 * [Opposed Roll](https://github.com/Genii-Locorum/brp/wiki/Opposed-Rolls)
-* Combat Roll
+* [Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Combat-Roll)

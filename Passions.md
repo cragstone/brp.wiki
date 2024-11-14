@@ -1,0 +1,12 @@
+Passions are an item that can be added to the character sheet and visible via the Passions tab, but only if the Passions game setting is turned on.
+
+Give the passion a name and add details and GM Notes
+
+<img width="391" alt="image" src="https://github.com/user-attachments/assets/16253728-0750-4b6c-b689-00f949aaa909">
+
+
+When added to a character you can input a Base Score and XP.
+
+There is also an XP checkbox which operates in the same way as skills.
+
+<img width="389" alt="image" src="https://github.com/user-attachments/assets/439264a7-79fc-4ef8-9b9c-ea765a69cf2f">

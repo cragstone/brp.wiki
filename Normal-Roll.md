@@ -15,3 +15,5 @@ Clicking on the character icon or the entries to the right will cause the chat m
 <img width="225" alt="image" src="https://github.com/user-attachments/assets/9d4587be-7605-4fad-abb8-7dfa013b2d2f">
 
 In this case you see that the raw score is 29% (this is the adjusted skill score), the roll difficulty was Average, a +10 Modifier was applied and the Dice Roll was 55.
+
+Note that only the owner of the actor or a GM can expand the roll section for a skill check.

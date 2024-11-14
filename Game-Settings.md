@@ -59,6 +59,13 @@ Enter Difficulty Values - rather than selecting the difficulty level from a drop
 
 **XP Fixed Increase** - enter the value for when a successful improvement check is made and you choose the fixed increase. The default is 3.
 
+### Scene Settings
+**When creating NPC** - when you drag an unlinked NPC actor to a scene to create a token, and the Random or Average stats have been filled in then you can set what happens to the NPCs stats by default.  The options are to ask the GM to choose an option, always roll Random Stats, always roll Average stats or do nothing.
+
+**Show NPC Name** - the game system, by default, doesn't show names or resource bars.  This game setting lets you choose the default setting for NPCs when they are dropped on to a scene (not when an NPC is created).  
+
+**Show NPC Resource Bars** - this works in the same way as Show NPC Name but applies to the Resource Bars.
+
 ## Customise
 
 **Starter Skills** - ticking this box will mean any skills flagged as "Starter Skills" will automatically be added to new characters. Because the characters won't have any statistics at this point then the base scores for those variable skills will be zero and will need to be manually amended. This will be addressed when automatic character generation is developed.

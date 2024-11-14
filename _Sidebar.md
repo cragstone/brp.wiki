@@ -2,4 +2,5 @@
 * [BRP IDs](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
 * [Actors (Characters and NPCs)](https://github.com/Genii-Locorum/brp/wiki/Actor-Types)
 * [Dice Rolls - Characters](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters)
+* [XP Improvement Checks](https://github.com/Genii-Locorum/brp/wiki/XP-Improvement-Checks)
 * [Wounds and Healing](https://github.com/Genii-Locorum/brp/wiki/Wounds-and-Healing)

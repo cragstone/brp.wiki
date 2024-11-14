@@ -18,6 +18,6 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Resistance Rolls](https://github.com/Genii-Locorum/brp/wiki/Resistance-Roll) (Characteristics)
 * [POW v POW Roll](https://github.com/Genii-Locorum/brp/wiki/POW-v-POW-Roll) (Characteristics)
 * [Combined Roll](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls)
-* Co-operative Roll
+* [Co-operative Roll](https://github.com/Genii-Locorum/brp/wiki/Co%E2%80%90operative-Roll)
 * Opposed Roll
 * Combat Roll

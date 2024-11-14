@@ -12,4 +12,5 @@ Additional information is available when the allegiance is added to an actor she
 
 <img width="393" alt="image" src="https://github.com/user-attachments/assets/c7240b5f-6016-40cf-b0b0-d8486bd99b74">
 
+
 Go to [Allegiance Rolls](https://github.com/Genii-Locorum/brp/wiki/Allegiance-Roll) for details of making a roll.

@@ -7,7 +7,7 @@ If there isn't an open Co-operative Roll Card then triggering a Co-op roll will 
 Like [Combined Rolls](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls) there are three things to note on the chat card:
 * The "x" by the individual roll name - clicking this removes the particular roll from the card
 * Close Card button - cancels the card without a roll
-* Resolve button - this makes the dice rolls.
+* Resolve button - this makes the dice rolls as long as there are at least two rolls on the card.
 
 In this case Ted's supporting roll failed (reducing John's target score) but he still succeeded, giving an overall Success.
 

@@ -10,3 +10,6 @@ When added to a character you can input a Base Score and XP.
 There is also an XP checkbox which operates in the same way as skills.
 
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/439264a7-79fc-4ef8-9b9c-ea765a69cf2f">
+
+
+Go to [Passion Roll](https://github.com/Genii-Locorum/brp/wiki/Passion-Roll) for details of making a roll/

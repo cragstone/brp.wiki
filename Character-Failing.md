@@ -9,3 +9,5 @@ You can enter a longer description on the second tab and there is a separate tab
 <img width="386" alt="image" src="https://github.com/user-attachments/assets/28ea5a66-8464-4021-9f4e-eb6a0b32aed9">
 
 There is no additional information to add when the item on an actor sheet.
+
+**You can only add a Character Failing to a character if the character has the Superpower Power**

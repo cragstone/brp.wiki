@@ -21,3 +21,5 @@ If the spell has been added to a character sheet then some additional fields are
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/ff8b6dbf-fcff-4c87-8fcc-70413db4eb2a">
 
 See [here](https://github.com/Genii-Locorum/brp/wiki/Magic-Roll) for Magic Spell rolls
+
+**Note: You can only add a Magic Spell to a character it is has the 'Magic' Power.**

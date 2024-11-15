@@ -4,7 +4,7 @@ There are numerous types of Item available in the game.
 * [Armour](https://github.com/Genii-Locorum/brp/wiki/Armour)
 * [Character Failing](https://github.com/Genii-Locorum/brp/wiki/Character-Failing)
 * [Gear](https://github.com/Genii-Locorum/brp/wiki/Gear)
-* Hit Location
+* [Hit Location](https://github.com/Genii-Locorum/brp/wiki/Hit-Location)
 * Magic
 * Mutation
 * [Passion](https://github.com/Genii-Locorum/brp/wiki/Passion)

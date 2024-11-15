@@ -8,6 +8,8 @@ You then enter:
 * ENC Fraction - enter the value of the total ENC of a piece of armour will be divided by to give actual ENC.  For "general" hit locations enter 0.
 * Hit Location Type - select from Limb, Abdomen, Chest, Head and general. This is used to determine what happens when certain damage thresholds are reached.
 
+You can also enter a description on the second tab and GMs have access to a GM Notes tab.
+
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/64aab33a-44d4-40f4-b8b6-28ccc6ca80f0">
 
 When added to an actor sheet the following information is also available

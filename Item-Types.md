@@ -3,7 +3,7 @@ There are numerous types of Item available in the game.
 * [Allegiance](https://github.com/Genii-Locorum/brp/wiki/Allegiance)
 * [Armour](https://github.com/Genii-Locorum/brp/wiki/Armour)
 * [Character Failing](https://github.com/Genii-Locorum/brp/wiki/Character-Failing)
-* Gear
+* [Gear](https://github.com/Genii-Locorum/brp/wiki/Gear)
 * Hit Location
 * Magic
 * Mutation

@@ -15,8 +15,8 @@ You can also enter a description on the second tab and GMs have access to a GM N
 If the spell has been added to a character sheet then some additional fields are available:
 * Scores - you can edit the XP earned, Profession Points, Personal Points, Personality Points and Effects - all which sum up in to the Total score.
 * There are also two options you can toggle on and off
-* * Memorised - is the spell in memory
-* * Improvement Check - have you successfully used the spell and are eligible for an improvement (XP) check in the Development Phase
+  * Memorised - is the spell in memory
+  * Improvement Check - have you successfully used the spell and are eligible for an improvement (XP) check in the Development Phase
 
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/ff8b6dbf-fcff-4c87-8fcc-70413db4eb2a">
 

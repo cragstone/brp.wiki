@@ -14,3 +14,5 @@ Additional information is available when the allegiance is added to an actor she
 
 
 Go to [Allegiance Rolls](https://github.com/Genii-Locorum/brp/wiki/Allegiance-Roll) for details of making a roll.
+
+**Note: You can only add an Allegiance to a character if the game settings allow for Allegiances.**

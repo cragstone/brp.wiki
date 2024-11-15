@@ -10,4 +10,4 @@ You can enter a longer description on the second tab and there is a separate tab
 
 There is no additional information to add when the item on an actor sheet.
 
-**Note: You can only add a Character Failing to a character if the character has the Superpower Power**
+**Note: You can only add a Character Failing to a character if the character has the 'Superpower' Power**

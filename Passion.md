@@ -1,5 +1,3 @@
-Passions are an item that can be added to the character sheet and visible via the Passions tab, but only if the Passions game setting is turned on.
-
 Give the passion a name and add details and GM Notes
 
 <img width="391" alt="image" src="https://github.com/user-attachments/assets/16253728-0750-4b6c-b689-00f949aaa909">
@@ -13,3 +11,5 @@ There is also an XP checkbox which operates in the same way as skills.
 
 
 Go to [Passion Roll](https://github.com/Genii-Locorum/brp/wiki/Passion-Roll) for details of making a roll/
+
+**Note: You can only add a Passion to a character if the game settings allow for Passions.**

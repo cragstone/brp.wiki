@@ -3,7 +3,7 @@ Start by giving the item a name.
 There are then two sections  - Skills and Optional Skills Groups
 
 **Skills**
-Skills dropped in the "Skill" section are those that will (in future) be added to the character sheet.  You can drop Group Skills here.  You will see the skill name along with either the base chance of the skills, "var" if its a variable base or "group" if its a Group skill.  There is a "trashcan" icon to the right of each skill to delete it.  
+Skills dropped in this section are those that will (in future) be added to the character sheet.  You can drop Group Skills here.  You will see the skill name along with either the base chance of the skills, "var" if its a variable base or "group" if its a Group skill.  There is a "trashcan" icon to the right of each skill to delete it.  
 
 What's actually stored isn't the skill - but rather the BRPID and you can see this in the tooltip from the skill name.  This way if you change the underlying skill or create a version with a higher priority then this is automatically reflected here.
 

@@ -8,7 +8,7 @@ There are numerous types of Item available in the game.
 * [Magic Spell](https://github.com/Genii-Locorum/brp/wiki/Magic-Spell)
 * [Mutation](https://github.com/Genii-Locorum/brp/wiki/Mutation)
 * [Passion](https://github.com/Genii-Locorum/brp/wiki/Passion)
-* Personality
+* [Personality](https://github.com/Genii-Locorum/brp/wiki/Personality)
 * Personality Trait
 * Power
 * Profession
@@ -21,3 +21,5 @@ There are numerous types of Item available in the game.
 * Superpower Modifier
 * Weapon
 * Wound
+
+Please remember when creating new items to add [BRPIDs](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)

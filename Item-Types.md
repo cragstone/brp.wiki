@@ -9,7 +9,7 @@ There are numerous types of Item available in the game.
 * [Mutation](https://github.com/Genii-Locorum/brp/wiki/Mutation)
 * [Passion](https://github.com/Genii-Locorum/brp/wiki/Passion)
 * [Personality](https://github.com/Genii-Locorum/brp/wiki/Personality)
-* Personality Trait
+* [Personality Trait](https://github.com/Genii-Locorum/brp/wiki/Personality-Trait)
 * Power
 * Profession
 * Psychic Ability

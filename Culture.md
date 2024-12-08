@@ -10,4 +10,4 @@ You can also add skills and skill groups, just like Professions and Personalitie
 
 There are also tabs for a Description and for GM Notes
 
-<img width="396" alt="image" src="https://github.com/user-attachments/assets/a3820de2-6967-4ffb-9f3e-57fdd1991881">
+<img width="396" alt="image" src="https://github.com/user-attachments/assets/ca89df76-7154-48d6-ac30-b6f8fdc43458">

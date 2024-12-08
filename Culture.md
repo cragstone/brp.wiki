@@ -1,0 +1,13 @@
+At the moment there are several sections to create/edit in a Culture - other than just the name
+
+You can enter the dice to be rolled for the various stats - using the normal Foundry naming (e.g. 3D6 or 4D6kh3 etc). 
+
+You can also add a bonus to the dice roll for the culture (e.g. +1 to STR).
+
+The aim is for the combination of the two to allow for variations in a species.
+
+You can also add skills and skill groups, just like Professions and Personalities, except in this case you also add the cultural bonus at the skill level (rather than say the flat 20% personality bonus applying).
+
+There are also tabs for a Description and for GM Notes
+
+<img width="396" alt="image" src="https://github.com/user-attachments/assets/a3820de2-6967-4ffb-9f3e-57fdd1991881">

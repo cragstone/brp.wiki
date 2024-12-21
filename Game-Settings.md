@@ -11,6 +11,8 @@ Psychic Abilities
 Sorcery
 Superpowers
 
+Under each power you also have the option to enter a custom label for that power in the tab section of Character Sheet (e.g. you might want to display Magic as Power or Mojo).  Leave the input box blank to use the default titles.
+
 ## Optional Rules
 
 **Hits Per Location**- tick the box if you want HPL in your game

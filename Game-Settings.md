@@ -2,6 +2,26 @@ Open the Game Settings > Configure Settings > Basic Role Playing
 
 ![image](https://github.com/user-attachments/assets/e2592d44-5ce5-4330-b5ab-48ed03f8fef9)
 
+You will be presented with the following screen:
+
+![image](https://github.com/user-attachments/assets/d2682df8-2672-457c-8a8a-2721da6949ae)
+
+There are a number of buttons that will open up sub-menus
+
+**Power Rules**
+**Optional Game Rules**
+**Dice Roll Optional Settings**
+**Combat Settings**
+**XP Options**
+**NPC Settings**
+**Character Options**
+**Game Modifiers**
+**Display Options**
+
+The following settings relate to the individual user rather than the whole world.
+
+**Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
+
 ## Powers
 
 Tick the relevant powers that you want to allow in the game. If the box is left unticked you will not be able to add the relevant Power to a character sheet.  The current options are:
@@ -71,8 +91,6 @@ Enter Difficulty Values - rather than selecting the difficulty level from a drop
 ## Customise
 
 **Starter Skills** - ticking this box will mean any skills flagged as "Starter Skills" will automatically be added to new characters. Because the characters won't have any statistics at this point then the base scores for those variable skills will be zero and will need to be manually amended. This will be addressed when automatic character generation is developed.
-
-**Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
 
 **Background#1** - let's you customise the name of the first text box on the Story tab on the character sheet
 

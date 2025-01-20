@@ -12,7 +12,7 @@ There are numerous types of Item available in the game.
 * [Personality](https://github.com/Genii-Locorum/brp/wiki/Personality)
 * [Personality Trait](https://github.com/Genii-Locorum/brp/wiki/Personality-Trait)
 * [Power](https://github.com/Genii-Locorum/brp/wiki/Power)
-* Profession
+* [Profession](https://github.com/Genii-Locorum/brp/wiki/Profession)
 * Psychic Ability
 * Reputation
 * Skill

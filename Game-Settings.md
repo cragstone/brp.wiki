@@ -20,7 +20,7 @@ There are a number of buttons that will open up sub-menus
 
 **[Character Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Character-Options)** - set controls for creation and display of Characters
 
-**[Game Modifiers](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Game-Modifiers)** - set modifiers in the game
+**[Game Modifiers](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Game-Modifiers)** - set modifiers in the game and the game icon.
 
 **[Display Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Display-Options)** - change Actor and Item sheets
 

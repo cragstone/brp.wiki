@@ -17,4 +17,5 @@ There are also tabs for a Description and for GM Notes
 When the personality is **added to a character sheet** then the player will be asked to select the relevant skills and the skill point bonus will automatically be added.
 
 **Note: If you want to remove a Culture from the character sheet, right click the word "Culture" and select "Delete" from the context menu**
+
 ![image](https://github.com/user-attachments/assets/d3afe9ff-c181-47b4-82cc-04f9467a3d50)

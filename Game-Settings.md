@@ -8,9 +8,9 @@ You will be presented with the following screen:
 
 There are a number of buttons that will open up sub-menus
 
-**[Power Rules](https://github.com/Genii-Locorum/brp/wiki/Power-Rules-Game-Settings)**
+**[Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules)**
 
-**Optional Game Rules**
+**[Optional Game Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Optional-Rules)**
 
 **Dice Roll Optional Settings**
 
@@ -30,31 +30,6 @@ The following settings relate to the individual user rather than the whole world
 
 **Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
 
-## Optional Rules
-
-**Hits Per Location**- tick the box if you want HPL in your game
-
-**Include Education** - tick this box to allow characters, NPCs etc to have this optional stat. It will now appear on the character sheet.
-
-**Include Sanity** - tick this box to allow characters, NPCs etc to have this optional stat. Sanity Points will now appear on the character sheet.
-
-**Include Fatigue** - tick this box to allow characters, NPCs etc to have this optional stat. Fatigue Points will now appear on the character sheet.
-
-**Use Magic Points** - tick this box to rename Power Points to Magic Points.
-
-**Skill Bonus** - choose from no bonus scores, simple bonus scores or advanced bonus scores
-
-
-
-**Use Random Armour Values** - this uses random armour values (e.g. 1D6) rather than fixed values (e.g. 2)
-
-**Include Allegiances** - this adds the 'Social' tab to the character sheet and lets Allegiance items be added to the character
-
-**Include Passions** - this adds the 'Pers' tab to the character sheet and lets Passion items be added to the character
-
-**Reputation Scores** - select from "None" (for no reputations), "Single" to allow one reputation item, which is shown on the 'Social' tab or "Multiple" to allow multiple reputation items.
-
-**Include Personality Traits** - this adds the 'Pers' tab to the character sheet and lets Personality Trait items be added to the character
 
 ## Dice Roll Optional Settings
 

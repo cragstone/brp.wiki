@@ -12,9 +12,9 @@ There are a number of buttons that will open up sub-menus
 
 **[Optional Game Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Optional-Rules)**
 
-**Dice Roll Optional Settings**
+**[Dice Roll Optional Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Dice-Roll-Optional-Settings)**
 
-**Combat Settings**
+**[Combat Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Combat-Settings)**
 
 **XP Options**
 
@@ -30,16 +30,6 @@ The following settings relate to the individual user rather than the whole world
 
 **Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
 
-
-## Dice Roll Optional Settings
-
-Enter Difficulty Values - rather than selecting the difficulty level from a drop down menu you enter the difficulty value as a figure (e.g. 2 is the equivalent of easy, 0.5 = difficult). Please note that in this case Characteristics are not multiplied by 5 as a default, so if you want an average roll for STR then you need to enter 5.
-
-**Allow Impossible Rolls** - this adds "Impossible" as a difficulty level when making the appropriate dice rolls. The chance of success is always only 1%
-
-**Always make Resistance Rolls** - when active if the chance of success is always in the range 1%-99% so there is always a 1% chance of success or failure.
-
-**Detailed Resistance Rolls** - when making resistance rolls rather than a simple Success/Failure result you can have Critical, Special and Fumble results as well.
 
 ## Game Modifiers
 

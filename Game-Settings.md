@@ -8,7 +8,7 @@ You will be presented with the following screen:
 
 There are a number of buttons that will open up sub-menus
 
-**Power Rules**
+**[Power Rules](https://github.com/Genii-Locorum/brp/wiki/Power-Rules-Game-Settings)**
 
 **Optional Game Rules**
 
@@ -29,17 +29,6 @@ There are a number of buttons that will open up sub-menus
 The following settings relate to the individual user rather than the whole world.
 
 **Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
-
-## Powers
-
-Tick the relevant powers that you want to allow in the game. If the box is left unticked you will not be able to add the relevant Power to a character sheet.  The current options are:
-Magic
-Mutations
-Psychic Abilities
-Sorcery
-Superpowers
-
-Under each power you also have the option to enter a custom label for that power in the tab section of Character Sheet (e.g. you might want to display Magic as Power or Mojo).  Leave the input box blank to use the default titles.
 
 ## Optional Rules
 

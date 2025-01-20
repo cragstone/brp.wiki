@@ -1,6 +1,6 @@
 Start by giving the Profession a name.
 
-## Details Tab
+### Details Tab
 There are then two sections to complete - Skills and Optional Skills Groups
 
 **Skills** Skills dropped in this section are those that will be added to the character sheet when the personality is added. You can drop Group Skills here. You will see the skill name along with either the base chance of the skills, "var" if its a variable base or "group" if its a Group skill. There is a "trashcan" icon to the right of each skill to delete it.
@@ -11,13 +11,18 @@ If you see "Invalid" in the skill name it means that the system can't find a mat
 
 **Optional Skill Groups** Click on the "+" icon to the right of "Optional Skill Groups" to create an Optional Group (you can create multiple optional groups) and then enter the number of skills from the list that the player can choose. Drag skills to the group - they will appear and operate in the same way as the "skills" section above. Click on the "-" icon to the left of the particular optional group to delete the group.
 
-## Powers Tab
+### Powers Tab
+You can drag powers to this section and they will be added to the character when the profession is added.
 
-You can also enter a description on the second tab and GMs have access to a GM Notes tab.
+### Wealth Tab
+Enter the minimum and maximum wealth levels for the profession.  When the profession is added to a character you will get to select the actual Wealth level for the character from these limits.
 
-image
-When the personality is dropped on to a character then the player will be asked to select the relevant skills and the +20 skill point bonus will automatically be added.
+You can also enter a description on the "Description" tab and GMs have access to a GM Notes tab.
 
-Note: You can only add a Personality to a character if the game settings allow for Personalities. If you want to remove the personality from a character sheet, right click the word "Personality" and choose 'Delete'
+![image](https://github.com/user-attachments/assets/4d4f0c37-57e2-497b-96b8-7820abdc4a0c)
 
-image
+When the Profession is dropped on to a character then the player will be asked to select the relevant skills, powers and wealth level.  The skills will be flagged as "Professional" skills - look at the Character Sheet Skills tab when character sheet is unlocked - the skills will have a dark blue background.
+
+Note: If you want to remove the Profession from a character sheet, right click the word "Profession" and choose 'Delete'
+
+![image](https://github.com/user-attachments/assets/4a722f09-894e-4c5e-9ec5-b7d5ce63c318)

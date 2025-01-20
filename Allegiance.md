@@ -8,7 +8,13 @@ Enter the Benefits of the allegiance on the Benefits tab.  There is no automatio
 
 A GM also has access to a GM Notes tab to enter any relevant information.
 
-**When on an actor sheet** additional information is available - Base Score, Improvement Points (XP), a title and two toggles - are you an enemy of the allegiance and allegiance improvement (XP check).
+**When on an actor sheet** additional information is available - 
+* Base Score, 
+* Improvement Points (XP), 
+* Total score (Base + Improvement)
+* A title 
+* Allegiance Enemy - are you an enemy of the allegiance
+* Allegiance improvement - an XP check
 
 <img width="393" alt="image" src="https://github.com/user-attachments/assets/c7240b5f-6016-40cf-b0b0-d8486bd99b74">
 

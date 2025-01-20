@@ -16,7 +16,7 @@ There are numerous types of Item available in the game.
 * Psychic Ability
 * Reputation
 * Skill
-* Skill Category
+* [Skill Category](https://github.com/Genii-Locorum/brp/wiki/Skill-Category)
 * Sorcery
 * Superpower
 * Superpower Modifier

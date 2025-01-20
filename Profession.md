@@ -23,6 +23,6 @@ You can also enter a description on the "Description" tab and GMs have access to
 
 When the Profession is dropped on to a character then the player will be asked to select the relevant skills, powers and wealth level.  The skills will be flagged as "Professional" skills - look at the Character Sheet Skills tab when character sheet is unlocked - the skills will have a dark blue background.
 
-Note: If you want to remove the Profession from a character sheet, right click the word "Profession" and choose 'Delete'
+**Note: If you want to remove the Profession from a character sheet, right click the word "Profession" and choose 'Delete'**
 
 ![image](https://github.com/user-attachments/assets/4a722f09-894e-4c5e-9ec5-b7d5ce63c318)

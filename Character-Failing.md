@@ -2,7 +2,7 @@ When creating this item start with the name.
 
 You can then enter:
 * Character Points rewarded for taking the failing
-* A one line short description that appears on the actor sheet.
+* A one line short description that appears on the actor sheet.  If this is left blank then the Character Failing Name will be displayed on the actor sheet.
 
 You can enter a longer description on the second tab and there is a separate tab for GMs to record notes.
 

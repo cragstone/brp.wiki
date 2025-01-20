@@ -9,13 +9,21 @@ You will be presented with the following screen:
 There are a number of buttons that will open up sub-menus
 
 **Power Rules**
+
 **Optional Game Rules**
+
 **Dice Roll Optional Settings**
+
 **Combat Settings**
+
 **XP Options**
+
 **NPC Settings**
+
 **Character Options**
+
 **Game Modifiers**
+
 **Display Options**
 
 The following settings relate to the individual user rather than the whole world.

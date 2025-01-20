@@ -3,7 +3,7 @@ Start by giving the item a name.
 There are then two sections  - Skills and Optional Skills Groups
 
 **Skills**
-Skills dropped in this section are those that will (in future) be added to the character sheet.  You can drop Group Skills here.  You will see the skill name along with either the base chance of the skills, "var" if its a variable base or "group" if its a Group skill.  There is a "trashcan" icon to the right of each skill to delete it.  
+Skills dropped in this section are those that will be added to the character sheet when the personality is added.  You can drop Group Skills here.  You will see the skill name along with either the base chance of the skills, "var" if its a variable base or "group" if its a Group skill.  There is a "trashcan" icon to the right of each skill to delete it.  
 
 What's actually stored isn't the skill - but rather the BRPID and you can see this in the tooltip from the skill name.  This way if you change the underlying skill or create a version with a higher priority then this is automatically reflected here.
 
@@ -21,4 +21,5 @@ You can also enter a description on the second tab and GMs have access to a GM N
 
 When the personality is dropped on to a character then the player will be asked to select the relevant skills and the +20 skill point bonus will automatically be added.
 
-**Note: You can only add a Personality to a character if the game settings allow for Personalities.**
+**Note: You can only add a Personality to a character if the game settings allow for Personalities.
+        If you want to remove the personality from a character sheet, right click the word "Personality" and choose 'Delete'**

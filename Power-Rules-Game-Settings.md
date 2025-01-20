@@ -1,5 +1,3 @@
-## Powers
-
 Tick the relevant powers that you want to allow in the game. If the box is left unticked you will not be able to add the relevant Power to a character sheet.  The current options are:
 Magic
 Mutations

@@ -6,7 +6,7 @@ Currently there are two options
 
 **Development Phase** 
 This can be toggled on and off but is always reset to off when the game is reloaded.  
-Whilst the development phase is on characters can make XP Improvement checks.
+Whilst the development phase is on characters can make XP Improvement checks and redistribute characteristic points.
 
 **Bestiary Mode**
 This can be toggled on and off but is always reset to off when the game is reloaded.  

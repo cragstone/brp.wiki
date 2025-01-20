@@ -15,7 +15,7 @@ You can also enter a description on the second tab and GMs have access to a GM N
 When added to an actor sheet the following information is also available
 * Hit Point Adjustment - you can increase or decrease the maximum Hit Points for this hit location (a positive number increases the HP)
 * There are then some statuses determined by the hit location type:
-  * Injured - this is determined by wounds and can not be toggled) 
+  * Injured - this is determined by wounds and can not be toggled 
   * Incapacitated - this is determined by wounds and can not be toggled
   * Severed (limbs only) - can be toggled
   * Unconscious (non-limbs) - can be toggled

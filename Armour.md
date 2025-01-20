@@ -19,7 +19,7 @@ You can also enter a description on the second tab and GMs have access to a GM N
 
 <img width="389" alt="image" src="https://github.com/user-attachments/assets/c179853f-c3f4-4906-af84-dbc92f267755">
 
-If the items is on an actor sheet then the following fields are also available:
+If the items is **on an actor sheet** then the following fields are also available:
 * Actual ENC - this field is calculated based on the ENC of the armour, the hit location it's on (if applicable) and the carried status
 * If using Hits Per Location this will show the hit location the piece of armour is on
 * Carry Status - carried, worn, packed or stored - armour ENC only applies if the armour is carried

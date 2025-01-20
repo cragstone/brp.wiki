@@ -18,4 +18,4 @@ The opposed score is calculated as 100% - total score, i.e. the sum of the pair 
 
 Go to [Personality Trait Rolls](https://github.com/Genii-Locorum/brp/wiki/Personality-Traits) for details of making a roll.
 
-Note: You can only add a Personality Trait to a character if the game settings allow for them.
+**Note: You can only add a Personality Trait to a character if the game settings allow for them.**

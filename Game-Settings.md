@@ -6,23 +6,23 @@ You will be presented with the following screen:
 
 There are a number of buttons that will open up sub-menus
 
-**[Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules)**
+**[Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules)** - this controls the powers (Magic, Mutation etc) are configured
 
-**[Optional Game Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Optional-Rules)**
+**[Optional Game Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Optional-Rules)** - controls which Optional Game Rules are implemented
 
-**[Dice Roll Optional Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Dice-Roll-Optional-Settings)**
+**[Dice Roll Optional Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Dice-Roll-Optional-Settings)** - controls how Dice Rolls are made
 
-**[Combat Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Combat-Settings)**
+**[Combat Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Combat-Settings)** - set initiative and other combat settings
 
-**[XP Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-XP-Options)**
+**[XP Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-XP-Options)** - controls XP checks
 
-**[NPC Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-NPC-Settings)**
+**[NPC Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-NPC-Settings)** - set controls relating to creation and display of NPCs
 
-**[Character Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Character-Options)**
+**[Character Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Character-Options)** - set controls for creation and display of Characters
 
-**[Game Modifiers](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Game-Modifiers)**
+**[Game Modifiers](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Game-Modifiers)** - set modifiers in the game
 
-**[Display Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Display-Options)**
+**[Display Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Display-Options)** - change Actor and Item sheets
 
 The following settings relate to the individual user rather than the whole world.
 

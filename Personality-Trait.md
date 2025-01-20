@@ -4,7 +4,13 @@ When creating a personality trait you give the item a name and an opposed trait 
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 
-Additional information is available when the personality trait is added to an actor sheet - Base Score, Improvement Points (XP), a total score and opposed score (these are calculated fields) and two toggles - an improvement (XP check) for the trait and one for the opposing trait.
+Additional information is available when the personality trait is **added to an actor sheet**.
+* Base Score
+* Improvement Points (XP)
+* Total score (which is calculated = Base + XP)
+* Opposed score (which is calculated)
+* Improvement (XP check) for the trait, which can be toggled
+* Opposing trait Improvement check which can be toggled.
 
 The opposed score is calculated as 100% - total score, i.e. the sum of the pair is always 100% and neither can go below zero or above 100.
 

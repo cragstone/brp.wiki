@@ -22,7 +22,7 @@ There are a number of buttons that will open up sub-menus
 
 **[Game Modifiers](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Game-Modifiers)**
 
-**Display Options**
+**[Display Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Display-Options)**
 
 The following settings relate to the individual user rather than the whole world.
 

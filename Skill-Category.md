@@ -17,7 +17,7 @@ You can also enter a description on the "Description" tab and the GM has access 
 
 ![image](https://github.com/user-attachments/assets/4b93d6b1-36b5-4437-94a7-edd8147ba5c7)
 
-When **added to an  actor sheet* you will see the bonus score, can enter a manual adjustment, and then see the total score.
+When **added to an  actor sheet** you will see the bonus score, can enter a manual adjustment, and then see the total score.
 
 ![image](https://github.com/user-attachments/assets/e64d919e-9d7d-48c3-a7d8-9561b8ad0300)
 

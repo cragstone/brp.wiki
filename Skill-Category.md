@@ -2,10 +2,10 @@ After giving the Skill Category a name, add a [BRPID](https://github.com/Genii-L
 
 You then enter data in two sections
 
-## Simple
+### Simple
 Choose the Characteristic or "None" for the "Simple" bonus calculation.  This is generally half the stat.  Choosing None will return a zero bonus.
 
-## Advanced
+### Advanced
 For each Characteristic choose the impact the stat has on the bonus calculation:
 None: No impact
 Primary: +1% for every point above 10, -1% for every point below 10

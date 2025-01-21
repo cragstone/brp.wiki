@@ -19,7 +19,7 @@ There are numerous types of Item available in the game.
 * [Skill Category](https://github.com/Genii-Locorum/brp/wiki/Skill-Category)
 * [Sorcery](https://github.com/Genii-Locorum/brp/wiki/Sorcery)
 * [Superpower](https://github.com/Genii-Locorum/brp/wiki/Superpower)
-* Superpower Modifier
+* [Superpower Modifier](https://github.com/Genii-Locorum/brp/wiki/Superpower-Modifier)
 * Weapon
 * Wound
 

@@ -1,4 +1,4 @@
-Enter the cultures name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+Enter the culture's name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
 
 You can enter the dice to be rolled for the various stats - using the normal Foundry dice roll formulae (e.g. 3D6 or 4D6kh3 etc). 
 

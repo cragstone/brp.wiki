@@ -39,3 +39,14 @@ There are number of toggle Options
 * Stun - weapon can stun the target
 
 ![image](https://github.com/user-attachments/assets/7d6dbe38-d2a7-4299-a2f6-bb17446a0dde)
+
+When **added to an actor sheet** the following information is available:
+* Actual ENC - the actual Encumbrance is displayed factoring in the equipped status
+* Status - is the weapon being carried, packed or stored.  Only weapons that are carried count to encumbrance
+* Current HP - enter the current HP of the weapon
+* Current Ammo - enter the current ammo for the weapon
+* Quantity - enter the number of weapons
+
+![image](https://github.com/user-attachments/assets/79eac5c0-b8da-441e-9d8b-c2f42dbd32a2)
+
+**Note: When adding a weapon to a character, if the character doesn't have any of the skills, one will be added to the character**

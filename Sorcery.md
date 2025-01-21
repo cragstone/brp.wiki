@@ -17,4 +17,4 @@ You also have an additional toggle option to show whether the spell is memorised
 
 ![image](https://github.com/user-attachments/assets/c0ef8146-be42-4a90-854c-7a746e9efabe)
 
-**Note: You can only add Sorcery spells to a character if the Game Settings allow Sorcery and the relevant power has been added to the character**
+**Note: You can only add Sorcery spells to a character if it has the "Sorcery" power**

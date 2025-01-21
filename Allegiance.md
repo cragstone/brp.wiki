@@ -1,5 +1,7 @@
 When creating an allegiance you give the item a name and an opposed allegiance name.  This opposed allegiance name is simply text - it doesn't link to another allegiance.  You will need to create the opposed allegiance manually (Chaos and Order in this example).
 
+Add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+
 <img width="388" alt="image" src="https://github.com/user-attachments/assets/096bc280-21f2-4e12-bb67-7bf3346c0bd0">
 
 Enter a Description of the allegiance on the Description tab.

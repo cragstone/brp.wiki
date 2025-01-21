@@ -1,4 +1,4 @@
-Start by giving the spell a name then enter the following information:
+Start by giving the spell a name, add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs), then enter the following information:
 
 * Type - select from Damage, Healing or Other.  This links to the impact below.
 * Category - select the skill Category that will drive the bonus for casting - this will usually be 'Mental'
@@ -12,7 +12,7 @@ You can also enter a description on the second tab and GMs have access to a GM N
 
 <img width="393" alt="image" src="https://github.com/user-attachments/assets/bc8dbba4-c834-486f-a688-9cd8230bccaf">
 
-If the spell has been **added to a character sheet** then some additional fields are available:
+If the spell has been **added to an actor sheet** then some additional fields are available:
 * Scores - you can edit the XP earned, Profession Points, Personal Points, Personality Points, Culture Points and Effects - all which sum up in to the Total score.
 * There are also two options you can toggle on and off
   * Memorised - is the spell in memory

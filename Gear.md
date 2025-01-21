@@ -1,4 +1,4 @@
-Gear is general equipment.  Start with a name for the item.
+Gear is general equipment.  Start with a name for the item and then add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
 
 You can now enter:
 * ENC - the encumbrance for one of the item

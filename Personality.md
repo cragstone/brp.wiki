@@ -19,7 +19,7 @@ You can also enter a description on the second tab and GMs have access to a GM N
 <img width="395" alt="image" src="https://github.com/user-attachments/assets/c574a1d4-fdd2-4d04-befc-086ce63316fd">
 
 
-When the personality is **dropped on to a actor sheet** then the player will be asked to select the relevant skills and the +20 skill point bonus will automatically be added.
+When the personality is **dropped on to a character sheet** then the player will be asked to select the relevant skills and the +20 skill point bonus will automatically be added.
 
 **Note: You can only add a Personality to a character if the game settings allow for Personalities.
         If you want to remove the personality from a character sheet, right click the word "Personality" and choose 'Delete'**

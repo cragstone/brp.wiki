@@ -22,4 +22,4 @@ If the spell has been **added to an actor sheet** then some additional fields ar
 
 See [here](https://github.com/Genii-Locorum/brp/wiki/Magic-Roll) for Magic Spell rolls
 
-**Note: You can only add a Magic Spell to a character it is has the 'Magic' Power.**
+**Note: You can only add a Magic Spell to a character if it is has the 'Magic' Power.**

@@ -1,4 +1,4 @@
-Start the item creation by giving it a name.
+Start the item creation by giving it a name and then add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
 
 Then enter the following:
 * Impact - select from Advantage or Disadvantage

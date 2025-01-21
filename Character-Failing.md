@@ -1,4 +1,4 @@
-When creating this item start with the name.
+When creating this item start with the failing and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
 
 You can then enter:
 * Character Points rewarded for taking the failing

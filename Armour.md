@@ -1,4 +1,6 @@
-When creating armour start with the name, then add the Armour Value (you will be asked for both Fixed and Random armour values irrespective of the game setting).
+When creating armour start with the name, then add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+
+Next add the Armour Value (you will be asked for both Fixed and Random armour values irrespective of the game setting).
 
 If you toggle the Ballistic Armour option on you can also enter Ballistic Armour Values (fixed and random).
 

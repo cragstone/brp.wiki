@@ -1,9 +1,9 @@
-Give the passion a name and add details and GM Notes
+Give the passion a name, add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs), and add details and GM Notes
 
 <img width="391" alt="image" src="https://github.com/user-attachments/assets/16253728-0750-4b6c-b689-00f949aaa909">
 
 
-When **added to a character sheet* you can input a Base Score and XP.
+When **added to an actor sheet* you can input a Base Score and XP.
 
 There is also an XP checkbox which operates in the same way as skills.
 

@@ -1,4 +1,4 @@
-At the moment there are several sections to create/edit in a Culture - other than just the name
+Enter the cultures name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
 
 You can enter the dice to be rolled for the various stats - using the normal Foundry dice roll formulae (e.g. 3D6 or 4D6kh3 etc). 
 
@@ -14,7 +14,7 @@ There are also tabs for a Description and for GM Notes
 
 ![image](https://github.com/user-attachments/assets/2bda3dda-3955-4bc7-a0ea-664462a089bf)
 
-When the personality is **added to a character sheet** then the player will be asked to select the relevant skills and the skill point bonus will automatically be added.
+When the personality is **added to an actor sheet** then the player will be asked to select the relevant skills and the skill point bonus will automatically be added.
 
 **Note: If you want to remove a Culture from the character sheet, right click the word "Culture" and select "Delete" from the context menu**
 

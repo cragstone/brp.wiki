@@ -21,6 +21,6 @@ There are numerous types of Item available in the game.
 * [Superpower](https://github.com/Genii-Locorum/brp/wiki/Superpower)
 * [Superpower Modifier](https://github.com/Genii-Locorum/brp/wiki/Superpower-Modifier)
 * [Weapon](https://github.com/Genii-Locorum/brp/wiki/Weapon)
-* Wound
+* [Wound](https://github.com/Genii-Locorum/brp/wiki/Wound)
 
 Please remember when creating new items to add [BRPIDs](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)

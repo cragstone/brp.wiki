@@ -4,7 +4,7 @@ A number of tab titles will be shown on the tab bar depending on items the chara
 
 The padlock icon to the right of the tab names is toggled to lock and unlock the character sheet.
 
-The title that is highlighted (Skills in the above image) determines the detail shown in the Tab Window below.
+The title that is highlighted (Skills in the above image) determines the detail shown in the Tab Window.
 
 Right clicking on the tab name can open up a context menu giving some options.
 

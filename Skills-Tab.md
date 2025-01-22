@@ -11,3 +11,12 @@ An alternative list order (by Category, then Skill Name/specialism) can be toggl
 
 There is a context menu from the Skill Category that lets you view or delete the [Skill Category](https://github.com/Genii-Locorum/brp/wiki/Skill-Category) item.
 
+You can also access a context menu from the Skill Name in which you can:
+* Make a Normal Skill Roll
+* Make a Combined Skill Roll
+* Make an Opposed Skill Roll
+* Make a Cooperative Skill Roll
+* XP Gain (1D6) - only in Development Mode and with the skill having an XP check
+* XP Gain (3) - only in Development Mode and with the skill having an XP check
+* View the [Skill Item Sheet](https://github.com/Genii-Locorum/brp/wiki/Skill)
+* Delete the Skill

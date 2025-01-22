@@ -9,7 +9,7 @@ An alternative list order (by Category, then Skill Name/specialism) can be toggl
 
 ![image](https://github.com/user-attachments/assets/ea0478ed-bcbe-4a0f-bad5-163097105c92)
 
-There is a context menu from the Skill Category that lets you view or delete the [Skill Category](https://github.com/Genii-Locorum/brp/wiki/Skill-Category) item.
+You can make a [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll) by clicking on the skill score.  There is a context menu from the Skill Category that lets you view or delete the [Skill Category](https://github.com/Genii-Locorum/brp/wiki/Skill-Category) item.
 
 You can also access a context menu from the Skill Name in which you can:
 * Make a Normal Skill Roll
@@ -20,3 +20,10 @@ You can also access a context menu from the Skill Name in which you can:
 * XP Gain (3) - only in Development Mode and with the skill having an XP check
 * View the [Skill Item Sheet](https://github.com/Genii-Locorum/brp/wiki/Skill)
 * Delete the Skill
+
+### Unlocked
+The skills are listed in alphabetical order based on Skill Name (then specialism)
+
+![image](https://github.com/user-attachments/assets/5c8d1af2-b3b0-4ce0-a50d-9e870f55d9f0)
+
+You can edit any of the value except the total and skill category.  You can make a [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll) by clicking on the skill score and you can access the skill context menu from the Skill Name.

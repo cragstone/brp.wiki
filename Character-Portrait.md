@@ -1,0 +1,1 @@
+Click on the portrait to open the file picker to change the character's icon

@@ -12,6 +12,7 @@ You can see details of wounds, and treat them, from the "Combat tab".
 ### Power Points
 Depending on the Optional Rules Games Settings this may appear as Magic Points.
 You can enter the current PP, but the Max PP are automatically calculated.  Max Power Points can be adjusted from the "Char tab".
+
 ![image](https://github.com/user-attachments/assets/648e2832-8a7f-4daa-8eff-bb0acf5347d9)
 
 Clicking the solid Lightning Bolt icon (to the left of Current PP) spends 1 PP, and clicking on the inverse lighting bolt to the right increases Current PP by 1, up to the Max PP.

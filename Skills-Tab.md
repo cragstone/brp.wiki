@@ -26,4 +26,4 @@ The skills are listed in alphabetical order based on Skill Name (then specialism
 
 ![image](https://github.com/user-attachments/assets/5c8d1af2-b3b0-4ce0-a50d-9e870f55d9f0)
 
-You can edit any of the value except the total and skill category.  You can make a [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll) by clicking on the skill score and you can access the skill context menu from the Skill Name.
+You can edit any of the value except the totals and cat values.  You can make a [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll) by clicking on the skill score and you can access the skill context menu from the Skill Name.

@@ -18,4 +18,5 @@ The available tabs are:
 * **Psychic** - lists the psychic abilities the character has.  This is only visible is the character has the Psychic Power.#
 * **Sorcery** - lists the sorcery spells the character knows.  This is only visible is the character has the Sorcery Power.#
 * **Super** - lists the superpowers the character has.  This is only visible is the character has the Superpower Power.#
+#The context menu for these tab names will let you view the superpower and, if the character sheet is unlocked, to delete the power.  The names of the tabs can be changed in the [Power Rules Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules).
 

@@ -10,7 +10,7 @@ Right clicking on the tab name can open up a context menu giving some options.
 
 The available tabs are:
 
-* **Skills** - shows the skills the character has.  The context menu will allow you to rearrange the order the skills are shown in.  When Development mode is on, the context menu also allows you to make XP Improvement Rolls.
+* **Skills** - shows the skills the character has.  The context menu will allow you to rearrange the order the skills are shown in.  When Development mode is on, the context menu also allows you to make [XP Improvement Rolls](https://github.com/Genii-Locorum/brp/wiki/XP-Improvement-Checks).
 * **Combat** - shows the Weapons a character has, the Hit Locations and wounds taken.  The context menu allows you to carry out Natural Healing or Heal All Wounds.
 * **Items** - lists the armour and equipment the character has.  There is no context menu.
 * **Magic** - lists the magic spells the character knows.  This is only visible is the character has the Magic Power.#

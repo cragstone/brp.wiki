@@ -1,0 +1,21 @@
+A number of tab titles will be shown on the tab bar depending on items the character may have.  Some will always appear.
+
+![image](https://github.com/user-attachments/assets/7e1c6131-e094-4233-85e3-6ec1f9d35876)
+
+The padlock icon to the right of the tab names is toggled to lock and unlock the character sheet.
+
+The title that is highlighted (Skills in the above image) determines the detail shown in the Tab Window below.
+
+Right clicking on the tab name can open up a context menu giving some options.
+
+The available tabs are:
+
+* **Skills** - shows the skills the character has.  The context menu will allow you to rearrange the order the skills are shown in.  When Development mode is on, the context menu also allows you to make XP Improvement Rolls.
+* **Combat** - shows the Weapons a character has, the Hit Locations and wounds taken.  The context menu allows you to carry out Natural Healing or Heal All Wounds.
+* **Items** - lists the armour and equipment the character has.  There is no context menu#
+* **Magic** - lists the magic spells the character knows.  This is only visible is the character has the Magic Power.#
+* **Mutation** - lists the mutations the character has.  This is only visible is the character has the Mutation Power.#
+* **Psychic** - lists the psychic abilities the character has.  This is only visible is the character has the Psychic Power.#
+* **Sorcery** - lists the sorcery spells the character knows.  This is only visible is the character has the Sorcery Power.#
+* **Super** - lists the superpowers the character has.  This is only visible is the character has the Superpower Power.#
+

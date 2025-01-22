@@ -1,7 +1,7 @@
 The Character Sheet is split in to a number of sections:
 
 * A - [Game logo](https://github.com/Genii-Locorum/brp/wiki/Game-Logo)
-* B - Personal Details
+* B - [Personal Details](https://github.com/Genii-Locorum/brp/wiki/Personal-Details)
 * C - Characteristics
 * D - Portrait and [Statuses](https://github.com/Genii-Locorum/brp/wiki/Character-Statuses)
 * E - Secondary Characteristics

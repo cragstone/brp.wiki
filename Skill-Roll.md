@@ -11,4 +11,4 @@ Clicking on a weapon skill will make a normal skill roll, not a combat roll.
 ### Right click on the skill name (e.g. Climb)
 This will bring up the context menu and gives you options for the above roll but in addition you can also make a **Cooperative roll**.
 
-<img width="586" alt="image" src="https://github.com/user-attachments/assets/c1627915-33ba-4b38-b0be-afeadc26d2f4">
+![image](https://github.com/user-attachments/assets/e3f6dc14-6f1b-4b68-a516-c89264647c1e)

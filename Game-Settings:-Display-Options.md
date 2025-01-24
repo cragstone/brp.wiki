@@ -1,5 +1,27 @@
-This tab is to change the look of the sheets used in Foundry BRP (e.g. the character sheet)
+This tab is to change the look of the [character sheet]((https://github.com/Genii-Locorum/brp/wiki/Character-Sheet)) used in Foundry BRP.  It is in it's early stage so please proceed with caution.
 
-**Actor Sheet Background Colour** - enter an RGBA or Hex code for the main background of the actor sheet  e.g. 'rgba(0,141,142)' or '#008080'.
+Where you can enter a colour you can enter an RGBA code, a Hex code or colour name e.g. 'rgba(0,141,142)' or '#008080' or blue
 
-**Secondary Background Colour** - enter an RGBA or Hex code to change the colour of the "tab bar" or "Game Logo" bar on the [character sheet](https://github.com/Genii-Locorum/brp/wiki/Character-Sheet)
+**Character Sheet Font Colour** - you can change the majority of the text on the character sheet.
+
+**Character Sheet Title Colour** - you can change the colour of the title text .
+
+**Tab bar font colour** - you can change the colour of the "words" on the tab bar.
+
+**Active tab font colour** - change the colour of the name of the active tab, on the tab bar.
+
+**Active tab shadow colour** - change the colour of the shadow of the name of the active tab, on the tab bar.
+
+**Tab bar hover colour** - change the colour of the font of the words on the tab bar when you hover over the words.
+
+**Tab bar hover shadow colour** - change the colour of the shadow of the words on the tab bar when you hover over the words.
+
+**Character Sheet Rollable Font Colour** - change the colour of rollable or other highlightable text on the character sheet.
+
+**Character Sheet Rollable Shadow Colour** - change the colour of the shadow of rollable or other highlightable text on the character sheet.
+
+**Character sheet background image** - select an image file to be shown as the background of the character sheet.
+
+**Actor Sheet Background Colour** - change the colour for the main background of the actor sheet.  If there is a background image this will override the colour.
+
+**Secondary Background Colour** - change the colour of the "tab bar" and "Game Logo" bar on the character sheet.

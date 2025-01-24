@@ -27,3 +27,9 @@ Where you can enter a colour you can enter an RGBA code, a Hex code or colour na
 **Actor Sheet Background Colour** - change the colour for the main background of the actor sheet.  If there is a background image this will override the colour.
 
 **Secondary Background Colour** - change the colour of the "tab bar" and "Game Logo" bar on the character sheet.
+
+**Character Sheet Main Font** - you can change the main font on the character sheet.
+
+**Character Sheet Title Font** - you can change the title font on the character sheet.
+
+**Character Sheet Title Font Size** - you can change the size on the title font on the character sheet.

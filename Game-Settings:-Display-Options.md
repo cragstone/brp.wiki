@@ -22,6 +22,8 @@ Where you can enter a colour you can enter an RGBA code, a Hex code or colour na
 
 **Character sheet background image** - select an image file to be shown as the background of the character sheet.
 
+**Character Sheet Logo** - this option lets you customise the log at the top centre of the character sheet (it shows "BASIC ROLE PLAYING" as the default). The image should be no more than 58px high by 700 wide (it doesn't need to be that big). Save the image in your world setup to prevent the file being deleted if the game is updated.
+
 **Actor Sheet Background Colour** - change the colour for the main background of the actor sheet.  If there is a background image this will override the colour.
 
 **Secondary Background Colour** - change the colour of the "tab bar" and "Game Logo" bar on the character sheet.

@@ -8,9 +8,17 @@ This sub-menu has various optional game rules.
 
 **Include Fatigue** - tick this box to allow characters, NPCs etc to have this optional stat. Fatigue Points will now appear on the character sheet.
 
+**Hit Point Label** - if this is populated then this is used instead of Hit Points.
+
+**Hit Point Label Abbreviation** - if this is populated then this is used instead of HP abbreviation.
+
 **Power Point Label** - if this is populated then this is used instead of Power Points.
 
 **Power Point Label Abbreviation** - if this is populated then this is used instead of PP abbreviation.
+
+**Fatigue Point Label** - if this is populated then this is used instead of Fatigue Points.
+
+**Fatigue Point Label Abbreviation** - if this is populated then this is used instead of FP abbreviation.
 
 **Skill Bonus** - choose how the [Skill Category](https://github.com/Genii-Locorum/brp/wiki/Skill-Category) Bonus is calculated - options are no bonus scores, simple bonus scores or advanced bonus scores
 

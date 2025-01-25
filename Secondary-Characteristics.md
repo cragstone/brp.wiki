@@ -1,4 +1,4 @@
-The secondary characteristics available and in some cases the labels used are controlled from the [Optional Rules Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Optional-Rules).
+The secondary characteristics available and in some cases the labels used are controlled from the [Optional Rules Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Optional-Rules).  If you've changed the labels then the character sheet may have different names to those below.
 
 ### Hit Points
 Hit Points (current and maximum) are automatically calculated.  Max Hit Points can be adjusted from the "Char tab".
@@ -10,7 +10,6 @@ You can see details of wounds, and treat them, from the "Combat tab".
 
 
 ### Power Points
-Depending on the Optional Rules Games Settings this may appear as Magic Points.
 You can enter the current PP, but the Max PP are automatically calculated.  Max Power Points can be adjusted from the "Char tab".
 
 ![image](https://github.com/user-attachments/assets/648e2832-8a7f-4daa-8eff-bb0acf5347d9)

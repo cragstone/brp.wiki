@@ -24,6 +24,8 @@ There are a number of buttons that will open up sub-menus
 
 **[Display Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Display-Options)** - change Actor and Item sheets
 
+**BRPID Settings** - change the settings for [BRPIDs](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+
 The following settings relate to the individual user rather than the whole world.
 
 **Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.

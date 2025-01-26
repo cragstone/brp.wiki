@@ -24,7 +24,7 @@ There are a number of buttons that will open up sub-menus
 
 **[Display Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Display-Options)** - change Actor and Item sheets
 
-**BRPID Settings** - change the settings for [BRPIDs](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+**[BRPID Settings](https://github.com/Genii-Locorum/brp/wiki/BRPID-Settings)** - change the settings for [BRPIDs](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
 
 The following settings relate to the individual user rather than the whole world.
 

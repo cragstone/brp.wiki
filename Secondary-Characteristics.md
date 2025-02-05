@@ -3,7 +3,9 @@ The secondary characteristics available and in some cases the labels used are co
 ### Hit Points
 Hit Points (current and maximum) are automatically calculated.  Max Hit Points can be adjusted from the "Char tab".
 
-![image](https://github.com/user-attachments/assets/a78bc530-08dd-42cf-b44b-9652d7af8176)
+![image](https://github.com/user-attachments/assets/c23a6460-8aff-47c5-8682-c6673f68f787)
+
+Clicking the sword icon to the left lets you add a wound to the character, and clicking the heart to the right lets you heal a wound.
 
 You can see details of wounds, and treat them, from the "Combat tab".
 

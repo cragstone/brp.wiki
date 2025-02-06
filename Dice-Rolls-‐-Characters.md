@@ -12,6 +12,7 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Passion Roll](https://github.com/Genii-Locorum/brp/wiki/Passion-Roll)
 * [Personality Trait Roll](https://github.com/Genii-Locorum/brp/wiki/Personality-Traits)
 * [Reputation Roll](https://github.com/Genii-Locorum/brp/wiki/Reputation-Roll)
+* [Quick Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Quick-Combat-Roll)
 
 ### Card Types
 * [Normal Rolls](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll)

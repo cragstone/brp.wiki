@@ -5,3 +5,5 @@
 If the combination of the Initiative Stat and Modifier gives an invalid formula then you will get an error message when the game world is loaded/refreshed and the default formula of DEX is used.
 
 **Reroll Initiative** - normally once Initiative is calculated the same values are used for the whole combat.  If you want to keep this then select "No".  Selecting "Manual" means initiative will be recalculated every combat round but you/the players will need to roll it.  Selecting "Automatic" means initiative is recalculated every combat round but Foundry will automatically make the roll for you after the first combat round.
+
+**Quick Combat Roll** - when activated a [Quick Combat roll](https://github.com/Genii-Locorum/brp/wiki/Quick-Combat-Roll) can be made from the Combat Tab on the Character sheet.

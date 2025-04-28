@@ -22,6 +22,7 @@ The available tabs are:
 * **Pers** - if the Game Settings allows for Personality Traits or Passions then this tab is available and will show the relevant items.  There is no context menu.
 * **Char** - this shows the characteristics and some other useful character info.
 * **Story** - this shows the character's story and background tab.
+* **Effects** - this shows the Active Effects on a character
 
 #The context menu for these tab names will let you view the superpower and, if the character sheet is unlocked, to delete the power.  The names of the tabs can be changed in the [Power Rules Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules).
 

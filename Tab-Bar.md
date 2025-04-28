@@ -1,6 +1,6 @@
 A number of tab titles will be shown on the tab bar depending on items the character may have.  Some will always appear.
 
-![image](https://github.com/user-attachments/assets/7e1c6131-e094-4233-85e3-6ec1f9d35876)
+![image](https://github.com/user-attachments/assets/f5d8d5d7-352e-4ef0-9d34-3fc12bb347b3)
 
 The padlock icon to the right of the tab names is toggled to lock and unlock the character sheet.
 

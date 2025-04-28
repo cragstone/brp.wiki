@@ -17,9 +17,9 @@ You can then enter
 
 There are then three toggles - Ballistic Armour, Variable Armour (both mentioned above) and whether the armour is not compatible with Hits Per Location (generally reserved for helemets)
 
-You can also enter a description on the second tab and GMs have access to a GM Notes tab.
+You can also enter a description on the second tab, add Active Effects on the third tab and GMs have access to a GM Notes tab.
 
-<img width="389" alt="image" src="https://github.com/user-attachments/assets/c179853f-c3f4-4906-af84-dbc92f267755">
+![image](https://github.com/user-attachments/assets/e8066568-20a6-4fcc-a20f-818fa4ba3878)
 
 If the items is **on an actor sheet** then the following fields are also available:
 * Actual ENC - this field is calculated based on the ENC of the armour, the hit location it's on (if applicable) and the carried status

@@ -12,3 +12,4 @@ This window will display the relevant information.  Click on the appropriate tab
 * [Pers Tab](https://github.com/Genii-Locorum/brp/wiki/Pers-Tab)
 * [Char Tab](https://github.com/Genii-Locorum/brp/wiki/Char-Tab)
 * [Story Tab](https://github.com/Genii-Locorum/brp/wiki/Story-Tab)
+* Effects Tab

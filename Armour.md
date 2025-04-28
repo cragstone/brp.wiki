@@ -15,11 +15,11 @@ You can then enter
 * Maximum Energy - you will only see this if the "Variable Armour" toggle is on
 * Current and Maximum Store Power Points
 
-There are then three toggles - Ballistic Armour, Variable Armour (both mentioned above) and whether the armour is not compatible with Hits Per Location (generally reserved for helemets)
+There are then three toggles - Ballistic Armour, Variable Armour (both mentioned above) and whether the armour is not compatible with Hits Per Location (generally reserved for helmets)
 
 You can also enter a description on the second tab, add Active Effects on the third tab and GMs have access to a GM Notes tab.
 
-![image width="300px";](https://github.com/user-attachments/assets/e8066568-20a6-4fcc-a20f-818fa4ba3878)
+![image style="width: 300px;"](https://github.com/user-attachments/assets/e8066568-20a6-4fcc-a20f-818fa4ba3878)
 
 If the items is **on an actor sheet** then the following fields are also available:
 * Actual ENC - this field is calculated based on the ENC of the armour, the hit location it's on (if applicable) and the carried status

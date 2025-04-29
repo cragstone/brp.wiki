@@ -38,7 +38,7 @@ There are number of toggle Options
 * Sonic - weapon causes sonic damage 
 * Stun - weapon can stun the target
 
-![image](https://github.com/user-attachments/assets/7d6dbe38-d2a7-4299-a2f6-bb17446a0dde)
+![image](https://github.com/user-attachments/assets/663ec45c-aaf1-4a09-ba42-0154d19dedb6)
 
 When **added to an actor sheet** the following information is available:
 * Actual ENC - the actual Encumbrance is displayed factoring in the equipped status

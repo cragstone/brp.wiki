@@ -12,4 +12,9 @@ You can also manually edit the effect by clicking the button(s) at the bottom un
 
 This is standard Foundry functionality - you can change details, set durations and change the effects (you can add customised effects here rather than just using the pre-defined defaults).  If you do add customised effects only add/subtract options are actually implemented.
 
+
+As mentioned above the players get a brief read-only view of the effects on the item
+![image](https://github.com/user-attachments/assets/89735015-1710-446b-a7ca-cd88a7356e65)
+
+
  

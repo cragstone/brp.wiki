@@ -49,4 +49,6 @@ When **added to an actor sheet** the following information is available:
 
 ![image](https://github.com/user-attachments/assets/79eac5c0-b8da-441e-9d8b-c2f42dbd32a2)
 
+You can also enter a description on the second tab, add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the third tab and GMs have access to a GM Notes tab.
+
 **Note: When adding a weapon to a character, if the character doesn't have any of the skills, one will be added to the character**

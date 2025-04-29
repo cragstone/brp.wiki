@@ -7,7 +7,8 @@ You can now enter:
 
 You can also enter a description on the second tab, add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the third tab and GMs have access to a GM Notes tab.
 
-<img width="394" alt="image" src="https://github.com/user-attachments/assets/66a9a055-18e9-4469-82c4-99f0cac5a5e4">
+<img width="394" alt="image" src="https://github.com/user-attachments/assets/383be8d5-5f77-4de7-9a2b-f74c9cffb0eb">
+
 
 After the item is **added to an actor sheet** the following information is available:
 * Quantity - enter how many of the items you have

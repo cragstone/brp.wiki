@@ -17,7 +17,7 @@ You can then enter
 
 There are then three toggles - Ballistic Armour, Variable Armour (both mentioned above) and whether the armour is not compatible with Hits Per Location (generally reserved for helmets)
 
-You can also enter a description on the second tab, add Active Effects on the third tab and GMs have access to a GM Notes tab.
+You can also enter a description on the second tab, add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the third tab and GMs have access to a GM Notes tab.
 
 <img width="391" alt="image" src="https://github.com/user-attachments/assets/e8066568-20a6-4fcc-a20f-818fa4ba3878">
 

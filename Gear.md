@@ -5,7 +5,7 @@ You can now enter:
 * Price - select from None, Cheap, Inexpensive, Average, Expensive, Priceless or Restricted
 * Current and Maximum stored Power Points
 
-You can also enter a description on the second tab and GMs have access to a GM Notes tab.
+You can also enter a description on the second tab, add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the third tab and GMs have access to a GM Notes tab.
 
 <img width="394" alt="image" src="https://github.com/user-attachments/assets/66a9a055-18e9-4469-82c4-99f0cac5a5e4">
 

@@ -6,3 +6,4 @@ Some handy links - updated for version 12.1.30
 * [Dice Rolls - Characters](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters)
 * [Wounds and Healing](https://github.com/Genii-Locorum/brp/wiki/Wounds-and-Healing)
 * [Encumberance](https://github.com/Genii-Locorum/brp/wiki/Encumbrance)
+* [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects)

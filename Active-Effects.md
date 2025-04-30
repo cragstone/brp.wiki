@@ -27,4 +27,5 @@ As mentioned above the players get a brief read-only view of the effects on the 
 ![image](https://github.com/user-attachments/assets/89735015-1710-446b-a7ca-cd88a7356e65)
 
 
+You can also see what Active Effects are on a character on the [Effects Tab](https://github.com/Genii-Locorum/brp/wiki/Effects-Tab) of the character sheet.
  

@@ -10,7 +10,15 @@ You can also manually edit the effect by clicking the button(s) at the bottom un
 
 ![image](https://github.com/user-attachments/assets/b74b7104-d185-4612-8dce-978375eb7536)
 
-This is standard Foundry functionality - you can change details, set durations and change the effects (you can add customised effects here rather than just using the pre-defined defaults).  If you do add customised effects only add/subtract options are actually implemented.
+This is standard Foundry functionality - you can change details, set durations and change the effects (you can add customised effects here rather than just using the pre-defined defaults).  
+
+If you do add customised effects only add/subtract options are actually implemented.
+
+**BRPIDs** - if you manually enter the an Attribute key in the format "system.brpidFlagItems." followed by the BRPID and ".system.effects" you can change the skills, magic and psychic ability scores with an Active Effect - there are three examples below
+
+system.brpidFlagItems.**i.skill.jump**.system.effects
+system.brpidFlagItems.**i.magic.blast**.system.effects
+system.brpidFlagItems.**i.psychic.cryokinesis**.system.effects
 
 
 As mentioned above the players get a brief read-only view of the effects on the item

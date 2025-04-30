@@ -17,7 +17,9 @@ If you do add customised effects only add/subtract options are actually implemen
 **BRPIDs** - if you manually enter the an Attribute key in the format "system.brpidFlagItems." followed by the BRPID and ".system.effects" you can change the skills, magic and psychic ability scores with an Active Effect - there are three examples below
 
 system.brpidFlagItems.**i.skill.jump**.system.effects
+
 system.brpidFlagItems.**i.magic.blast**.system.effects
+
 system.brpidFlagItems.**i.psychic.cryokinesis**.system.effects
 
 

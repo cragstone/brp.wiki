@@ -29,3 +29,4 @@ As mentioned above the players get a brief read-only view of the effects on the 
 
 You can also see what Active Effects are on a character on the [Effects Tab](https://github.com/Genii-Locorum/brp/wiki/Effects-Tab) of the character sheet.
  
+**PLEASE NOTE Active Effects are disabled for unlinked actors**

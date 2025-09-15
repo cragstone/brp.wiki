@@ -7,3 +7,7 @@
 **Background#2** - let's you customise the name of the second text box on the Story tab on the character sheet
 
 **Background#3** - let's you customise the name of the third text box on the Story tab on the character sheet
+
+**Use Wealth** - you can turn off the "wealth" setting and instead use a cash value
+
+**Name of Currency** - give your currency a name, it is only used if you have unticked "Use Wealth"

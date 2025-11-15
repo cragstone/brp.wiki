@@ -24,4 +24,4 @@ All Improvement Checks (3)
 
 These work exactly like the single checks but will apply to all skills, spells etc and there will be a single chat message showing all the results.
 
-You can mix and match rolled v fixed improvements. If you only want to make a couple of fixed improvements, roll those singly and then do all the other through the All Improvement (rolled) option. Or vice cersa.
+You can mix and match rolled v fixed improvements. If you only want to make a couple of fixed improvements, roll those singly and then do all the other through the All Improvement (rolled) option. Or vice versa.

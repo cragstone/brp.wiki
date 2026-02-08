@@ -30,4 +30,6 @@ The following settings relate to the individual user rather than the whole world
 
 **Toggle SHIFT click** - when you click on a skill etc a dialogue box pops up, and when you SHIFT click the box doesn't show and the default roll options are used.  Ticking this box reverses the set up so that the dialogue box only appears if you press SHIFT and click.
 
-![image](https://github.com/user-attachments/assets/d2682df8-2672-457c-8a8a-2721da6949ae)
+**Default Item Tab - when active, Item sheets will open, by default, on the Description tab.  If not active the default view is the Details tab.
+
+<img width="559" height="714" alt="image" src="https://github.com/user-attachments/assets/e820d790-8813-49e4-8a63-caa9a4590eef" />

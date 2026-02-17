@@ -5,3 +5,6 @@
 **Always make Resistance Rolls** - when active the chance of success is always in the range 1%-99% so there is always a 1% chance of success or failure.
 
 **Detailed Resistance Rolls** - when making resistance rolls rather than a simple Success/Failure result you can have Critical, Special and Fumble results as well.
+
+<br>
+<img width="546" height="433" alt="image" src="https://github.com/user-attachments/assets/1c008504-63f1-4aa0-a76e-41acdb8aeb74" />

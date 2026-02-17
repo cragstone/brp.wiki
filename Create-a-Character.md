@@ -54,5 +54,8 @@ You will also see XP Bonus here along with Personal and Professional Skill Point
 **[Story Tab](https://github.com/Genii-Locorum/brp/wiki/Story-Tab)**
 This is where you can record details about you character, such as backstory, important events etc.
 
+**[Effects Tab](https://github.com/Genii-Locorum/brp/wiki/Effects-Tab)**
+This tab lists any active effects that can impact the character and the associated equipment/weapon/armor. 
+
 **[Dev Tab](https://github.com/Genii-Locorum/brp/wiki/Dev-Tab)**
 If Development Mode is turned on then you will see this tab.  You make all experience rolls from this tab.

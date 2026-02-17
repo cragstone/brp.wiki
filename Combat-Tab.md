@@ -6,13 +6,13 @@ To view a weapon in detail click on the weapon name.
 To delete a weapon hold CTRL + click on the weapon name (you'll get a dialogue box to confirm the deletion).
 For each weapon you will see
 * **Name**
-* **% **- this is your score in the weapon and is derived from the relevant combat skills.  Click on this to make a [Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Combat-Roll).  A tooltip shows the name of the associated skill being used.
+* **%**- this is your score in the weapon and is derived from the relevant combat skills.  Click on this to make a [Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Combat-Roll).  A tooltip shows the name of the associated skill being used.
 * **Damage** - this shows the weapon damage.  Click on it to make a [Damage Roll](https://github.com/Genii-Locorum/brp/wiki/Damage-Roll).  A tooltip will show the name of the special damage type (e.g. Impale)
-* **DB **- this is the damage bonus abbreviation - a tooltip shows the full damage bonus name
-* **Range **- shows the range of the weapon if appropriate
+* **DB**- this is the damage bonus abbreviation - a tooltip shows the full damage bonus name
+* **Range**- shows the range of the weapon if appropriate
 * **#Att** - the number of attacks or how often an attack can be made.  A tooltip gives more info
-* **Hand **- the number of hands the weapon needs to be used.
-* **MP **- shows current and maximum stored magic points
+* **Hand**- the number of hands the weapon needs to be used.
+* **MP**- shows current and maximum stored magic points
 * **HP** - shows current and maximum hit points of the weapon.  You can edit the current HP from the character sheet, but need to open the weapon sheet to change Max HP.
 * **ENC **- shows the Encumbrance of the weapon if it is carried (it will show zero if on a packed or stored)
 * **Ammo **- you can enter the number of rounds of ammo if the weapon uses ammo

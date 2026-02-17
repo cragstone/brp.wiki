@@ -5,3 +5,4 @@
 * [Dice Rolls - Characters](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters)
 * [XP Improvement Checks](https://github.com/Genii-Locorum/brp/wiki/XP-Improvement-Checks)
 * [Wounds and Healing](https://github.com/Genii-Locorum/brp/wiki/Wounds-and-Healing)
+* [Page Index](https://github.com/Genii-Locorum/brp/wiki/Page-Index)

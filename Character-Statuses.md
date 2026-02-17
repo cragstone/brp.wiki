@@ -2,7 +2,7 @@ At the top right of the character sheet, just under the character portrait are a
 
 Hovering over them will give you the name of the status.
 
-If the icon is in light grey then it is not active, if it's red then it is active.
+If the icon is in grey then it is not active, if it's red then it is active.
 
 Some of the statuses may be toggled on and off (marked with an asterisk) the rest may not.
 
@@ -14,7 +14,7 @@ The common status icons are:
 
 * Unconscious (zzz icon)
 
-* Dead (skill icon)
+* Dead (skull icon)
 
 * Injured (bandaged head icon) - only visible if using HPL
 

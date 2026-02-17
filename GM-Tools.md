@@ -1,4 +1,4 @@
-There is a new "tools" icon on the scene tools which is for "GM tools".  When you have created a scene you can access the underlying tools.
+There is a new "tools" icon on the scene tools which is for "GM tools".  When you have created a scene you can access the underlying tools will be accessible.
 
 <img width="207" alt="image" src="https://github.com/user-attachments/assets/12051f04-b42d-4096-9817-1366a03747ae">
 

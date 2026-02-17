@@ -53,6 +53,7 @@
 * [Mutation](https://github.com/Genii-Locorum/brp/wiki/Mutation)
 * [Mutation Tab](https://github.com/Genii-Locorum/brp/wiki/Mutation-Tab)
 * [Normal Roll](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll)
+* [NPC Sheet](https://github.com/Genii-Locorum/brp/wiki/NPC-Sheet)
 * [Opposed Rolls](https://github.com/Genii-Locorum/brp/wiki/Opposed-Rolls)
 * [Passion](https://github.com/Genii-Locorum/brp/wiki/Passion)
 * [Passion Roll](https://github.com/Genii-Locorum/brp/wiki/Passion-Roll)

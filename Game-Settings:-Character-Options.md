@@ -11,3 +11,5 @@
 **Use Wealth** - you can turn off the "wealth" setting and instead use a cash value
 
 **Name of Currency** - give your currency a name, it is only used if you have unticked "Use Wealth"
+<br>
+<img width="547" height="433" alt="image" src="https://github.com/user-attachments/assets/a89cf249-bdaa-44e0-b35d-51e0c8d55bdc" />

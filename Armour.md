@@ -9,7 +9,7 @@ You can then enter
 * ENC for a whole suit of armour
 * SIZ range it will fit
 * The Time to equip the armour
-* The price of the armour (none, cheap, inexpensive. average, expensive, priceless and restricted)
+* The price of the armour.  If using Wealth Levels you will get a drop down list to choose from (none, cheap, inexpensive. average, expensive, priceless and restricted), otherwise you can enter a value in your currency (e.g. 100)
 * Manipulation, Perception, Physical and Stealth Modifiers
 * Coverage - what areas of the person the armour covers - this is more relevant when not using Hit Locations
 * Maximum Energy - you will only see this if the "Variable Armour" toggle is on
@@ -17,7 +17,7 @@ You can then enter
 
 There are then three toggles - Ballistic Armour, Variable Armour (both mentioned above) and whether the armour is not compatible with Hits Per Location (generally reserved for helmets)
 
-You can also enter a description on the second tab, add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the third tab and GMs have access to a GM Notes tab.
+You can also add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the Effects tab, enter on the a description on the Description tab, and GMs have access to a GM Notes tab.
 
 <img width="391" alt="image" src="https://github.com/user-attachments/assets/e8066568-20a6-4fcc-a20f-818fa4ba3878">
 

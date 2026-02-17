@@ -15,13 +15,13 @@ There are several things that can be rolled (Roll Types) and several ways they c
 * [Quick Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Quick-Combat-Roll)
 
 ### Card Types
-* [Normal Rolls](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll)
-* [Resistance Rolls](https://github.com/Genii-Locorum/brp/wiki/Resistance-Roll)
-* [POW v POW Roll](https://github.com/Genii-Locorum/brp/wiki/POW-v-POW-Roll)
-* [Combined Roll](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls)
-* [Co-operative Roll](https://github.com/Genii-Locorum/brp/wiki/Co%E2%80%90operative-Roll)
-* [Opposed Roll](https://github.com/Genii-Locorum/brp/wiki/Opposed-Rolls)
-* [Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Combat-Roll)
+* [Normal Rolls](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll) - generally made by clicking on an item score (e.g. Skill Score)
+* [Resistance Rolls](https://github.com/Genii-Locorum/brp/wiki/Resistance-Roll) - made by CTRL + click on a Characteristic Score
+* [POW v POW Roll](https://github.com/Genii-Locorum/brp/wiki/POW-v-POW-Roll) - made by ALT+ click on a Characteristic Score
+* [Combined Roll](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls) - made by ALT + click on an item score (e.g. Skill Score)
+* [Co-operative Roll](https://github.com/Genii-Locorum/brp/wiki/Co%E2%80%90operative-Roll) - made by CTRL + ALT + click on an item score (e.g. Skill Score)
+* [Opposed Roll](https://github.com/Genii-Locorum/brp/wiki/Opposed-Rolls) - made by CTRL + click on an item score (e.g. Skill Score)
+* [Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Combat-Roll) - made by clicking on a weapon score on the Combat Tab/NPC Sheet
 
 ### Rolls Result Levels
 There are a number of roll result levels

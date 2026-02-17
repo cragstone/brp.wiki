@@ -25,6 +25,7 @@
 * [Creating Items](https://github.com/Genii-Locorum/brp/wiki/Creating-Items)
 * [Culture](https://github.com/Genii-Locorum/brp/wiki/Culture)
 * [Damage Roll](https://github.com/Genii-Locorum/brp/wiki/Damage-Roll)
+* [Dev Tab](https://github.com/Genii-Locorum/brp/wiki/Dev-Tab)
 * [Dice Rolls ‐ Characters](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters)
 * [Effects Tab](https://github.com/Genii-Locorum/brp/wiki/Effects-Tab)
 * [Encumbrance](https://github.com/Genii-Locorum/brp/wiki/Encumbrance)

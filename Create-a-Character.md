@@ -36,7 +36,7 @@ For equipment there is the "+" icon to add items directly to the sheet.
 
 **Magic/Mutation/Psychics/Sorcery/Superpower Tabs**
 
-These tabs will only be visible if you drag the relevant power to the character sheet (and you can only do that if the relevant box is ticked in Game Settings to allow them).
+These tabs will only be visible if you drag the relevant power to the character sheet (and you can only do that if the relevant box is ticked in Game Settings to allow them).  The names of the tabs may also vary depending on what your GM has chosen to call them (e.g. Runes rather than Magic or Perks rather than Superpowers).
 
 Drag the relevant spell, superpower etc to the character sheet to add it. Clicking on the spell etc name will open the item Sheet, pressing CTRL + click will delete the item.  Character Failings are shown on the Superpower tab.  Power modifiers need to be added to the Superpower, not the character sheet.
 

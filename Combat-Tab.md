@@ -2,7 +2,7 @@ The combat tab is, as the name suggests, where you carry out combat from. There 
 
 ## Weapons
 The first section will give you a list of weapons.  You can add weapons by either dragging them on to the character sheet or by clicking the "+" icon at the right hand side of the titles.
-To view a weapon in detail click on the weapon name.
+To view a weapon in detail click on the weapon name.  If the name is in bold and italics then there is an Active Effect on the weapon.
 To delete a weapon hold CTRL + click on the weapon name (you'll get a dialogue box to confirm the deletion).
 For each weapon you will see
 * **Name**

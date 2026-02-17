@@ -1,4 +1,4 @@
-This is where two or more actors work together to complete an action.  A co-operative roll can only be made from the context menu (there isn't a keyboard shortcut).
+This is where two or more actors work together to complete an action.  A co-operative roll can be made by holding ALT + CTRL + clicking the skill.
 
 If there isn't an open Co-operative Roll Card then triggering a Co-op roll will create a new card, otherwise the Co-op roll will be added to the open card.  The first roll that creates the card is the lead, the others are support - so make sure the right person starts the roll.
 

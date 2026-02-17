@@ -10,6 +10,7 @@ The top of the sheet shows the NPC name and has up to six icons visible, but 2 a
 * The padlock icon toggles the sheet between locked/unlocked mode.
 
 **NPC Stats Section**
+
 <img width="602" height="797" alt="image" src="https://github.com/user-attachments/assets/0f8d31af-ee16-42c6-aa2f-29604ec35229" />
 
 * Enter the NPC stats in the first section.
@@ -41,6 +42,7 @@ The top of the sheet shows the NPC name and has up to six icons visible, but 2 a
 Remember: If you can't see a section make sure the sheet is unlocked or check your game settings to make sure you are using the relevant options
 
 **NPC Base Section**
+
 <img width="592" height="490" alt="image" src="https://github.com/user-attachments/assets/1f4d5784-b413-477a-8f84-54d6f6ef4641" />
 
 Enter the Rolled and Average values for each Stat.  These are used when the NPC token is created on a scene or when you use the Re-Roll stats icons mentioned above.
@@ -52,6 +54,7 @@ Move Notes are no longer used and will be deleted in due course.
 Sanity Notes entered here will be displayed on the Main Stats sheet as a tooltip when you hover over the Sanity Score.
 
 **NPC Notes Section**
+
 <img width="483" height="642" alt="image" src="https://github.com/user-attachments/assets/724efc23-de44-4a2e-99e3-039e8213a2b6" />
 
 You can enter notes here and hide/show the section as needed by clicking on the scroll icon at the top of the NPC sheet.

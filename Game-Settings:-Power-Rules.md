@@ -7,4 +7,4 @@ Superpowers
 
 Under each power you also have the option to enter a custom label for that power in the tab section of Character Sheet (e.g. you might want to display Magic as Power or Mojo).  Leave the input box blank to use the default titles.  The label is also used on the relevant tab and item sheet:
 
-![image](https://github.com/user-attachments/assets/87401dd1-aa75-438b-8a3e-89fb7433148a)
+<img width="546" height="680" alt="image" src="https://github.com/user-attachments/assets/9af0b0a9-3fa8-4f8e-8235-cbbd83bfa1c4" />

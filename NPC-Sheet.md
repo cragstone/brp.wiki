@@ -10,7 +10,7 @@ The top of the sheet shows the NPC name and has up to six icons visible, but 2 a
 * The padlock icon toggles the sheet between locked/unlocked mode.
 
 **NPC Stats Section**
-
+<br>
 <img width="602" height="797" alt="image" src="https://github.com/user-attachments/assets/0f8d31af-ee16-42c6-aa2f-29604ec35229" />
 
 * Enter the NPC stats in the first section.
@@ -42,7 +42,7 @@ The top of the sheet shows the NPC name and has up to six icons visible, but 2 a
 Remember: If you can't see a section make sure the sheet is unlocked or check your game settings to make sure you are using the relevant options
 
 **NPC Base Section**
-
+<br>
 <img width="592" height="490" alt="image" src="https://github.com/user-attachments/assets/1f4d5784-b413-477a-8f84-54d6f6ef4641" />
 
 Enter the Rolled and Average values for each Stat.  These are used when the NPC token is created on a scene or when you use the Re-Roll stats icons mentioned above.

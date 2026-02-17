@@ -5,3 +5,5 @@
 **XP Fixed Increase** - enter the value for when a successful improvement check is made and you choose the fixed increase. The default is 3.
 
 **Show Improvement Dice Rolls** - if you have Dice So Nice module and you tick this option then you will see the dice being rolled for XP improvements.  This is turned off by default due to the number of dice that could be rolled.
+
+<img width="545" height="430" alt="image" src="https://github.com/user-attachments/assets/a0417513-b04a-4590-a06c-357b3cd792d1" />

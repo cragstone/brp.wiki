@@ -3,3 +3,6 @@
 **Show NPC Name** - the game system, by default, doesn't show names or resource bars.  This game setting lets you choose the default setting for NPCs when they are dropped on to a scene (not when an NPC is created).  
 
 **Show NPC Resource Bars** - this works in the same way as Show NPC Name but applies to the Resource Bars.
+
+<br>
+<img width="546" height="372" alt="image" src="https://github.com/user-attachments/assets/7f292b4f-5f0d-4f26-96be-e74f85dcf194" />

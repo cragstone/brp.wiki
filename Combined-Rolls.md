@@ -1,6 +1,6 @@
 A combined roll is where an actor wants to roll two skills at once (such as Spot and Driving to see a small detail whilst driving a car).  Both skills come from the same actor and only one roll is required.
 
-As you make the skill selection (ALT + click or from the context menu) the skill will appear on a chat card but no roll is made.
+As you make the skill selection (ALT + click) the skill will appear on a chat card but no roll is made.
 
 <img width="223" alt="image" src="https://github.com/user-attachments/assets/f3620d50-72df-47bd-8d4f-6dea0022a6cb">
 

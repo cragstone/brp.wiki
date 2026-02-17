@@ -16,6 +16,6 @@ There are also tabs for a Description and for GM Notes
 
 When the personality is **added to an actor sheet** then the player will be asked to select the relevant skills and the skill point bonus will automatically be added.
 
-**Note: If you want to remove a Culture from the character sheet, right click the word "Culture" and select "Delete" from the context menu**
+**Note: If you want to remove a Culture from the character sheet, unlock the sheet and click on the red cross in a circle icon by the Culture name.
 
 ![image](https://github.com/user-attachments/assets/d3afe9ff-c181-47b4-82cc-04f9467a3d50)

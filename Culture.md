@@ -18,4 +18,4 @@ When the personality is **added to an actor sheet** then the player will be aske
 
 **Note: If you want to remove a Culture from the character sheet, unlock the sheet and click on the red cross in a circle icon by the Culture name.
 
-![image](https://github.com/user-attachments/assets/d3afe9ff-c181-47b4-82cc-04f9467a3d50)
+<img width="269" height="46" alt="image" src="https://github.com/user-attachments/assets/e0dc9af9-0a5a-4c18-ab2d-b64ee0f4bd1f" />

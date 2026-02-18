@@ -15,4 +15,4 @@ This window will display the relevant information.  Click on the appropriate tab
 * [Effects Tab](https://github.com/Genii-Locorum/brp/wiki/Effects-Tab)
 * [Dev Tab](https://github.com/Genii-Locorum/brp/wiki/Dev-Tab)
 
-These tabs may have different names if the labels have been changed in the [Game Settings: Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules)
+#These tabs may have different names if the labels have been changed in the [Game Settings: Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules)

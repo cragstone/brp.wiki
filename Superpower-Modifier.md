@@ -7,7 +7,7 @@ Now enter:
 
 There are also tabs for a Description and for GM Notes
 
-![image](https://github.com/user-attachments/assets/e1576515-bc70-4aea-aea2-7ba4d5d6f29b)
+<img width="514" height="297" alt="image" src="https://github.com/user-attachments/assets/55c3d7fa-2721-44a8-a784-b7c042aa4817" />
 
 
-**Note: You can not add a Superpower Modifier directly to a character, you need to add it to the Superpower on the actor sheet**
+**Note: You can not add a Superpower Modifier directly to a character, you need to add it to the Superpower Sheet that is opened from the actor sheet**

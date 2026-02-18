@@ -10,15 +10,14 @@ Start by giving the spell a name, add a [BRPID](https://github.com/Genii-Locorum
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 
-<img width="393" alt="image" src="https://github.com/user-attachments/assets/bc8dbba4-c834-486f-a688-9cd8230bccaf">
+<img width="517" height="608" alt="image" src="https://github.com/user-attachments/assets/8a0703bc-8822-4119-9193-22c10f1cb2a5" />
 
 If the spell has been **added to an actor sheet** then some additional fields are available:
-* Scores - you can edit the XP earned, Profession Points, Personal Points, Personality Points, Culture Points and Effects - all which sum up in to the Total score.
+* Scores - you can edit the XP earned, Profession Points, Personal Points, Personality Points and Culture Points.  The Effects can not be edited directly, not can the Total score.
 * There are also two options you can toggle on and off
   * Memorised - is the spell in memory
   * Improvement Check - have you successfully used the spell and are eligible for an improvement (XP) check in the Development Phase
 
-<img width="395" alt="image" src="https://github.com/user-attachments/assets/ff8b6dbf-fcff-4c87-8fcc-70413db4eb2a">
 
 See [here](https://github.com/Genii-Locorum/brp/wiki/Magic-Roll) for Magic Spell rolls
 

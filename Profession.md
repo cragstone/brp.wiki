@@ -25,4 +25,4 @@ When the Profession is **dropped on to a character sheet** then the player will 
 
 *Wealth Level is only requested if the relevant [Game Settings: Character Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Character-Options) is active.
 
-**Note: If you want to view or remove the Profession from a character sheet, go to the [Char Tab](https://github.com/Genii-Locorum/brp/wiki/Char-Tab)
+**Note: If you want to view or remove the Profession from a character sheet, go to the [Char Tab](https://github.com/Genii-Locorum/brp/wiki/Char-Tab)**

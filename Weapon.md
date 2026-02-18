@@ -19,7 +19,7 @@ There is a lot of information to enter
 * Ammo Cap - enter the maximum ammo capacity (if weapon type is Firearm, Energy, Artillery, Missile or Heavy Weapon)
 * Ammo Type - enter the type of ammo (if weapon type is Firearm, Energy, Artillery, Missile or Heavy Weapon)
 * Malfunction - enter the malfunction score
-* Price - select the price category
+* Price - select the price category or cost if Wealth Levels aren't used
 * ENC - enter the encumbrance of the weapon
 * Current Stored Power Points - the number of magic points currently stored in the weapon
 * Maximum Stored Power Points - the maximum number of magic points in the weapon
@@ -38,17 +38,15 @@ There are number of toggle Options
 * Sonic - weapon causes sonic damage 
 * Stun - weapon can stun the target
 
-![image](https://github.com/user-attachments/assets/663ec45c-aaf1-4a09-ba42-0154d19dedb6)
+<img width="594" height="653" alt="image" src="https://github.com/user-attachments/assets/40eab88c-0946-4cdb-9789-37c6e812184a" />
 
 When **added to an actor sheet** the following information is available:
-* Actual ENC - the actual Encumbrance is displayed factoring in the equipped status
-* Status - is the weapon being carried, packed or stored.  Only weapons that are carried count to encumbrance
+* Actual ENC - the actual Encumbrance is displayed factoring in the equipped status and quantity
+* Status - is the weapon being carried, packed or stored.  Only weapons that are carried count towards encumbrance
 * Current HP - enter the current HP of the weapon
 * Current Ammo - enter the current ammo for the weapon
 * Quantity - enter the number of weapons
 
-![image](https://github.com/user-attachments/assets/79eac5c0-b8da-441e-9d8b-c2f42dbd32a2)
-
-You can also enter a description on the second tab, add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the third tab and GMs have access to a GM Notes tab.
+You can also enter add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the second tab,  a description on the third  tab, and GMs have access to a GM Notes tab.
 
 **Note: When adding a weapon to a character, if the character doesn't have any of the skills, one will be added to the character**

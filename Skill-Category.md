@@ -15,11 +15,9 @@ Negative Secondary: -1% for every two points above 10, +1% for every two points 
 
 You can also enter a description on the "Description" tab and the GM has access to the "GM Notes" tab.
 
-![image](https://github.com/user-attachments/assets/4b93d6b1-36b5-4437-94a7-edd8147ba5c7)
+<img width="514" height="553" alt="image" src="https://github.com/user-attachments/assets/2885d636-7ab2-4f8c-a221-d10e84c3062e" />
 
 When **added to an  actor sheet** you will see the bonus score, can enter a manual adjustment, and then see the total score.
-
-![image](https://github.com/user-attachments/assets/e64d919e-9d7d-48c3-a7d8-9561b8ad0300)
 
 **Note:  To remove a skill category from the character sheet, right click on the category name and select delete from the context menu**
 

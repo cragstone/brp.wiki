@@ -19,7 +19,7 @@ You can also enter a description on the "Description" tab and the GM has access 
 
 When **added to an  actor sheet** you will see the bonus score, can enter a manual adjustment, and then see the total score.
 
-**Note:  To remove a skill category from the character sheet, right click on the category name and select delete from the context menu**
+**Note:  To view the Skill Category Sheet from a character click on the Skill Category name on the [Skills Tab](https://github.com/Genii-Locorum/brp/wiki/Skills-Tab).  To remove the skill category hold CTRL and click the category name**
 
-![image](https://github.com/user-attachments/assets/b405f4cd-d98a-4a65-89f1-0524eb92e6f1)
+
 

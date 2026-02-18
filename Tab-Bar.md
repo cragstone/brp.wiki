@@ -19,7 +19,7 @@ The available tabs are:
 * **Char** - this shows the characteristics and some other useful character info. [Char Tab](https://github.com/Genii-Locorum/brp/wiki/Char-Tab)
 * **Story** - this shows the character's story and background tab.  [Story Tab](https://github.com/Genii-Locorum/brp/wiki/Story-Tab)
 * **Eff** - this shows the Active Effects on a character - [Effects Tab](https://github.com/Genii-Locorum/brp/wiki/Effects-Tab)
-* **Dev** - this allows you to make [XP Improvement Checks](https://github.com/Genii-Locorum/brp/wiki/XP-Improvement-Checks)
+* **Dev** - this allows you to make [XP Improvement Checks](https://github.com/Genii-Locorum/brp/wiki/XP-Improvement-Checks) but is only visible if the Development Mode is turned on in the [GM Tools](https://github.com/Genii-Locorum/brp/wiki/GM-Tools)
 
 #The names of these tabs can be changed in the [Power Rules Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules).
 

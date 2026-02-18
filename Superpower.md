@@ -3,7 +3,7 @@ After you've give the superpower a name and created the [BRPID](https://github.c
 * Range - enter the range of the power
 * Duration - how long the power lasts
 * CP Cost - the character point post of the superpower, per level 
-* PP Cost - the cost of the superpower in power/magic points per level
+* MP Cost - the cost of the superpower in power/magic points per level
 
 You can also toggle whether this superpower is a specialism or not
 
@@ -16,13 +16,12 @@ Remember to update the BRPID when you've added or changed the specialism name (e
 
 There are also tabs for a Description and for GM Notes
 
-![image](https://github.com/user-attachments/assets/bc4903b2-d147-4d98-b9df-9f8dd36c8fd0)
+<img width="533" height="481" alt="image" src="https://github.com/user-attachments/assets/a4663641-676a-4b6a-9f24-4f2597bbb8dc" />
 
 When the superpower is **added to an actor sheet** there are a couple more options
 * Level - the level of the superpower
 * CP Spent = the number of Character Points spent on this superpower
-* Power Modifier - you can drop Superpower Modifiers on to this superpower.  You will need to manually adjust the CP spent value.
+* Power Modifier - you can drop [Superpower Modifiers](https://github.com/Genii-Locorum/brp/wiki/Superpower-Modifier) on to this superpower.  You will need to manually adjust the CP spent value.
 
-![image](https://github.com/user-attachments/assets/19398339-d6e2-43fa-9a90-832415c3a82d)
 
 **Note: You can only add Superpower to a character if it has the "Superpower" power**

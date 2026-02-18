@@ -1,6 +1,6 @@
 Opposed rolls are where two or more actors are in direct opposition (such as someone trying to Spot an intruder who is Sneaking).
 
-When creating an opposed roll (CTRL + click or from the context menu) the roll is added to an open chat card if it exists otherwise it's added to a new card.
+When creating an opposed roll (CTRL + click) the roll is added to an open chat card if it exists otherwise it's added to a new card.
 
 <img width="219" alt="image" src="https://github.com/user-attachments/assets/48de9341-0595-4e5f-ac3f-4bc89bc38930">
 

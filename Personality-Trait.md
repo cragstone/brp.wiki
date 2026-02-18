@@ -1,5 +1,7 @@
 When creating a personality trait you give the item a name and an opposed trait name. You do not need to create the opposed trait as an item.
 
+You can toggle on/off whether this is a Starter Trait.  If the relevant [Game Settings: Character Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Character-Options) is activated a newly created character will have any Starter Traits added automatically.
+
 Add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.

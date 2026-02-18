@@ -63,7 +63,6 @@
 * [Personality](https://github.com/Genii-Locorum/brp/wiki/Personality)
 * [Personality Trait](https://github.com/Genii-Locorum/brp/wiki/Personality-Trait)
 * [Personality Trait Rolls](https://github.com/Genii-Locorum/brp/wiki/Personality-Trait-Rolls)
-* [Personality Traits](https://github.com/Genii-Locorum/brp/wiki/Personality-Traits)
 * [POW v POW Roll](https://github.com/Genii-Locorum/brp/wiki/POW-v-POW-Roll)
 * [Power](https://github.com/Genii-Locorum/brp/wiki/Power)
 * [Profession](https://github.com/Genii-Locorum/brp/wiki/Profession)

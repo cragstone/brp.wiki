@@ -1,4 +1,4 @@
-The Personality Tab will be visible if the character has [Personality Traits](https://github.com/Genii-Locorum/brp/wiki/Personality-Trait) or [Passions](https://github.com/Genii-Locorum/brp/wiki/Passion)on the character sheet.  The two groups of items are shown as separate tables.
+The Personality Tab will be visible if the character has [Personality Traits](https://github.com/Genii-Locorum/brp/wiki/Personality-Trait) or [Passions](https://github.com/Genii-Locorum/brp/wiki/Passion) on the character sheet.  The two groups of items are shown as separate tables.
 
 In both cases the items can be either dragged on to the character sheet or click the "+" icon to add a new one.
 

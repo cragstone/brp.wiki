@@ -9,11 +9,11 @@ The available tabs are:
 * **Skills** - shows the skills the character has. [Skills Tab](https://github.com/Genii-Locorum/brp/wiki/Skills-Tab)
 * **Combat** - shows the Weapons a character has, the Hit Locations and wounds taken. [Combat Tab](https://github.com/Genii-Locorum/brp/wiki/Combat-Tab)
 * **Items** - lists the armour and equipment the character has. [Items Tab](https://github.com/Genii-Locorum/brp/wiki/Items-Tab)
-* **Magic** - lists the magic spells the character knows.  This is only visible is the character has the Magic Power. [Magic Tab](https://github.com/Genii-Locorum/brp/wiki/Magic-Tab) #
-* **Mutation** - lists the mutations the character has.  This is only visible is the character has the Mutation Power. [Mutation Tab](https://github.com/Genii-Locorum/brp/wiki/Mutation-Tab) #
-* **Psychic** - lists the psychic abilities the character has.  This is only visible is the character has the Psychic Power. [Psychic Tab](https://github.com/Genii-Locorum/brp/wiki/Psychic-Tab) #
-* **Sorcery** - lists the sorcery spells the character knows.  This is only visible is the character has the Sorcery Power. [Sorcery Tab](https://github.com/Genii-Locorum/brp/wiki/Sorcery-Tab) #
-* **Super** - lists the superpowers the character has.  This is only visible is the character has the Superpower Power. [Super Tab](https://github.com/Genii-Locorum/brp/wiki/Super-Tab) #  
+* **Magic** # - lists the magic spells the character knows.  This is only visible is the character has the Magic Power. [Magic Tab](https://github.com/Genii-Locorum/brp/wiki/Magic-Tab)
+* **Mutation** # - lists the mutations the character has.  This is only visible is the character has the Mutation Power. [Mutation Tab](https://github.com/Genii-Locorum/brp/wiki/Mutation-Tab)
+* **Psychic** # - lists the psychic abilities the character has.  This is only visible is the character has the Psychic Power. [Psychic Tab](https://github.com/Genii-Locorum/brp/wiki/Psychic-Tab)
+* **Sorcery**  #- lists the sorcery spells the character knows.  This is only visible is the character has the Sorcery Power. [Sorcery Tab](https://github.com/Genii-Locorum/brp/wiki/Sorcery-Tab)
+* **Super** # - lists the superpowers the character has.  This is only visible is the character has the Superpower Power. [Super Tab](https://github.com/Genii-Locorum/brp/wiki/Super-Tab)
 * **Social** - if the Game Settings allows for Allegiances or Reputations then this tab is available and will list the relevant items. [Social Tab](https://github.com/Genii-Locorum/brp/wiki/Social-Tab)
 * **Pers** - if the Game Settings allows for Personality Traits or Passions then this tab is available and will show the relevant items. [Pers Tab](https://github.com/Genii-Locorum/brp/wiki/Pers-Tab)
 * **Char** - this shows the characteristics and some other useful character info. [Char Tab](https://github.com/Genii-Locorum/brp/wiki/Char-Tab)

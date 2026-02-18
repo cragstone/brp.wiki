@@ -4,7 +4,7 @@ Magic Rolls work exactly like a [Skill Roll](https://github.com/Genii-Locorum/br
 
 Click on the Total% value to make a normal roll
 CTRL + click will make an Opposed roll
-ALT + click will make a Combines roll
+ALT + click will make a Combined roll
 CTRL + ALT + click will make a Cooperative roll
 
 Holding the SHIFT key will prevent the dialogue box opening but will use an Average difficulty roll with no modifier.

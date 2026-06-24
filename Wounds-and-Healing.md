@@ -1,3 +1,3 @@
-* [Wounds (without HPL)](https://github.com/Genii-Locorum/brp/wiki/Wounds-(without-HPL))
-* [Wounds (with HPL)](https://github.com/Genii-Locorum/brp/wiki/Wounds-(with-HPL))
-* [Healing Wounds](https://github.com/Genii-Locorum/brp/wiki/Healing-Wounds)
+* [Wounds (without HPL)](Wounds-(without-HPL))
+* [Wounds (with HPL)](Wounds-(with-HPL))
+* [Healing Wounds](Healing-Wounds)

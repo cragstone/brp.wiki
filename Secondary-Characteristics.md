@@ -1,4 +1,4 @@
-The secondary characteristics available and in some cases the labels used are controlled from the [Optional Rules Game Settings](Game-Settings:-Optional-Rules).  If you've changed the labels then the character sheet may have different names to those below.
+The secondary characteristics available and in some cases the labels used are controlled from the [Optional Rules Game Settings](https://github.com/cragstone/brp/wiki/Game-Settings:-Optional-Rules).  If you've changed the labels then the character sheet may have different names to those below.
 
 <img width="849" height="60" alt="image" src="https://github.com/user-attachments/assets/4b227db3-1aa6-497e-9ed1-0e1baa32184c" />
 

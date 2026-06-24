@@ -1,4 +1,4 @@
-Start by giving the skill a name and adding a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+Start by giving the skill a name and adding a [BRPID](BRP-IDs).
 
 Next choose a skill category from the drop down list - this determines the skill bonus and how the skill is displayed on the character sheet.
 
@@ -37,4 +37,4 @@ When the skill is **added to an actor sheet** the following information is shown
 * Effects - the impact of any effects.  This is calculated and can't be changed.
 * Total - the sum of the above values.  This is calculated and can't be changed.
 
-You can read about Skill Rolls [here](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll)
+You can read about Skill Rolls [here](Skill-Roll)

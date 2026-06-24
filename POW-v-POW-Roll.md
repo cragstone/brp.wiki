@@ -1,7 +1,7 @@
 
 A POW v POW roll is where you are test POW vs someone or something else's POW.
 
-When you make the relevant [Roll Type](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters) you will get a dialog box, where you can enter the opponent's POW (10 in this case) and any modifier (0)
+When you make the relevant [Roll Type](Dice-Rolls-%E2%80%90-Characters) you will get a dialog box, where you can enter the opponent's POW (10 in this case) and any modifier (0)
 
 <img width="306" alt="image" src="https://github.com/user-attachments/assets/a35142da-7f79-4e32-b2a5-9728b51d9309">
 

@@ -1,4 +1,4 @@
-Start by giving the item a name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+Start by giving the item a name and add a [BRPID](BRP-IDs).
 
 There are then two sections  - Skills and Optional Skills Groups
 

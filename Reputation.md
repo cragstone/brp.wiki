@@ -1,4 +1,4 @@
-When creating the item you only need to enter the item name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+When creating the item you only need to enter the item name and add a [BRPID](BRP-IDs).
 
 You can also add a description on the "Description" tab and the GM has access to the "GM Notes" tab.
 

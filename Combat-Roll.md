@@ -1,10 +1,10 @@
-A combat roll is very similar to an [Opposed Roll](https://github.com/Genii-Locorum/brp/wiki/Opposed-Rolls) - generally there are two or more actors trying to hurt each other or avoid getting hurt.
+A combat roll is very similar to an [Opposed Roll](https://github.com/cragstone/brp/wiki/Opposed-Rolls) - generally there are two or more actors trying to hurt each other or avoid getting hurt.
 
 When creating a combat roll(any click from the weapon or from the context menu) the roll is added to an open chat card if it exists otherwise it's added to a new card.
 
 <img width="289" height="250" alt="image" src="https://github.com/user-attachments/assets/3832a72f-45dc-40e0-bdc5-cd940ffdf9a3" />
 
-Like [Combined Rolls](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls) there are three things to note on the chat card:
+Like [Combined Rolls](https://github.com/cragstone/brp/wiki/Combined-Rolls) there are three things to note on the chat card:
 
 * The "x" by the individual roll name - clicking this removes the particular roll from the card 
 * Close Card button - cancels the card without a roll 

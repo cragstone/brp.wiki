@@ -1,4 +1,4 @@
-After giving the Skill Category a name, add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+After giving the Skill Category a name, add a [BRPID](BRP-IDs)
 
 You then enter data in two sections
 
@@ -19,7 +19,7 @@ You can also enter a description on the "Description" tab and the GM has access 
 
 When **added to an  actor sheet** you will see the bonus score, can enter a manual adjustment, and then see the total score.
 
-**Note:  To view the Skill Category Sheet from a character click on the Skill Category name on the [Skills Tab](https://github.com/Genii-Locorum/brp/wiki/Skills-Tab).  To remove the skill category hold CTRL and click the category name**
+**Note:  To view the Skill Category Sheet from a character click on the Skill Category name on the [Skills Tab](Skills-Tab).  To remove the skill category hold CTRL and click the category name**
 
 
 

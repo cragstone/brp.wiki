@@ -1,6 +1,6 @@
 A normal roll is where you are testing a single skill, characteristics, magic spell etc.  
 
-When you make the relevant [Roll Type](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters) you may get a dialog box unless you've chosen to bypass it (generally **SHIFT + click**)
+When you make the relevant [Roll Type](Dice-Rolls-%E2%80%90-Characters) you may get a dialog box unless you've chosen to bypass it (generally **SHIFT + click**)
 
 <img width="306" alt="image" src="https://github.com/user-attachments/assets/3ee57fcc-efed-44d0-b03d-ce349882fbb8">
 

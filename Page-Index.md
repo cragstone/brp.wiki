@@ -1,3 +1,4 @@
+* [Active Effects](Active-Effects)
 * [Armour](https://github.com/cragstone/brp/wiki/Armour)
 * [Armour Roll](https://github.com/cragstone/brp/wiki/Armour-Roll)
 * [Attack Roll](https://github.com/cragstone/brp/wiki/Attack-Roll)

@@ -1,11 +1,11 @@
-Gear is general equipment.  Start with a name for the item and then add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+Gear is general equipment.  Start with a name for the item and then add a [BRPID](https://github.com/cragstone/brp/wiki/BRP-IDs)
 
 You can now enter:
 * ENC - the encumbrance for one of the item
 * Price - select from None, Cheap, Inexpensive, Average, Expensive, Priceless or Restricted if using Wealth Levels or enter a value if you aren't.
 * Current and Maximum stored Power Points
 
-You can also add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the second tab, enter a description on the third tab, and GMs have access to a GM Notes tab.
+You can also add [Active Effects](https://github.com/cragstone/brp/wiki/Active-Effects) on the second tab, enter a description on the third tab, and GMs have access to a GM Notes tab.
 
 
 After the item is **added to an actor sheet** the following information is available:

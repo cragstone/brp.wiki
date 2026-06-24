@@ -21,6 +21,6 @@ The available tabs are:
 * **Eff** - this shows the Active Effects on a character - [Effects Tab](Effects-Tab)
 * **Dev** - this allows you to make [XP Improvement Checks](XP-Improvement-Checks) but is only visible if the Development Mode is turned on in the [GM Tools](GM-Tools)
 
-#The names of these tabs can be changed in the [Power Rules Game Settings](Game-Settings:-Power-Rules).
+#The names of these tabs can be changed in the [Power Rules Game Settings](https://github.com/cragstone/brp/wiki/Game-Settings:-Power-Rules).
 
 

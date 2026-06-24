@@ -1,4 +1,4 @@
-After you've give the spell a name and created the [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs) you need to enter
+After you've give the spell a name and created the [BRPID](BRP-IDs) you need to enter
 
 * Range - enter the range of the spell
 * MP Cost - the cost of the spell in power/magic points per level of the spell

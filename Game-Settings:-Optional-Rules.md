@@ -32,7 +32,7 @@ This sub-menu has various optional game rules.
 
 **Custom Resource Label Abbreviation** - if this is populated then this is used for the Custom Resource abbreviation.
 
-**Skill Bonus** - choose how the [Skill Category](https://github.com/Genii-Locorum/brp/wiki/Skill-Category) Bonus is calculated - options are no bonus scores, simple bonus scores or advanced bonus scores
+**Skill Bonus** - choose how the [Skill Category](https://github.com/cragstone/brp/wiki/Skill-Category) Bonus is calculated - options are no bonus scores, simple bonus scores or advanced bonus scores
 
 **Use Random Armour Values** - this uses random armour values (e.g. 1D6) rather than fixed values (e.g. 2)
 

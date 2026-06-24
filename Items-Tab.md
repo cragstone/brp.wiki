@@ -1,4 +1,4 @@
-The Items tab is used to display [Armour](https://github.com/Genii-Locorum/brp/wiki/Armour) and [Equipment](https://github.com/Genii-Locorum/brp/wiki/Gear).
+The Items tab is used to display [Armour](Armour) and [Equipment](Gear).
 
 **Armor**
 For each piece of armor you will see the following information:

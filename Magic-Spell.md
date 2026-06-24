@@ -1,4 +1,4 @@
-Start by giving the spell a name, add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs), then enter the following information:
+Start by giving the spell a name, add a [BRPID](BRP-IDs), then enter the following information:
 
 * Type - select from Damage, Healing or Other.  This links to the impact below.
 * Category - select the skill Category that will drive the bonus for casting - this will usually be 'Mental'
@@ -19,6 +19,6 @@ If the spell has been **added to an actor sheet** then some additional fields ar
   * Improvement Check - have you successfully used the spell and are eligible for an improvement (XP) check in the Development Phase
 
 
-See [here](https://github.com/Genii-Locorum/brp/wiki/Magic-Roll) for Magic Spell rolls
+See [here](Magic-Roll) for Magic Spell rolls
 
 **Note: You can only add a Magic Spell to a character if it is has the 'Magic' Power.**

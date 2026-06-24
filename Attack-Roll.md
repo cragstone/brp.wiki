@@ -4,5 +4,5 @@ To make an Attack Roll click on the weapon score (%) on the Character's Combat T
 
 To dodge an attack you can now create a "Dodge" weapon linked to the Dodge skill (this is included in the weapons compendium). Add this to the character sheet and select it for the attack roll.  It will behave as above.
 
-Once you have made the roll you will see the a "holding" Chat Message - either a new one or you roll will be added to an existing "open" roll - see [Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Combat-Roll) for more information on resolving this.
+Once you have made the roll you will see the a "holding" Chat Message - either a new one or you roll will be added to an existing "open" roll - see [Combat Roll](https://github.com/cragstone/brp/wiki/Combat-Roll) for more information on resolving this.
 

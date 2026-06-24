@@ -1,4 +1,4 @@
-The Development tab is only visible when the GM has turned on Development Mode from the [GM Tools](https://github.com/Genii-Locorum/brp/wiki/GM-Tools)
+The Development tab is only visible when the GM has turned on Development Mode from the [GM Tools](https://github.com/cragstone/brp/wiki/GM-Tools)
 
 **All/POW**
 The four icons here do the following
@@ -19,7 +19,7 @@ You can mix and match improvement methods - for example making a few item specif
 
 As rolls are made a chat message will be shown, the skill etc updated, and removed from the list.
 
-The values for Skill, Spell etc Improvements are set by the GM in [Game Settings: XP Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-XP-Options)
+The values for Skill, Spell etc Improvements are set by the GM in [Game Settings: XP Options](https://github.com/cragstone/brp/wiki/Game-Settings:-XP-Options)
 
 POW improvements are fixed and can not be changed by the GM.
 

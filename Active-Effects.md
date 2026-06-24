@@ -27,6 +27,6 @@ As mentioned above the players get a brief read-only view of the effects on the 
 ![image](https://github.com/user-attachments/assets/89735015-1710-446b-a7ca-cd88a7356e65)
 
 
-You can also see what Active Effects are on a character on the [Effects Tab](https://github.com/Genii-Locorum/brp/wiki/Effects-Tab) of the character sheet.
+You can also see what Active Effects are on a character on the [Effects Tab](Effects-Tab) of the character sheet.
  
 **PLEASE NOTE Active Effects work for unlinked actors due to a temporary fix in this system - but when Foundry update the code we may temporarily see duplicate effects until we remove the fix**

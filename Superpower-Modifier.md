@@ -1,4 +1,4 @@
-Enter a short description of the modifier as the Modifier Name, then enter a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+Enter a short description of the modifier as the Modifier Name, then enter a [BRPID](BRP-IDs)
 
 Now enter:
 * CP Reward - the number of Character Points you get back for taking the failing

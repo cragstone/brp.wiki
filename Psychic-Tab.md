@@ -1,6 +1,6 @@
-This tab will only be visible if the GM allows the Psychic Power in [Game Settings: Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules) and the character has the relevant Power added.
+This tab will only be visible if the GM allows the Psychic Power in [Game Settings: Power Rules](Game-Settings:-Power-Rules) and the character has the relevant Power added.
 
-This tab and the title may not be shown as "Psychic" if the GM has renamed the Power in [Game Settings: Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules)
+This tab and the title may not be shown as "Psychic" if the GM has renamed the Power in [Game Settings: Power Rules](Game-Settings:-Power-Rules)
 
 A table then shows the following information for each ability the character has.
 
@@ -10,7 +10,7 @@ A table then shows the following information for each ability the character has.
 * Duration - how long the ability effects last
 * MP - Magic Point cost to use the ability
 * Impact - for Healing/Damage abilities this will show the formula/value of the healing/damage
-* Total - this is your score in the ability. Click on the value to make a roll. See [Psychic Roll](https://github.com/Genii-Locorum/brp/wiki/Psychic-Roll) on how to make opposed, combined and cooperative rolls.
+* Total - this is your score in the ability. Click on the value to make a roll. See [Psychic Roll](Psychic-Roll) on how to make opposed, combined and cooperative rolls.
 
 Clicking on the "+" icon will let you add a new ability to the character.
 

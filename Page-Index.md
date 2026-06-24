@@ -37,6 +37,7 @@
 * [Game Settings: Power Rules](https://github.com/cragstone/brp/wiki/Game-Settings:-Power-Rules)
 * [Game Settings: XP Options](https://github.com/cragstone/brp/wiki/Game-Settings:-XP-Options)
 * [GM Tools](https://github.com/cragstone/brp/wiki/GM-Tools)
+[Healing Wounds](https://github.com/cragstone/brp/wiki/Healing-Wounds)
 * [Hit Location](https://github.com/cragstone/brp/wiki/Hit-Location)
 * [Hit Points](https://github.com/cragstone/brp/wiki/Hit-Points)
 * [Import Compendia](https://github.com/cragstone/brp/wiki/Import-Compendia)

@@ -1,4 +1,4 @@
-Your GM can turn on Auto XP in the [Game Settings: XP Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-XP-Options). If they do this and you make a successful roll/check in the circumstances set out below, then your "Experience check box" will automatically get ticked.
+Your GM can turn on Auto XP in the [Game Settings: XP Options](https://github.com/cragstone/brp/wiki/Game-Settings:-XP-Options). If they do this and you make a successful roll/check in the circumstances set out below, then your "Experience check box" will automatically get ticked.
 
 * POW  v POW roll where the target has higher POW
 * Skill check where the difficulty is not Easy (or value is greater than 1).  This includes Magic Spells, Psychic Abilities, Allegiance Checks and Personality Trait Rolls.

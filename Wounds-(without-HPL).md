@@ -1,6 +1,6 @@
 **This is for when your game is not using Hits Per Location (HPL)**
 
-You can see, create and edit wounds on the [Combat Tab](https://github.com/Genii-Locorum/brp/wiki/Combat-Tab) of the character sheet.
+You can see, create and edit wounds on the [Combat Tab](Combat-Tab) of the character sheet.
 
 There is a section called Wounds. To create a new wound simply click on the + icon after "Wounds" and a new wound will be created and a wound window pops up.
 
@@ -14,7 +14,7 @@ When editing a wound if you change the value (damage) then the window will close
 
 Reducing the value of a wound to zero doesn't delete it (just in case you made a mistake). Hold CTRL + click on the wound value to delete it.  Some other automated tasks will delete wounds with zero damage.
 
-Alternatively you can delete all wounds by using the Heal All wounds icon on the [Combat Tab](https://github.com/Genii-Locorum/brp/wiki/Combat-Tab).
+Alternatively you can delete all wounds by using the Heal All wounds icon on the [Combat Tab](Combat-Tab).
 
 **Status**
 
@@ -22,6 +22,6 @@ The wound values will either be in plain black text, or red italics. Plain black
 
 **Minor Wounds**
 
-When you take accumulated damage equal to your Major Wound score, but not in a single hit, you take a Minor Wound. The game tracks this and it is shown to the right of your Hit Points total. To reset the counter manually use the Rest Minor Wounds icon on the [Combat Tab](https://github.com/Genii-Locorum/brp/wiki/Combat-Tab).
+When you take accumulated damage equal to your Major Wound score, but not in a single hit, you take a Minor Wound. The game tracks this and it is shown to the right of your Hit Points total. To reset the counter manually use the Rest Minor Wounds icon on the [Combat Tab](Combat-Tab).
 
 

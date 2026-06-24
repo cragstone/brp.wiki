@@ -1,4 +1,4 @@
-First, give the Psychic Ability a name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+First, give the Psychic Ability a name and add a [BRPID](BRP-IDs).
 
 * Type - select from Damage, Healing or Other. This links to the impact below.
 * Category - select the skill Category that will drive the bonus for casting - this will usually be 'Mental'
@@ -16,6 +16,6 @@ If the Psychic Ability has been **added to an actor sheet** then some additional
 Scores - you can edit the XP earned, Profession Points, Personal Points, Personality Points and Culture Points.  Effects is calculated for you - all which sum up in to the Total score.
 Improvement Check - have you successfully used the ability and are eligible for an improvement (XP) check in the Development Phase
 
-See [here](https://github.com/Genii-Locorum/brp/wiki/Psychic-Roll) for Psychic Rolls
+See [here](Psychic-Roll) for Psychic Rolls
 
 **Note: You can only add a Psychic Ability to a character it is has the 'Psychic' Power.**

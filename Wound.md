@@ -6,7 +6,7 @@ The Damage score is displayed and can be edited directly.
 
 The wound also has a toggle to show if the wound has been treated or not.  When treated, only magical or natural healing will help.
 
-You can also add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) if you wish on the second tab.
+You can also add [Active Effects](Active-Effects) if you wish on the second tab.
 
 <img width="516" height="477" alt="image" src="https://github.com/user-attachments/assets/7bd1871d-0b70-4f57-a2d9-33e74c2d7772" />
 

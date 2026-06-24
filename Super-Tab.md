@@ -1,6 +1,6 @@
-The Super Tab will be visible if the character has the Superpower [Power](https://github.com/Genii-Locorum/brp/wiki/Power) on the character sheet. 
+The Super Tab will be visible if the character has the Superpower [Power](Power) on the character sheet. 
 
-There are two groups of items visible - [Superpowers](https://github.com/Genii-Locorum/brp/wiki/Superpower) and [Character Failings](https://github.com/Genii-Locorum/brp/wiki/Character-Failing)
+There are two groups of items visible - [Superpowers](Superpower) and [Character Failings](Character-Failing)
 
 In both cases the items can be either dragged on to the character sheet or click the "+" icon to add a new one.
 

@@ -18,7 +18,6 @@
 * [Contents](https://github.com/cragstone/brp/wiki/Contents)
 * [Co‐operative Roll](https://github.com/cragstone/brp/wiki/Co%E2%80%90operative-Roll)
 * [Create a Character](https://github.com/cragstone/brp/wiki/Create-a-Character)
-* [Creating Items](https://github.com/cragstone/brp/wiki/Creating-Items)
 * [Culture](https://github.com/cragstone/brp/wiki/Culture)
 * [Damage Roll](https://github.com/cragstone/brp/wiki/Damage-Roll)
 * [Dev Tab](https://github.com/cragstone/brp/wiki/Dev-Tab)

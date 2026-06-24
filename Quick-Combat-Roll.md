@@ -1,4 +1,4 @@
-You first need to have the [Quick Combat Roll](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Combat-Settings) game setting activated.
+You first need to have the [Quick Combat Roll](Game-Settings:-Combat-Settings) game setting activated.
 
 Then if you SHIFT + click the weapon score on the Combat tab you will trigger the Quick Combat Roll
 

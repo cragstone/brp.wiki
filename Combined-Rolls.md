@@ -14,6 +14,6 @@ There are two buttons at the bottom of the card.
 
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/5f0d917e-d998-42ac-bccd-f4b20c27945d">
 
-You can click on the two skills separately to expand the results to see the Raw Score, Difficulty, Flat Modifier and Dice Roll - just like a [Normal Roll](https://github.com/Genii-Locorum/brp/wiki/Normal-Roll)
+You can click on the two skills separately to expand the results to see the Raw Score, Difficulty, Flat Modifier and Dice Roll - just like a [Normal Roll](https://github.com/cragstone/brp/wiki/Normal-Roll)
 
 Note that only the owner of the actor or a GM can expand the roll section for a skill check.

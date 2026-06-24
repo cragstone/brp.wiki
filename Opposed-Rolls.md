@@ -4,7 +4,7 @@ When creating an opposed roll (CTRL + click) the roll is added to an open chat c
 
 <img width="219" alt="image" src="https://github.com/user-attachments/assets/48de9341-0595-4e5f-ac3f-4bc89bc38930">
 
-Like [Combined Rolls](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls) there are three things to note on the chat card:
+Like [Combined Rolls](Combined-Rolls) there are three things to note on the chat card:
 
 The "x" by the individual roll name - clicking this removes the particular roll from the card
 Close Card button - cancels the card without a roll

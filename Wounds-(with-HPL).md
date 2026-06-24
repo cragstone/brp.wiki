@@ -1,6 +1,6 @@
 **This is for when your game is using Hits Per Location (HPL)**
 
-You can see, create and edit wounds on the [Combat Tab](https://github.com/Genii-Locorum/brp/wiki/Combat-Tab) of the character sheet.
+You can see, create and edit wounds on the [Combat Tab](Combat-Tab) of the character sheet.
 
 Under the "Hit Location" heading you will see the various hit locations - use the "+" icon just to the left of the location name to create the wound and open the wound window.
 
@@ -16,7 +16,7 @@ When editing a wound if you change the value (damage) then the window will close
 
 Reducing the value of a wound to zero doesn't delete it (just in case you made a mistake).  Hold CTRL + click on the wound value to delete it. Some other automated tasks will delete wounds with zero damage.
 
-Alternatively you can delete all wounds by  clicking the Heal All Wounds" icon on the [Combat Tab](https://github.com/Genii-Locorum/brp/wiki/Combat-Tab).
+Alternatively you can delete all wounds by  clicking the Heal All Wounds" icon on the [Combat Tab](Combat-Tab).
 
 **Status**
 

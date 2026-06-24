@@ -1,4 +1,4 @@
-First, give the weapon a name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs)
+First, give the weapon a name and add a [BRPID](BRP-IDs)
 
 There is a lot of information to enter
 * Damage - there are three damage fields - one for each of three ranges.  You only need to enter damage if the corresponding range field is completed
@@ -47,6 +47,6 @@ When **added to an actor sheet** the following information is available:
 * Current Ammo - enter the current ammo for the weapon
 * Quantity - enter the number of weapons
 
-You can also enter add [Active Effects](https://github.com/Genii-Locorum/brp/wiki/Active-Effects) on the second tab,  a description on the third  tab, and GMs have access to a GM Notes tab.
+You can also enter add [Active Effects](Active-Effects) on the second tab,  a description on the third  tab, and GMs have access to a GM Notes tab.
 
 **Note: When adding a weapon to a character, if the character doesn't have any of the skills, one will be added to the character**

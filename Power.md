@@ -1,4 +1,4 @@
-When creating a power give the item a name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+When creating a power give the item a name and add a [BRPID](BRP-IDs).
 
 You also need to select the category of the power - Magic, Mutation, Psychic (Ability), Sorcery or Superpower.  You would normally create one for each.  The category is what controls character access to the relevant items (e.g. Magic Spells) rather than the name.
 
@@ -10,6 +10,6 @@ Additional information is available when the power is **added to an actor sheet*
 
 **Note: You can only add a Power to a character if the game settings allow for the specific power. Adding the power to the character sheet will activate a tab for that power.**
 
-**To view or delete a Power Sheet you need to go to the [Char Tab](https://github.com/Genii-Locorum/brp/wiki/Char-Tab)**
+**To view or delete a Power Sheet you need to go to the [Char Tab](Char-Tab)**
 
 

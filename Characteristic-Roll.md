@@ -8,11 +8,11 @@ There are a couple of different characteristic rolls and two different ways to s
 
 
 **Resistance and POW v POW rolls**
-Please note there are some [game settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings) options for the GM that control
+Please note there are some [game settings](https://github.com/cragstone/brp/wiki/Game-Settings) options for the GM that control
 * A minimum 1% chance of success/failure
 * Whether roll results are simple Success/Failure or have critical, special and fumble results.
 
 **Difficulty Levels**
-There are two [game settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings) options for the GM
+There are two [game settings](https://github.com/cragstone/brp/wiki/Game-Settings) options for the GM
 * Manually set the difficulty value multiplier rather than selecting a level
 * Allow Impossible difficulty levels which means a 1% only chance of success.

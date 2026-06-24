@@ -1,6 +1,6 @@
-This tab will only be visible if the GM allows the Sorcery Power in [Game Settings: Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules) and the character has the relevant Power added.
+This tab will only be visible if the GM allows the Sorcery Power in [Game Settings: Power Rules](Game-Settings:-Power-Rules) and the character has the relevant Power added.
 
-This tab and the title may not be shown as "Sorcery" if the GM has renamed the Power in [Game Settings: Power Rules](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Power-Rules)
+This tab and the title may not be shown as "Sorcery" if the GM has renamed the Power in [Game Settings: Power Rules](Game-Settings:-Power-Rules)
 
 A table then shows the following information for each spell the  character knows.
 

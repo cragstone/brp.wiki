@@ -1,4 +1,4 @@
-Start by giving the Profession a name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+Start by giving the Profession a name and add a [BRPID](BRP-IDs).
 
 ### Details Tab
 There are then two sections to complete - Skills and Optional Skills Groups
@@ -23,6 +23,6 @@ You can also enter a description on the "Description" tab and GMs have access to
 
 When the Profession is **dropped on to a character sheet** then the player will be asked to select the relevant skills, powers and wealth level*.  The skills will be flagged as "Professional" skills - look at the Character Sheet Skills tab when character sheet is unlocked - the skills will have a dark blue background.
 
-*Wealth Level is only requested if the relevant [Game Settings: Character Options](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Character-Options) is active.
+*Wealth Level is only requested if the relevant [Game Settings: Character Options](Game-Settings:-Character-Options) is active.
 
-**Note: If you want to view or remove the Profession from a character sheet, go to the [Char Tab](https://github.com/Genii-Locorum/brp/wiki/Char-Tab)**
+**Note: If you want to view or remove the Profession from a character sheet, go to the [Char Tab](Char-Tab)**

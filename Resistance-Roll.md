@@ -1,6 +1,6 @@
 A resistance roll is where you are test a characteristic against something, such as STR vs a stuck door.
 
-When you make the relevant [Roll Type](https://github.com/Genii-Locorum/brp/wiki/Dice-Rolls-%E2%80%90-Characters) you will get a dialog box, where you can select an Additional Characteristic to include, the resistance value (10 in this case) and any modifier (+5)
+When you make the relevant [Roll Type](Dice-Rolls-%E2%80%90-Characters) you will get a dialog box, where you can select an Additional Characteristic to include, the resistance value (10 in this case) and any modifier (+5)
 
 <img width="304" alt="image" src="https://github.com/user-attachments/assets/7ad03858-7eba-42f9-97a9-bb9196d4593c">
 

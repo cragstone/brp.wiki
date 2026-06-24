@@ -3,7 +3,7 @@
 The BRPIDs used in this game are taken from the Call of Cthulhu and Runequest implementations in Foundry VTT so credit and thanks goes to those system developers.  BRPIDs are a way to identify items etc across game items and compendia where different languages may also be used without relying on an item name.  All items, actors, journals and role tables have BRPIDs. 
 
 ### Migrating to BRPIDs
-BRPIDs were introduced in version 12.1.30 and as such a lot has changed in the structure of items.  It is therefore important that you **back up your world** data before migrating.  There are several macros included in the system to help with the migration -  you can read more about them and migration [here](https://github.com/Genii-Locorum/brp/wiki/Migrating-to-BRP-IDs).
+BRPIDs were introduced in version 12.1.30 and as such a lot has changed in the structure of items.  It is therefore important that you **back up your world** data before migrating.  There are several macros included in the system to help with the migration -  you can read more about them and migration [here](https://github.com/cragstone/brp/wiki/Migrating-to-BRP-IDs).
 
 ### Finding the BRPID
 A small fingerprint icon with "BRPID" appears at the top of the relevant document sheet.  If the icon is white then a BRPID has been created, if it's red then you need to create one.

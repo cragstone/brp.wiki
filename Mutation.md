@@ -1,4 +1,4 @@
-Start the item creation by giving the mutation a name and then add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+Start the item creation by giving the mutation a name and then add a [BRPID](BRP-IDs).
 
 Then enter the following:
 * Impact - select from Advantage or Disadvantage

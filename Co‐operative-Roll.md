@@ -4,7 +4,7 @@ If there isn't an open Co-operative Roll Card then triggering a Co-op roll will 
 
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/10bea18b-5004-43fd-8f1f-53f96bfea48f">
 
-Like [Combined Rolls](https://github.com/Genii-Locorum/brp/wiki/Combined-Rolls) there are three things to note on the chat card:
+Like [Combined Rolls](https://github.com/cragstone/brp/wiki/Combined-Rolls) there are three things to note on the chat card:
 * The "x" by the individual roll name - clicking this removes the particular roll from the card
 * Close Card button - cancels the card without a roll
 * Resolve button - this makes the dice rolls as long as there are at least two rolls on the card.

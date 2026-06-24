@@ -1,4 +1,4 @@
-The secondary characteristics available and in some cases the labels used are controlled from the [Optional Rules Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings:-Optional-Rules).  If you've changed the labels then the character sheet may have different names to those below.
+The secondary characteristics available and in some cases the labels used are controlled from the [Optional Rules Game Settings](Game-Settings:-Optional-Rules).  If you've changed the labels then the character sheet may have different names to those below.
 
 <img width="849" height="60" alt="image" src="https://github.com/user-attachments/assets/4b227db3-1aa6-497e-9ed1-0e1baa32184c" />
 
@@ -8,7 +8,7 @@ Hit Points (current and maximum) are automatically calculated.  Max Hit Points c
 
 Clicking the sword icon to the left lets you add a wound to the character, and clicking the heart to the right lets you heal a wound.
 
-You can see details of wounds, and treat them, from the [Combat Tab](https://github.com/Genii-Locorum/brp/wiki/Combat-Tab).
+You can see details of wounds, and treat them, from the [Combat Tab](Combat-Tab).
 
 
 ### Power Points

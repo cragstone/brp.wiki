@@ -1,4 +1,4 @@
-Enter the culture's name and add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+Enter the culture's name and add a [BRPID](https://github.com/cragstone/brp/wiki/BRP-IDs).
 
 You can enter the dice to be rolled for the various stats - using the normal Foundry dice roll formulae (e.g. 3D6 or 4D6kh3 etc). 
 
@@ -8,7 +8,7 @@ The aim is for the combination of the two to allow for variations in a species.
 
 You also enter the MOVE score for the culture
 
-You can also add skills and skill groups, just like [Professions](https://github.com/Genii-Locorum/brp/wiki/Profession) and [Personalities](https://github.com/Genii-Locorum/brp/wiki/Personality), except in this case you also add the cultural bonus at the skill level (rather than say the flat 20% personality bonus applying).
+You can also add skills and skill groups, just like [Professions](https://github.com/cragstone/brp/wiki/Profession) and [Personalities](https://github.com/cragstone/brp/wiki/Personality), except in this case you also add the cultural bonus at the skill level (rather than say the flat 20% personality bonus applying).
 
 There are also tabs for a Description and for GM Notes
 

@@ -1,4 +1,4 @@
-NPCs have a smaller sheet than characters.  When the sheet is locked "unused" sections are hidden to keep the sheet small and focussed.  When unlocked all sections are visible.  Individual fields shown below may not be visible depending on your [Game Settings](https://github.com/Genii-Locorum/brp/wiki/Game-Settings)
+NPCs have a smaller sheet than characters.  When the sheet is locked "unused" sections are hidden to keep the sheet small and focussed.  When unlocked all sections are visible.  Individual fields shown below may not be visible depending on your [Game Settings](Game-Settings)
 
 The top of the sheet shows the NPC name and has up to six icons visible, but 2 are hidden when locked.
 <img width="584" height="29" alt="image" src="https://github.com/user-attachments/assets/4d62cdaa-a904-4292-909f-7917891b1b75" />

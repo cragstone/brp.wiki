@@ -1,4 +1,4 @@
-After you've give the superpower a name and created the [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs) you need to enter
+After you've give the superpower a name and created the [BRPID](BRP-IDs) you need to enter
 
 * Range - enter the range of the power
 * Duration - how long the power lasts
@@ -21,7 +21,7 @@ There are also tabs for a Description and for GM Notes
 When the superpower is **added to an actor sheet** there are a couple more options
 * Level - the level of the superpower
 * CP Spent = the number of Character Points spent on this superpower
-* Power Modifier - you can drop [Superpower Modifiers](https://github.com/Genii-Locorum/brp/wiki/Superpower-Modifier) on to this superpower.  You will need to manually adjust the CP spent value.
+* Power Modifier - you can drop [Superpower Modifiers](Superpower-Modifier) on to this superpower.  You will need to manually adjust the CP spent value.
 
 
 **Note: You can only add Superpower to a character if it has the "Superpower" power**

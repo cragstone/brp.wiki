@@ -2,7 +2,7 @@ Whilst Hits per Location is a game setting all characters use at least one hit l
 
 Unlike most other items you don't enter the item name - you enter a Location Name (e.g. Head) and a Creature Type (e.g. Humanoid).  The item name is then made up of the two parts.  This is to prevent a lot of hit locations being listed with the same name (e.g. Head) for different Creature types.
 
-Now add a [BRPID](https://github.com/Genii-Locorum/brp/wiki/BRP-IDs).
+Now add a [BRPID](https://github.com/cragstone/brp/wiki/BRP-IDs).
 
 You then enter:
 * Hit Location Range Start and End values for a D20 roll.  For "general" hit locations enter 0 in both boxes.

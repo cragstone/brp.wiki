@@ -16,4 +16,4 @@ In both cases the items can be either dragged on to the character sheet or click
 * Total - click on this to make a [Reputation Roll](Reputation-Roll)
 
 <br>
-<img width="850" height="163" alt="image" src="https://github.com/user-attachments/assets/d11139da-dacc-4889-919f-35ffbac037e8" />
+<img width="850" height="163" alt="image" src="https://github.com/user-attachments/assets/5a8003fa-8277-46b0-8013-68d4e4ffa1f7" />

@@ -9,7 +9,7 @@ First, give the Psychic Ability a name and add a [BRPID](BRP-IDs).
 * Base Score - enter the base chance of casting this spell (usually zero)
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 
-<img width="513" height="565" alt="image" src="https://github.com/user-attachments/assets/17a96af2-a01d-4e2d-adce-28690e3dfbd2" />
+<img width="513" height="565" alt="image" src="https://github.com/user-attachments/assets/d12c0b2a-fcd4-42ea-9b1a-976f6402d43c" />
 
 If the Psychic Ability has been **added to an actor sheet** then some additional fields are available:
 

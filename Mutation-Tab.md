@@ -11,4 +11,4 @@ A table then shows the following information for each mutation.
 Clicking on the "+" icon will let you add a new mutation to the character,
 
 <br>
-<img width="854" height="104" alt="image" src="https://github.com/user-attachments/assets/e03b2e8e-44b0-48af-b001-74ef297e8487" />
+<img width="854" height="104" alt="image" src="https://github.com/user-attachments/assets/45760886-77ce-4fb9-8278-3e5c9747bb12" />

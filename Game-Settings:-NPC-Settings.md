@@ -5,4 +5,4 @@
 **Show NPC Resource Bars** - this works in the same way as Show NPC Name but applies to the Resource Bars.
 
 <br>
-<img width="546" height="372" alt="image" src="https://github.com/user-attachments/assets/7f292b4f-5f0d-4f26-96be-e74f85dcf194" />
+<img width="546" height="372" alt="image" src="https://github.com/user-attachments/assets/a9f95634-98a7-449b-a6e5-8ea50043b9b1" />

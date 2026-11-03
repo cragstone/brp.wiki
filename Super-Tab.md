@@ -14,5 +14,5 @@ In both cases the items can be either dragged on to the character sheet or click
 **Failing**
 * Name - click on the reputation name to view the Reputation Sheet. CTRL + click will delete the item.  If the Failing has a description this will be shown, otherwise the name will be shown.
 <br>
-<img width="859" height="167" alt="image" src="https://github.com/user-attachments/assets/1382dc29-393a-48ab-804e-bdd8528ae44b" />
+<img width="859" height="167" alt="image" src="https://github.com/user-attachments/assets/eaef1d3c-aa46-4691-83b2-f23b5c662e1f" />
 

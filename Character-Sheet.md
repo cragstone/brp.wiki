@@ -8,4 +8,4 @@ The Character Sheet is split in to a number of sections:
 * F - [Tab Bar](https://github.com/cragstone/brp/wiki/Tab-Bar)
 * G - [Tab Window](https://github.com/cragstone/brp/wiki/Tab-Window)
 
-<img width="969" height="898" alt="image" src="https://github.com/user-attachments/assets/5c025ff8-db63-47a2-a91d-7e2fbebe1937" />
+<img width="969" height="898" alt="image" src="https://github.com/user-attachments/assets/21b5cd1c-2745-49bf-95ab-92367594df1f" />

@@ -18,7 +18,7 @@ A GM also has access to a GM Notes tab to enter any relevant information.
 * Allegiance Enemy - are you an enemy of the allegiance
 * Allegiance improvement - an XP check
 
-<img width="393" alt="image" src="https://github.com/user-attachments/assets/c7240b5f-6016-40cf-b0b0-d8486bd99b74">
+<img width="785" height="608" alt="image" src="https://github.com/user-attachments/assets/0284e70a-8ff4-498e-b26f-b3b59be4ff62" />
 
 
 Go to [Allegiance Rolls](Allegiance-Roll) for details of making a roll.

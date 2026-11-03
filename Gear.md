@@ -13,4 +13,4 @@ After the item is **added to an actor sheet** the following information is avail
 * Actual ENC - this is a calculated field based on the individual ENC, quantity and carried status
 * Carry Status - select from Carried, Packed or Stored.  Actual ENC is zero unless the item is carried
 
-<img width="519" height="318" alt="image" src="https://github.com/user-attachments/assets/9f02b922-dd92-429a-acaa-913306086293" />
+<img width="519" height="318" alt="image" src="https://github.com/user-attachments/assets/724df2f4-02da-45f6-9fc9-083cfb8f9606" />

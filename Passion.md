@@ -4,7 +4,7 @@ When **added to an actor sheet* you can input a Base Score and XP.  The total sc
 
 There is also an XP checkbox which operates in the same way as skills.  You can toggle an Improvement check on/off
 
-<img width="513" height="314" alt="image" src="https://github.com/user-attachments/assets/d1761d87-d6ee-468a-a1d6-2c85fa047014" />
+<img width="513" height="314" alt="image" src="https://github.com/user-attachments/assets/90ddba0c-59c9-45a2-a29c-648b98109af4" />
 
 
 Go to [Passion Roll](Passion-Roll) for details of making a roll.

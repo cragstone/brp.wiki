@@ -15,4 +15,4 @@ In both cases the items can be either dragged on to the character sheet or click
 * Checkbox - this shows if you are due an experience check for the Passion.  You can toggle the check on/off by clicking the icon.
 * Total - click on this to make a [Passion Roll](Passion-Roll)
 <br>
-<img width="854" height="205" alt="image" src="https://github.com/user-attachments/assets/c486e195-d2dc-4b37-8654-98c821ad6579" />
+<img width="854" height="205" alt="image" src="https://github.com/user-attachments/assets/44ebcbe4-23ca-4433-8f65-f0a6962c026b" />

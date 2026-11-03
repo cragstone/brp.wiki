@@ -45,4 +45,4 @@ This sub-menu has various optional game rules.
 **Include Personality Traits** - this adds the 'Pers' tab to the character sheet and lets Personality Trait items be added to the character
 
 <br>
-<img width="543" height="673" alt="image" src="https://github.com/user-attachments/assets/60f5b0d2-ad2e-48be-9d23-70ed1849fd02" />
+<img width="543" height="673" alt="image" src="https://github.com/user-attachments/assets/15f2ee62-3429-4987-bb04-345b7adce552" />

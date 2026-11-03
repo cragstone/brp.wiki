@@ -1,6 +1,6 @@
 A number of tab titles will be shown on the tab bar depending on items the character may have.  Some will always appear.
 
-<img width="860" height="38" alt="image" src="https://github.com/user-attachments/assets/1414a208-58d6-4806-840a-dd51fbb6604b" />
+<img width="860" height="38" alt="image" src="https://github.com/user-attachments/assets/fa7a3ce3-d8ed-4823-a627-388910cf7991" />
 
 The title that is highlighted (Super in the above image) determines the detail shown in the Tab Window.
 

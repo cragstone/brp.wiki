@@ -7,7 +7,7 @@ After you've give the spell a name and created the [BRPID](BRP-IDs) you need to 
 
 You can also toggle whether this spell is of variable level or not
 
-<img width="516" height="357" alt="image" src="https://github.com/user-attachments/assets/e1d428d5-13fd-4134-8c32-95f6180a2eb5" />
+<img width="516" height="357" alt="image" src="https://github.com/user-attachments/assets/651bdeac-6e48-4b9b-a985-49a9b936fec2" />
 
 When the spell is **added to an actor sheet** you can also add
 * Current Level - the current level of the spell you know, if it is a variable spell

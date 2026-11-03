@@ -4,4 +4,4 @@ Whilst Personality Trait Rolls work in a very similar way to [Skill Rolls](Skill
 
 Click on the score or name to the left of the scales icon makes a roll on the main trait, but using the score or name to the right rolls on the opposing trait.
 
-<img width="691" alt="image" src="https://github.com/user-attachments/assets/4e65458e-6b38-465e-b377-5c21aae7831d">
+<img width="1381" height="168" alt="image" src="https://github.com/user-attachments/assets/5bb66ed3-4f40-4996-9af3-cee438875013" />

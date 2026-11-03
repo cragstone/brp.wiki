@@ -16,7 +16,7 @@ Click on the "-" icon to the left of the particular optional group to delete the
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 
-<img width="516" height="552" alt="image" src="https://github.com/user-attachments/assets/80179a62-91b0-4636-90e3-29284fe24fef" />
+<img width="516" height="552" alt="image" src="https://github.com/user-attachments/assets/5394eb77-e856-439a-9d90-8483eee44353" />
 
 
 When the personality is **dropped on to a character sheet** then the player will be asked to select the relevant skills and the +20 skill point bonus will automatically be added.

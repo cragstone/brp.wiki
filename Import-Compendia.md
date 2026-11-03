@@ -6,4 +6,4 @@ If you do not import the compendia then you will get errors when you try to drag
 
 You will need to go through each compendium.
 
-![image](https://github.com/user-attachments/assets/9ac05005-8d2f-45c5-92d2-883dd54c4d8f)
+<img width="389" height="833" alt="image" src="https://github.com/user-attachments/assets/6a6104a1-d957-4533-ab4e-6daf41ed8712" />

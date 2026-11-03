@@ -33,4 +33,4 @@ Although some titles suggests the changes apply to all Actors and Items they cur
 **Character Sheet Title Font Size** - you can change the size on the title font on the character sheet.
 
 <br>
-<img width="560" height="681" alt="image" src="https://github.com/user-attachments/assets/f6ad8d6c-ca06-4d13-a604-fe8d11d92f78" />
+<img width="560" height="681" alt="image" src="https://github.com/user-attachments/assets/36e58d5f-35da-436a-b446-addf6919c4d6" />

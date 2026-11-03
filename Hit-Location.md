@@ -10,7 +10,7 @@ You then enter:
 * ENC Fraction - enter the value of the total ENC of a piece of armour will be divided by to give actual ENC.  For "general" hit locations enter 0.
 * Hit Location Type - select from Limb, Abdomen, Chest, Head and general. This is used to determine what happens when certain damage thresholds are reached.
 
-<img width="517" height="481" alt="image" src="https://github.com/user-attachments/assets/93e5b4ed-f66e-46ec-a17a-5e9ad6567fe6" />
+<img width="517" height="481" alt="image" src="https://github.com/user-attachments/assets/62fa81d0-3bbd-4b05-95f5-3abb5af4bf0c" />
 
 When **added to an actor sheet** the following information is also available
 * Hit Point Adjustment - you can increase or decrease the maximum Hit Points for this hit location (a positive number increases the HP)

@@ -2,7 +2,7 @@ Opposed rolls are where two or more actors are in direct opposition (such as som
 
 When creating an opposed roll (CTRL + click) the roll is added to an open chat card if it exists otherwise it's added to a new card.
 
-<img width="219" alt="image" src="https://github.com/user-attachments/assets/48de9341-0595-4e5f-ac3f-4bc89bc38930">
+<img width="437" height="312" alt="image" src="https://github.com/user-attachments/assets/7f0d249a-94ff-4c3f-84ba-52e36f5ffc05" />
 
 Like [Combined Rolls](Combined-Rolls) there are three things to note on the chat card:
 
@@ -12,10 +12,10 @@ Resolve button - this makes the dice rolls as long as there are at least two rol
 
 If there is a winner then they will have a golden crown by their result level (in this case John make a special success on his Spot while Ted failed to Hide, and is quickly caught)
 
-<img width="224" alt="image" src="https://github.com/user-attachments/assets/4ae8854d-20f5-4b31-b842-16e01d13047a">
+<img width="448" height="213" alt="image" src="https://github.com/user-attachments/assets/80ee3010-f535-43d9-943e-7d5f7cd1bb9a" />
 
 Clicking on the individual rolls expands the card to reveal more details about the role.
 
-<img width="223" alt="image" src="https://github.com/user-attachments/assets/f84792de-f4bd-4348-b4a3-a8444fc5055c">
+<img width="445" height="443" alt="image" src="https://github.com/user-attachments/assets/8216f8e7-b2c3-4b0d-ad8b-f27574e997e4" />
 
 Note that only the owner of the actor or a GM can expand the roll section for a skill check.

@@ -5,4 +5,5 @@ This is a [Game Setting](https://github.com/cragstone/brp/wiki/Game-Settings)
 **Add Item BRPID** - as per 'Add Actor BRPID' but applies to items.
 
 <br>
-<img width="546" height="310" alt="image" src="https://github.com/user-attachments/assets/6650b95f-4cd7-4cba-bee7-b285d43fb539" />
+<img width="546" height="310" alt="image" src="https://github.com/user-attachments/assets/3125cfaa-9978-423f-a34a-3400344ec488" />
+

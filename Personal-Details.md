@@ -14,4 +14,4 @@ This section holds the following information:
 * **Move** - you can enter the Move score manually.  Dropping a Culture item on the character will populate the value.
 
 <br>
-<img width="496" height="237" alt="image" src="https://github.com/user-attachments/assets/ced72c18-bb57-4bdd-8175-628fc7a5e758" />
+<img width="496" height="237" alt="image" src="https://github.com/user-attachments/assets/f2c8bd3c-0b3d-4e29-9536-241ed365c07e" />

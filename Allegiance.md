@@ -2,7 +2,7 @@ When creating an allegiance you give the item a name and an opposed allegiance n
 
 Add a [BRPID](BRP-IDs)
 
-<img width="388" alt="image" src="https://github.com/user-attachments/assets/096bc280-21f2-4e12-bb67-7bf3346c0bd0">
+<img width="775" height="291" alt="image" src="https://github.com/user-attachments/assets/7c912cff-0b25-4e89-af56-a561813659a0" />
 
 Enter a Description of the allegiance on the Description tab.
 

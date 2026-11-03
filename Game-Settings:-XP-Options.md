@@ -6,4 +6,4 @@
 
 **Show Improvement Dice Rolls** - if you have Dice So Nice module and you tick this option then you will see the dice being rolled for XP improvements.  This is turned off by default due to the number of dice that could be rolled.
 
-<img width="545" height="430" alt="image" src="https://github.com/user-attachments/assets/a0417513-b04a-4590-a06c-357b3cd792d1" />
+<img width="545" height="430" alt="image" src="https://github.com/user-attachments/assets/b7e91f86-0356-4248-a7db-cf7af1c9c6ad" />

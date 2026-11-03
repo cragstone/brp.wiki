@@ -2,7 +2,7 @@ When creating a power give the item a name and add a [BRPID](BRP-IDs).
 
 You also need to select the category of the power - Magic, Mutation, Psychic (Ability), Sorcery or Superpower.  You would normally create one for each.  The category is what controls character access to the relevant items (e.g. Magic Spells) rather than the name.
 
-<img width="518" height="279" alt="image" src="https://github.com/user-attachments/assets/c1343af7-73df-4f2e-ad63-8ef8df10c349" />
+<img width="518" height="279" alt="image" src="https://github.com/user-attachments/assets/3c2d6d0c-adb9-42e7-ab8a-5a6512ccd7b7" />
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 

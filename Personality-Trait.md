@@ -6,7 +6,7 @@ Add a [BRPID](BRP-IDs).
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 
-<img width="515" height="455" alt="image" src="https://github.com/user-attachments/assets/54586e26-204f-45e4-9d07-03e09c4691cb" />
+<img width="515" height="455" alt="image" src="https://github.com/user-attachments/assets/e3157328-aef2-4b38-b211-b61cd446e48b" />
 
 Additional information is available when the personality trait is **added to an actor sheet**.
 * Base Score

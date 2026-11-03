@@ -27,6 +27,7 @@ If the items is **on an actor sheet** then the following fields are also availab
 * Carry Status - carried, worn, packed or stored - armour ENC only applies if the armour is carried
 * Current Energy - if the variable armour toggle is on then you can enter the remaining energy points
 
-<img width="391" alt="image" src="https://github.com/user-attachments/assets/662d2066-7dd3-42a6-86f7-ff19c2ad248a">
+<img width="391" alt="image" src="https://github.com/user-attachments/assets/4d153546-23c1-4c9f-bef6-62273b08efe1" />
+
 
  Go [here](https://github.com/cragstone/brp/wiki/Armour-Roll) for Armour Rolls

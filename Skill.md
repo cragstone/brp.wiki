@@ -10,12 +10,12 @@ There are then a series of options to toggle on or off
 * Starter Skill - if "on" then this skill will be automatically added to newly created characters
 * Combat Skill - toggle this on for the skill to be available as a combat skill (e.g. Dodge, Brawl, Grapple) but it doesn't use the Combat Skill Category
 
-<img width="531" height="488" alt="image" src="https://github.com/user-attachments/assets/187c21bc-7547-491c-92bd-839da670fb56" />
+<img width="531" height="488" alt="image" src="https://github.com/user-attachments/assets/9360ba2f-e980-42dc-a589-0888ece7413a" />
 
 ### Scores
 For most skills you will enter the base score as a fixed value (e.g. 5).  If you've toggled "Variable Base" on then you will be given a series of additional fields where you can choose two characteristics and a multiplier, or "Fixed" and a set value - e.g. DEX * 2 or Fixed +5.  You also get to choose whether the two rules add the results together (AND) or take the highest value (OR).  If you only want to set one rule (e.g. DEX * 2) then enter "Fixed" and "0" for the second rule.
 
-<img width="529" height="374" alt="image" src="https://github.com/user-attachments/assets/52b03110-e1d3-4c7b-a1cc-5d511b194bc7" />
+<img width="529" height="374" alt="image" src="https://github.com/user-attachments/assets/c50066ec-70a3-4229-91b3-f6a92561b6e7" />
 
 ##Specialism Skills
 If you want to create a generic specialism skill (e.g. Drive) then toggle "Specialism" on but leave "Specialism Chosen" off.  In the specialism skill name enter something like "specify" or "choose".  When the skill is added to a character sheet it will ask you to enter the specialism name and will automatically toggle "Specialism Chosen" to on.
@@ -25,7 +25,7 @@ If you want to create a specialised skill (e.g. Ride Camel) then create a "Ride"
 ##Skill Group
 When you toggle this on you will then get a "Skills" box (and the base score is removed).  Drag the relevant skills that belong to the group to this box.  You can not add a Skill Group directly to a character sheet - but you can add them to Professions, Personalities and Cultures.  When these items are added to a character sheet and they have a skill group in them then the player will get to choose which skill from the group they want to add to the character.
 
-<img width="528" height="409" alt="image" src="https://github.com/user-attachments/assets/893b3957-96d8-4571-987c-9cbebf2ac1ea" />
+<img width="528" height="409" alt="image" src="https://github.com/user-attachments/assets/16558fb9-6fb9-4e58-9e99-1b6c68eaad43" />
 
 When the skill is **added to an actor sheet** the following information is shown:
 * Base Score - the calculated base score

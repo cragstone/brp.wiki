@@ -4,4 +4,4 @@ To make a Damage Roll click on the weapon damage (e.g. 1D8+2)
 
 The level of success and the weapon Special Damage type (set on the Weapon Sheet) determines the actual damage roll.
 
-<img width="841" height="121" alt="image" src="https://github.com/user-attachments/assets/e9377fec-9e67-419a-acf4-afe62373aaeb" />
+<img width="841" height="121" alt="image" src="https://github.com/user-attachments/assets/3f2b5e31-c734-4648-81bf-e951e5408642" />

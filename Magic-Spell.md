@@ -10,7 +10,7 @@ Start by giving the spell a name, add a [BRPID](BRP-IDs), then enter the followi
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 
-<img width="517" height="608" alt="image" src="https://github.com/user-attachments/assets/8a0703bc-8822-4119-9193-22c10f1cb2a5" />
+<img width="517" height="608" alt="image" src="https://github.com/user-attachments/assets/9cd09018-da72-4455-a9dd-c2548fd8e478" />
 
 If the spell has been **added to an actor sheet** then some additional fields are available:
 * Scores - you can edit the XP earned, Profession Points, Personal Points, Personality Points and Culture Points.  The Effects can not be edited directly, not can the Total score.

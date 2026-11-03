@@ -8,7 +8,9 @@ The buttons at the top (e.g. STR, CON) will, when clicked, add the relevant effe
 
 You can also manually edit the effect by clicking the button(s) at the bottom under the "Manually edit the active effects" title - a new window will pop up.
 
-![image](https://github.com/user-attachments/assets/b74b7104-d185-4612-8dce-978375eb7536)
+<img width="869" height="782" alt="image" src="https://github.com/user-attachments/assets/0c575ffe-99f7-43f5-8c14-e786fe68cba5" />
+
+<img width="869" height="782" alt="image" src="https://github.com/user-attachments/assets/0c575ffe-99f7-43f5-8c14-e786fe68cba5" />
 
 This is standard Foundry functionality - you can change details, set durations and change the effects (you can add customised effects here rather than just using the pre-defined defaults).  
 

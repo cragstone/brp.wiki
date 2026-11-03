@@ -1,6 +1,6 @@
 Open the Game Settings > Configure Settings > Basic Role Playing
 
-![image](https://github.com/user-attachments/assets/e2592d44-5ce5-4330-b5ab-48ed03f8fef9)
+<img width="1181" height="495" alt="image" src="https://github.com/user-attachments/assets/4fccfbd8-d219-47b9-a24d-737d3c1f56d1" />
 
 You will be presented with the following screen:
 
@@ -32,4 +32,4 @@ The following settings relate to the individual user rather than the whole world
 
 **Default Item Tab** - when active, Item sheets will open, by default, on the Description tab.  If not active the default view is the Details tab.
 
-<img width="559" height="714" alt="image" src="https://github.com/user-attachments/assets/e820d790-8813-49e4-8a63-caa9a4590eef" />
+<img width="559" height="714" alt="image" src="https://github.com/user-attachments/assets/3ea42129-08fa-4352-ba4f-a7c3d76a0284" />

@@ -2,7 +2,7 @@ A combat roll is very similar to an [Opposed Roll](https://github.com/cragstone/
 
 When creating a combat roll(any click from the weapon or from the context menu) the roll is added to an open chat card if it exists otherwise it's added to a new card.
 
-<img width="289" height="250" alt="image" src="https://github.com/user-attachments/assets/3832a72f-45dc-40e0-bdc5-cd940ffdf9a3" />
+<img width="289" height="250" alt="image" src="https://github.com/user-attachments/assets/28a5de66-d547-439b-9429-201c7f17f5eb" />
 
 Like [Combined Rolls](https://github.com/cragstone/brp/wiki/Combined-Rolls) there are three things to note on the chat card:
 
@@ -12,11 +12,11 @@ Like [Combined Rolls](https://github.com/cragstone/brp/wiki/Combined-Rolls) ther
 
 If there is a winner then they will have a golden crown by their result level (in this case John made a success while Ted failed.
 
-<img width="223" alt="image" src="https://github.com/user-attachments/assets/fd5415ab-73da-407c-900f-2ce0caa2066d">
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/dbb1c342-fb13-46b5-9bfa-bf2d313185ba" />
 
 Clicking on the individual rolls expands the card to reveal more details about the role.
 
-<img width="220" alt="image" src="https://github.com/user-attachments/assets/65823f6e-051b-4248-ac21-5274b6bb9dd2">
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/08157e88-428e-432a-ad78-f169557ac5b0" />
 
 
 Note that only the owner of the actor or a GM can expand the roll section for a skill check.

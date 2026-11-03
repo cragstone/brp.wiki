@@ -13,5 +13,5 @@ A table then shows the following information for each spell the  character knows
 
 Clicking on the "+" icon will let you add a new spell to the character.
 <br>
-<img width="853" height="124" alt="image" src="https://github.com/user-attachments/assets/629ac453-18ac-4868-98cb-8203cbd3e037" />
+<img width="853" height="124" alt="image" src="https://github.com/user-attachments/assets/d8f7e392-d5d7-4a06-a182-860195820e7f" />
 

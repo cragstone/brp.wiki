@@ -19,7 +19,7 @@ Enter the minimum and maximum wealth levels for the profession.  When the profes
 
 You can also enter a description on the "Description" tab and GMs have access to a GM Notes tab.
 
-![image](https://github.com/user-attachments/assets/4d4f0c37-57e2-497b-96b8-7820abdc4a0c)
+<img width="523" height="481" alt="image" src="https://github.com/user-attachments/assets/4de136ce-9764-4efa-a5a4-5c5f7af1e958" />
 
 When the Profession is **dropped on to a character sheet** then the player will be asked to select the relevant skills, powers and wealth level*.  The skills will be flagged as "Professional" skills - look at the Character Sheet Skills tab when character sheet is unlocked - the skills will have a dark blue background.
 

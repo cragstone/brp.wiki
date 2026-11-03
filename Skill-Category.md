@@ -15,7 +15,7 @@ Negative Secondary: -1% for every two points above 10, +1% for every two points 
 
 You can also enter a description on the "Description" tab and the GM has access to the "GM Notes" tab.
 
-<img width="514" height="553" alt="image" src="https://github.com/user-attachments/assets/2885d636-7ab2-4f8c-a221-d10e84c3062e" />
+<img width="514" height="553" alt="image" src="https://github.com/user-attachments/assets/97dca951-6fe4-45f7-aabf-9aa525b1c170" />
 
 When **added to an  actor sheet** you will see the bonus score, can enter a manual adjustment, and then see the total score.
 

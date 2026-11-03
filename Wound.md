@@ -8,6 +8,6 @@ The wound also has a toggle to show if the wound has been treated or not.  When 
 
 You can also add [Active Effects](Active-Effects) if you wish on the second tab.
 
-<img width="516" height="477" alt="image" src="https://github.com/user-attachments/assets/7bd1871d-0b70-4f57-a2d9-33e74c2d7772" />
+<img width="516" height="477" alt="image" src="https://github.com/user-attachments/assets/bab584ff-2387-4898-8028-7689a2252b40" />
 
 **Note: You can not create a wound from the Item > Create menu or drop them on a character**

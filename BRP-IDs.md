@@ -8,7 +8,8 @@ BRPIDs were introduced in version 12.1.30 and as such a lot has changed in the s
 ### Finding the BRPID
 A small fingerprint icon with "BRPID" appears at the top of the relevant document sheet.  If the icon is white then a BRPID has been created, if it's red then you need to create one.
 
-<img width="415" alt="image" src="https://github.com/user-attachments/assets/14da3ea2-a206-4ae5-8664-c86bfc31341d">
+<img width="415" alt="image" src="https://github.com/user-attachments/assets/5c0c10e3-e88d-451a-af0b-1c4251152a6f" />
+
 
 To create or edit a BRPID click on the fingerprint icon.
 

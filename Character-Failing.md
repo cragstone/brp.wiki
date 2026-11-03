@@ -6,7 +6,8 @@ You can then enter:
 
 You can enter a longer description on the second tab and there is a separate tab for GMs to record notes.
 
-<img width="386" alt="image" src="https://github.com/user-attachments/assets/28ea5a66-8464-4021-9f4e-eb6a0b32aed9">
+<img width="386" alt="image" src="https://github.com/user-attachments/assets/a430b81d-cd73-46a7-be66-bc45244d4bf4" />
+
 
 There is no additional information to add when the item on an actor sheet.
 

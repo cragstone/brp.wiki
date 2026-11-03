@@ -1,7 +1,9 @@
 NPCs have a smaller sheet than characters.  When the sheet is locked "unused" sections are hidden to keep the sheet small and focussed.  When unlocked all sections are visible.  Individual fields shown below may not be visible depending on your [Game Settings](Game-Settings)
 
 The top of the sheet shows the NPC name and has up to six icons visible, but 2 are hidden when locked.
-<img width="584" height="29" alt="image" src="https://github.com/user-attachments/assets/4d62cdaa-a904-4292-909f-7917891b1b75" />
+
+<img width="584" height="29" alt="image" src="https://github.com/user-attachments/assets/40ed93c2-ea0b-47a3-89f0-122a7587e6ad" />
+
 * The person icon moves you to the "main" screen which shows the NPC stats, skills etc.
 * The person with magnifying glass icon takes you to the base stats section
 * The scroll icon toggles a "notes" section on/off that will appear to the left of the NPC sheet.
@@ -11,7 +13,7 @@ The top of the sheet shows the NPC name and has up to six icons visible, but 2 a
 
 **NPC Stats Section**
 <br>
-<img width="602" height="797" alt="image" src="https://github.com/user-attachments/assets/0f8d31af-ee16-42c6-aa2f-29604ec35229" />
+<img width="602" height="797" alt="image" src="https://github.com/user-attachments/assets/8c210c0b-1822-49c5-ab24-053655cb2ff8" />
 
 * Enter the NPC stats in the first section.
 * Enter any secondary stats (e.g. total Luck, Current Fatigue etc)
@@ -43,7 +45,7 @@ Remember: If you can't see a section make sure the sheet is unlocked or check yo
 
 **NPC Base Section**
 <br>
-<img width="592" height="490" alt="image" src="https://github.com/user-attachments/assets/1f4d5784-b413-477a-8f84-54d6f6ef4641" />
+<img width="592" height="490" alt="image" src="https://github.com/user-attachments/assets/4f02dbff-ea12-4505-be7e-33ae9641fe73" />
 
 Enter the Rolled and Average values for each Stat.  These are used when the NPC token is created on a scene or when you use the Re-Roll stats icons mentioned above.
 
@@ -55,6 +57,6 @@ Sanity Notes entered here will be displayed on the Main Stats sheet as a tooltip
 
 **NPC Notes Section**
 
-<img width="483" height="642" alt="image" src="https://github.com/user-attachments/assets/724efc23-de44-4a2e-99e3-039e8213a2b6" />
+<img width="483" height="642" alt="image" src="https://github.com/user-attachments/assets/ac16b1f7-7f82-47cd-9a1c-d13c29ddfc4e" />
 
 You can enter notes here and hide/show the section as needed by clicking on the scroll icon at the top of the NPC sheet.

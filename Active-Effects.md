@@ -10,7 +10,7 @@ You can also manually edit the effect by clicking the button(s) at the bottom un
 
 <img width="869" height="782" alt="image" src="https://github.com/user-attachments/assets/0c575ffe-99f7-43f5-8c14-e786fe68cba5" />
 
-<img width="869" height="782" alt="image" src="https://github.com/user-attachments/assets/0c575ffe-99f7-43f5-8c14-e786fe68cba5" />
+
 
 This is standard Foundry functionality - you can change details, set durations and change the effects (you can add customised effects here rather than just using the pre-defined defaults).  
 
@@ -26,7 +26,7 @@ system.brpidFlagItems.**i.psychic.cryokinesis**.system.effects
 
 
 As mentioned above the players get a brief read-only view of the effects on the item
-![image](https://github.com/user-attachments/assets/89735015-1710-446b-a7ca-cd88a7356e65)
+<img width="510" height="201" alt="image" src="https://github.com/user-attachments/assets/ed5062cb-a1a1-42ec-8deb-a1709797158d" />
 
 
 You can also see what Active Effects are on a character on the [Effects Tab](Effects-Tab) of the character sheet.

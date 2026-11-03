@@ -24,4 +24,4 @@ The values for Skill, Spell etc Improvements are set by the GM in [Game Settings
 POW improvements are fixed and can not be changed by the GM.
 
 <br>
-<img width="852" height="377" alt="image" src="https://github.com/user-attachments/assets/9c51964d-4152-4f04-ae09-5c33c73821c2" />
+<img width="852" height="377" alt="image" src="https://github.com/user-attachments/assets/79ab9442-23e2-4561-b316-e331fd103974" />

@@ -6,7 +6,7 @@ Then enter the following:
 
 You can also enter a description on the second tab and GMs have access to a GM Notes tab.
 
-<img width="512" height="515" alt="image" src="https://github.com/user-attachments/assets/9d6bc7de-a248-4ab3-bc6f-185de3dfac46" />
+<img width="512" height="515" alt="image" src="https://github.com/user-attachments/assets/19578e4a-f908-495c-927c-55d1720220b8" />
 
 When **added to an actor sheet** there is an additional piece of information:
 * Current Strength - if the Max Strength is toggled to "minor only" this field will always be "Minor".  If however the max strength isn't set to "minor only" you can toggle this between Minor and Major.

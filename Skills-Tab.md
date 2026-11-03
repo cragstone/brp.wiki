@@ -7,7 +7,7 @@ In the first view Skills are listed by Category and then by the main skill.  The
 
 The second icon, calculator, recalculates the base score of all variable based skills (e.g. Dodge).
 
-<img width="860" height="468" alt="image" src="https://github.com/user-attachments/assets/9680d3aa-53ed-45cd-ace3-08d5d4a56623" />
+<img width="860" height="468" alt="image" src="https://github.com/user-attachments/assets/a957d694-f21d-4e5e-b220-64634244fc55" />
 
 To view the Skill Category Sheet click on the Skill Category Name.  To delete it hold CTRL + click on the category name.
 
@@ -19,6 +19,6 @@ For each skill you will see the following:
 ### Unlocked
 The skills are listed in alphabetical order based on Skill Name (then specialism).  The categories are not listed.
 
-<img width="853" height="456" alt="image" src="https://github.com/user-attachments/assets/8dfe50f4-fc62-4b8a-8ea2-46cf162fd724" />
+<img width="853" height="456" alt="image" src="https://github.com/user-attachments/assets/6f9c7774-4fbe-4a34-8419-84d2aecfaa68" />
 
 You can edit any of the value except effects, cat(egory bonus) and total.  You can make a [Skill Roll](https://github.com/Genii-Locorum/brp/wiki/Skill-Roll) by clicking on the skill total and you can view/delete the the skill by clicking on the name/CTRL + click as above.

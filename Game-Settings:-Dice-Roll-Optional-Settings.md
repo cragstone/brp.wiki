@@ -7,4 +7,4 @@
 **Detailed Resistance Rolls** - when making resistance rolls rather than a simple Success/Failure result you can have Critical, Special and Fumble results as well.
 
 <br>
-<img width="546" height="433" alt="image" src="https://github.com/user-attachments/assets/1c008504-63f1-4aa0-a76e-41acdb8aeb74" />
+<img width="546" height="433" alt="image" src="https://github.com/user-attachments/assets/8ac93d6e-890a-4616-b442-05f622846d0e" />

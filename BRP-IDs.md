@@ -13,7 +13,7 @@ A small fingerprint icon with "BRPID" appears at the top of the relevant documen
 
 To create or edit a BRPID click on the fingerprint icon.
 
-<img width="677" alt="image" src="https://github.com/user-attachments/assets/68e0f0da-ab32-4379-b9e6-51fe66caa1d2">
+<img width="677" alt="image" src="https://github.com/user-attachments/assets/7b2e0ee5-5df6-4feb-b48f-8683454386b8" />
 
 The top section shows the three elements of the BRPID
 System ID: a three part string e.g. 'i.skill.dodge'

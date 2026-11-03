@@ -2,7 +2,7 @@ A combined roll is where an actor wants to roll two skills at once (such as Spot
 
 As you make the skill selection (ALT + click) the skill will appear on a chat card but no roll is made.
 
-<img width="223" alt="image" src="https://github.com/user-attachments/assets/f3620d50-72df-47bd-8d4f-6dea0022a6cb">
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/6d1b2839-5cb0-4cef-a670-56ad9f4438e8" />
 
 If the actor makes another Combined Skill roll then it will be added to this open card (if there isn't an open card for the actor a new one will start)
 
@@ -12,7 +12,7 @@ There are two buttons at the bottom of the card.
 * **Close Card** will effectively cancel the whole card (it isn't deleted but it it closes the card so any new Combined rolls by the actor are added to a new card).
 * **Resolve** - as long as there are at least two skill checks on the card then clicking on this will make a single dice roll and the dice roll is compared to the two skills to work out the results for each skill.  In this example we rolled 59 - so Drive Car is a success, but Spot is a fail.
 
-<img width="220" alt="image" src="https://github.com/user-attachments/assets/5f0d917e-d998-42ac-bccd-f4b20c27945d">
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/f21a86b6-1002-42e7-8533-dfd543e5a206" />
 
 You can click on the two skills separately to expand the results to see the Raw Score, Difficulty, Flat Modifier and Dice Roll - just like a [Normal Roll](https://github.com/cragstone/brp/wiki/Normal-Roll)
 

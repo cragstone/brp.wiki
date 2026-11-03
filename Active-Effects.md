@@ -1,6 +1,6 @@
 Gear, Weapons and Armour can now have Active Effects added to them.   These can only be edited by the GM, but players can see a "read only" view.
 
-![image](https://github.com/user-attachments/assets/789db632-bcf6-4829-8f52-b08b1fd89cd6)
+<img src="https://github.com/user-attachments/assets/789db632-bcf6-4829-8f52-b08b1fd89cd6" />
 
 The image above shows the GM view of the tab.
 

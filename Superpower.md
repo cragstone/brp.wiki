@@ -16,7 +16,7 @@ Remember to update the BRPID when you've added or changed the specialism name (e
 
 There are also tabs for a Description and for GM Notes
 
-<img width="533" height="481" alt="image" src="https://github.com/user-attachments/assets/a4663641-676a-4b6a-9f24-4f2597bbb8dc" />
+<img width="533" height="481" alt="image" src="https://github.com/user-attachments/assets/b3c2a6ce-c86f-453f-9b71-dc6d71526102" />
 
 When the superpower is **added to an actor sheet** there are a couple more options
 * Level - the level of the superpower

@@ -9,4 +9,4 @@ If the combination of the Initiative Stat and Modifier gives an invalid formula 
 **Quick Combat Roll** - when activated a [Quick Combat roll](https://github.com/cragstone/brp/wiki/Quick-Combat-Roll) can be made from the Combat Tab on the Character sheet.
 
 <br>
-<img width="548" height="435" alt="image" src="https://github.com/user-attachments/assets/c745e8b4-000e-40b3-aadc-8f5ae353a6ad" />
+<img width="548" height="435" alt="image" src="https://github.com/user-attachments/assets/bd34b266-d292-4061-95f9-51f8271f2850" />

@@ -19,7 +19,7 @@ There are then three toggles - Ballistic Armour, Variable Armour (both mentioned
 
 You can also add [Active Effects](https://github.com/cragstone/brp/wiki/Active-Effects) on the Effects tab, enter on the a description on the Description tab, and GMs have access to a GM Notes tab.
 
-<img width="391" alt="image" src="https://github.com/user-attachments/assets/e8066568-20a6-4fcc-a20f-818fa4ba3878">
+<img width="391" alt="image" src="https://github.com/user-attachments/assets/f9f9a3e6-b2bc-443c-8eb5-977f2f5f4c8b" />
 
 If the items is **on an actor sheet** then the following fields are also available:
 * Actual ENC - this field is calculated based on the ENC of the armour, the hit location it's on (if applicable) and the carried status

@@ -26,4 +26,4 @@ For each piece of equipment in the table you can see:
 Clicking on the "+" icon to the right of status in the header row will create a new piece of equipment on the character sheet.  Alternatively you can drag equipment on to the Character sheet to add them.
 
 <br>
-<img width="864" height="357" alt="image" src="https://github.com/user-attachments/assets/ced3a9cb-00f8-4fc1-9f81-e49e2ff42b7a" />
+<img width="864" height="357" alt="image" src="https://github.com/user-attachments/assets/3a27059c-91f5-489e-beb9-3405f225be48" />

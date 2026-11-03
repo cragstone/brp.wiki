@@ -27,4 +27,5 @@ You will see a "button" for each Power added to the character.  Click on the ini
 
 
 <br>
-<img width="857" height="440" alt="image" src="https://github.com/user-attachments/assets/850e7886-cf35-47c0-8850-2da91771fd67" />
+<img width="857" height="440" alt="image" src="https://github.com/user-attachments/assets/445c62ed-417a-4921-8f3b-36af83889a0c" />
+

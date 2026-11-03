@@ -15,4 +15,4 @@ A table then shows the following information for each ability the character has.
 Clicking on the "+" icon will let you add a new ability to the character.
 
 <br>
-<img width="852" height="116" alt="image" src="https://github.com/user-attachments/assets/f29c43b3-6196-4c27-8b44-fe41f673059e" />
+<img width="852" height="116" alt="image" src="https://github.com/user-attachments/assets/ab0912aa-95a3-4641-9be7-cdbd4ebe7658" />

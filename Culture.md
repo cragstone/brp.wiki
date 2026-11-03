@@ -12,10 +12,10 @@ You can also add skills and skill groups, just like [Professions](https://github
 
 There are also tabs for a Description and for GM Notes
 
-![image](https://github.com/user-attachments/assets/2bda3dda-3955-4bc7-a0ea-664462a089bf)
+<img width="527" height="518" alt="image" src="https://github.com/user-attachments/assets/5556969f-a0ca-4a6f-8ed1-b45f25e0cb68" />
 
 When the personality is **added to an actor sheet** then the player will be asked to select the relevant skills and the skill point bonus will automatically be added.
 
 **Note: If you want to remove a Culture from the character sheet, unlock the sheet and click on the red cross in a circle icon by the Culture name.
 
-<img width="269" height="46" alt="image" src="https://github.com/user-attachments/assets/e0dc9af9-0a5a-4c18-ab2d-b64ee0f4bd1f" />
+<img width="269" height="46" alt="image" src="https://github.com/user-attachments/assets/aa4990f3-8b75-48bf-be80-3532bb0a3cd9" />

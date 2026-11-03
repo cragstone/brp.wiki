@@ -48,4 +48,4 @@ You will see up to three icons
 * **Snake Staff** Icon - this will delete All Wounds - you'll get a dialogue box to confirm this.
 * **Sunrise** Icon - this is only available if not using Hits Per Location and resets the Daily Minor Wound total.
 <br>
-<img width="861" height="458" alt="image" src="https://github.com/user-attachments/assets/adbedf22-111a-493c-b6b5-9c885178bc78" />
+<img width="861" height="458" alt="image" src="https://github.com/user-attachments/assets/e8f443c7-ec3d-425c-b623-751fe01b1c2f" />

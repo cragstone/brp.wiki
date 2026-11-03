@@ -7,4 +7,4 @@
 **Name of Currency** - give your currency a name, it is only used if you have unticked "Use Wealth"
 
 <br>
-<img width="547" height="433" alt="image" src="https://github.com/user-attachments/assets/a89cf249-bdaa-44e0-b35d-51e0c8d55bdc" />
+<img width="547" height="433" alt="image" src="https://github.com/user-attachments/assets/ae3b00be-9c26-41a5-b59d-2b66fc302ea5" />

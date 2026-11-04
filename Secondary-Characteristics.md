@@ -30,7 +30,9 @@ Clicking on the person icon to the left of Current FP spends 1 FP, and clicking 
 ### Sanity Points
 If the 'Use Sanity' Optional rule Game Setting is selected, you can enter current and maximum Sanity Points.  Click on the D20 icon to make a roll against the current Sanity score.
 
-<img width="210" height="68" alt="image" src="https://github.com/user-attachments/assets/6c0d081c-249c-402a-a997-4b066fbb328e" />
+<img width="153" height="51" alt="image" src="https://github.com/user-attachments/assets/fe80192f-6b9a-49ed-8c77-9094e97897d2" />
 
 ### Custom Resource
 This is only shown if you've selected to use the Custom Resource 5 in the Optional Rule Game Settings.  The label is also editable in those Settings.  You can enter current and maximum resource points.  Click the moon icon to the left of the score to spend a point, or the moon and stars icon to the right to recover a point.  You can also click the D20 icon to the right of the resource name to make a roll against the current resource score.
+The screenshot below has had the resource label set as "Luck".
+<img width="164" height="51" alt="image" src="https://github.com/user-attachments/assets/c9355457-e85c-4a93-99d8-71a13e4d741f" />
